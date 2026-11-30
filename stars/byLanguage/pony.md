@@ -1,2 +1,2 @@
 ## Pony (1 repositories) 
-- [ponyc](https://github.com/ponylang/ponyc) (6230 stars) - Pony is an open-source, actor-model, capabilities-secure, high performance programming language
+- [ponyc](https://github.com/ponylang/ponyc) (6233 stars) - Pony is an open-source, actor-model, capabilities-secure, high performance programming language

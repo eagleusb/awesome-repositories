@@ -1,8 +1,8 @@
 ## SCSS (10 repositories) 
-- [conventionalcommits.org](https://github.com/conventional-commits/conventionalcommits.org) (9399 stars) - The conventional commits specification
+- [conventionalcommits.org](https://github.com/conventional-commits/conventionalcommits.org) (9401 stars) - The conventional commits specification
 - [hacker101](https://github.com/Hacker0x01/hacker101) (14658 stars) - Source code for Hacker101.com - a free online web and mobile security class.
 - [hugo-fresh](https://github.com/StefMa/hugo-fresh) (686 stars) - Hugo Fresh Theme
-- [hugo-theme-hello-friend](https://github.com/panr/hugo-theme-hello-friend) (1078 stars) - Pretty basic theme for Hugo that covers all of the essentials. All you have to do is start typing!
+- [hugo-theme-hello-friend](https://github.com/panr/hugo-theme-hello-friend) (1077 stars) - Pretty basic theme for Hugo that covers all of the essentials. All you have to do is start typing!
 - [hugo-whisper-theme](https://github.com/zerostaticthemes/hugo-whisper-theme) (270 stars) - Whisper is a minimal documentation theme for Hugo.
 - [materia-theme](https://github.com/nana-4/materia-theme) (3519 stars) - A Material Design theme for GNOME/GTK based desktop environments
 - [mqtt.org](https://github.com/mqtt/mqtt.org) (5122 stars) - The mqtt.org website
