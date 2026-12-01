@@ -1,9 +1,9 @@
 ## Nix (8 repositories) 
 - [corepkgs](https://github.com/ekala-project/corepkgs) (99 stars) - Core packages and NixOS modules for a poly-repo nixpkgs fork
-- [home-manager](https://github.com/nix-community/home-manager) (10573 stars) - Manage a user environment using Nix  [maintainer=@khaneliman, @rycee] 
-- [microvm.nix](https://github.com/microvm-nix/microvm.nix) (3124 stars) - NixOS MicroVMs
+- [home-manager](https://github.com/nix-community/home-manager) (10584 stars) - Manage a user environment using Nix  [maintainer=@khaneliman, @rycee] 
+- [microvm.nix](https://github.com/microvm-nix/microvm.nix) (3126 stars) - NixOS MicroVMs
 - [nix-lib](https://github.com/ekala-project/nix-lib) (46 stars) - Standalone lib for use with nix
 - [nixos-config](https://github.com/tazjin/nixos-config) (49 stars) - NixOS configuration for my machines. This repository is deprecated, config now lives at https://cs.tvl.fyi/depot/-/tree/users/tazjin/nixos
-- [nixpkgs](https://github.com/NixOS/nixpkgs) (27003 stars) - Nix Packages collection & NixOS
-- [nixpkgs-multiverse](https://github.com/fzakaria/nixpkgs-multiverse) (546 stars) - Any version of any nixpkgs package, from one flake input
+- [nixpkgs](https://github.com/NixOS/nixpkgs) (27019 stars) - Nix Packages collection & NixOS
+- [nixpkgs-multiverse](https://github.com/fzakaria/nixpkgs-multiverse) (549 stars) - Any version of any nixpkgs package, from one flake input
 - [rigup.nix](https://github.com/YPares/rigup.nix) (100 stars) - AI agents and Nix: parametrable skills/instructions and tools, packaged together in a reproducible and modular fashion
