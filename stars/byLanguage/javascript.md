@@ -1,158 +1,158 @@
-## JavaScript (429 repositories) 
-- [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) (129650 stars) - Coding articles to level up your development skills
-- [33-js-concepts](https://github.com/leonardomso/33-js-concepts) (66531 stars) - 📜 33 JavaScript concepts every developer should know.
+## JavaScript (428 repositories) 
+- [30-seconds-of-code](https://github.com/Chalarangelo/30-seconds-of-code) (129657 stars) - Coding articles to level up your development skills
+- [33-js-concepts](https://github.com/leonardomso/33-js-concepts) (66530 stars) - 📜 33 JavaScript concepts every developer should know.
 - [52-technologies-in-2016](https://github.com/shekhargulati/52-technologies-in-2016) (7340 stars) - Let's learn a new technology every week. A new technology blog every Sunday in 2016.
-- [ace](https://github.com/ajaxorg/ace) (27137 stars) - Ace (Ajax.org Cloud9 Editor)
+- [ace](https://github.com/ajaxorg/ace) (27138 stars) - Ace (Ajax.org Cloud9 Editor)
 - [actual-server](https://github.com/actualbudget/actual-server) (3354 stars) - Actual's server
 - [addic7ed-api](https://github.com/same31/addic7ed-api) (25 stars) - API to search and download subtitles files from addic7ed.com
 - [aedes](https://github.com/moscajs/aedes) (1981 stars) - Barebone MQTT broker that can run on any stream server, the node way
 - [agent-memory-store](https://github.com/vbfs/agent-memory-store) (13 stars) - High-performance MCP memory server for multi-agent systems — SQLite-backed with hybrid search.
 - [agent-reviews](https://github.com/pbakaus/agent-reviews) (344 stars) - Token efficient, automated Github review workflows and bug fixing.
-- [agent-skills](https://github.com/vercel-labs/agent-skills) (35296 stars) - Vercel's official collection of agent skills
-- [agent-skills](https://github.com/addyosmani/agent-skills) (121795 stars) - Production-grade engineering skills for AI coding agents.
+- [agent-skills](https://github.com/addyosmani/agent-skills) (122097 stars) - Production-grade engineering skills for AI coding agents.
+- [agent-skills](https://github.com/vercel-labs/agent-skills) (35361 stars) - Vercel's official collection of agent skills
 - [ai-agents-from-scratch](https://github.com/pguso/ai-agents-from-scratch) (4931 stars) - Demystify AI agents by building them yourself. Local LLMs, no black boxes, real understanding of function calling, memory, and ReAct patterns.
-- [AI-Expert-Roadmap](https://github.com/AMAI-GmbH/AI-Expert-Roadmap) (31375 stars) - Roadmap to becoming an Artificial Intelligence Expert in 2022
+- [AI-Expert-Roadmap](https://github.com/AMAI-GmbH/AI-Expert-Roadmap) (31376 stars) - Roadmap to becoming an Artificial Intelligence Expert in 2022
 - [airtap](https://github.com/airtap/airtap) (1377 stars) - Run TAP unit tests in 1789+ browsers.
 - [alerting-kibana-plugin](https://github.com/opendistro-for-elasticsearch/alerting-kibana-plugin) (141 stars) - 📟 Open Distro Kibana Alerting Plugin
 - [alexa-spotify-connect](https://github.com/thorpelawrence/alexa-spotify-connect) (97 stars) - Control Spotify Connect devices with Alexa
 - [alpine-chrome](https://github.com/jlandure/alpine-chrome) (2136 stars) - Chrome Headless docker images built upon alpine official image
 - [amurex](https://github.com/thepersonalaicompany/amurex) (2869 stars) - World's first AI meeting copilot → The Invisible Companion for Work + Life
-- [anime](https://github.com/juliangarnier/anime) (75317 stars) - JavaScript animation engine
+- [anime](https://github.com/juliangarnier/anime) (75427 stars) - JavaScript animation engine
 - [anyproxy](https://github.com/alibaba/anyproxy) (7879 stars) - A fully configurable http/https proxy in NodeJS
-- [anything-llm](https://github.com/Mintplex-Labs/anything-llm) (68823 stars) - Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience 
-- [apostrophe](https://github.com/apostrophecms/apostrophe) (4678 stars) - A full-featured, open-source content management framework built with Node.js that empowers organizations by combining in-context editing and headless architecture in a full-stack JS environment.
+- [anything-llm](https://github.com/Mintplex-Labs/anything-llm) (68860 stars) - Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience 
+- [apostrophe](https://github.com/apostrophecms/apostrophe) (4679 stars) - A full-featured, open-source content management framework built with Node.js that empowers organizations by combining in-context editing and headless architecture in a full-stack JS environment.
 - [app-stores-prometheus-exporter](https://github.com/timoa/app-stores-prometheus-exporter) (125 stars) - Prometheus exporter that exports metrics (score, ratings, reviews, app version, etc.) from the Apple App Store and Google Play Store
 - [arg](https://github.com/vercel/arg) (1295 stars) - Simple argument parsing
 - [art-of-node](https://github.com/max-mapper/art-of-node) (9855 stars) - :snowflake: a short introduction to node.js
 - [auto-bind](https://github.com/sindresorhus/auto-bind) (460 stars) - Automatically bind methods to their class instance
 - [automated-cloud-advisor](https://github.com/disneystreaming/automated-cloud-advisor) (127 stars) - Automated Cloud Advisor is a extensible tool that aims at facilitating cost optimization in AWS, by collecting data for resources that are under utilized. In addition, this is a great learning tool for new DevOps/Cloud engineers that want to start automating things in AWS. 
-- [automatisch](https://github.com/automatisch/automatisch) (14037 stars) - The open source Zapier alternative. Build workflow automation without spending time and money.
-- [automerge-classic](https://github.com/automerge/automerge-classic) (14679 stars) - A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically.
+- [automatisch](https://github.com/automatisch/automatisch) (14039 stars) - The open source Zapier alternative. Build workflow automation without spending time and money.
+- [automerge-classic](https://github.com/automerge/automerge-classic) (14680 stars) - A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically.
 - [autoscaler](https://github.com/cloudspannerecosystem/autoscaler) (98 stars) - Automatically scale the capacity of your Spanner instances based on their utilization.
 - [ava](https://github.com/avajs/ava) (20822 stars) - Node.js test runner that lets you develop with confidence 🚀
 - [awaiting](https://github.com/hunterloftis/awaiting) (670 stars) - The async/await utility for browsers and Node.js.
-- [awesome-copilot](https://github.com/github/awesome-copilot) (41734 stars) - Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
-- [awesome-ctf](https://github.com/apsdehal/awesome-ctf) (12040 stars) - A curated list of CTF frameworks, libraries, resources and softwares
-- [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) (42087 stars) - The best design tools and plugins for everything 👉
+- [awesome-copilot](https://github.com/github/awesome-copilot) (41794 stars) - Community-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.
+- [awesome-ctf](https://github.com/apsdehal/awesome-ctf) (12045 stars) - A curated list of CTF frameworks, libraries, resources and softwares
+- [Awesome-Design-Tools](https://github.com/goabstract/Awesome-Design-Tools) (42097 stars) - The best design tools and plugins for everything 👉
 - [awesome-full-stack-machine-learning-courses](https://github.com/leehanchung/awesome-full-stack-machine-learning-courses) (537 stars) - Curated list of publicly accessible machine learning engineering courses from CalTech, Columbia, Berkeley, MIT, and Stanford.
 - [awesome-phonenumber](https://github.com/grantila/awesome-phonenumber) (712 stars) - Google's libphonenumber pre-compiled with the closure compiler
 - [awesome-streaming](https://github.com/manuzhang/awesome-streaming) (3038 stars) - a curated list of awesome streaming frameworks, applications, etc
-- [awesome-vscode](https://github.com/viatsko/awesome-vscode) (29286 stars) - 🎨 A curated list of delightful VS Code packages and resources.
+- [awesome-vscode](https://github.com/viatsko/awesome-vscode) (29291 stars) - 🎨 A curated list of delightful VS Code packages and resources.
 - [backpack](https://github.com/jaredpalmer/backpack) (4392 stars) - 🎒 Backpack is a minimalistic build system for Node.js projects.
 - [balena-cam](https://github.com/balena-labs-projects/balena-cam) (178 stars) - Network Camera with Raspberry Pi and WebRTC. Tutorial:
-- [bentopdf](https://github.com/alam00000/bentopdf) (16572 stars) - The Privacy First PDF Toolkit
+- [bentopdf](https://github.com/alam00000/bentopdf) (16587 stars) - The Privacy First PDF Toolkit
 - [blast-radius](https://github.com/28mm/blast-radius) (2198 stars) - Interactive visualizations of Terraform dependency graphs using d3.js
 - [bleno](https://github.com/noble/bleno) (2133 stars) - A Node.js module for implementing BLE (Bluetooth Low Energy) peripherals
 - [blessed](https://github.com/chjj/blessed) (11885 stars) - A high-level terminal interface library for node.js.
 - [board](https://github.com/RestyaPlatform/board) (2088 stars) - Trello like kanban board. Based on Restya platform.
 - [bookshelf](https://github.com/bookshelf/bookshelf) (6342 stars) - A simple Node.js ORM for PostgreSQL, MySQL and SQLite3 built on top of Knex.js
-- [BoostNote-Legacy](https://github.com/BoostIO/BoostNote-Legacy) (16854 stars) - This repository is outdated and new Boost Note app is available! We've launched a new Boost Note app which supports real-time collaborative writing. https://github.com/BoostIO/BoostNote-App
-- [brackets](https://github.com/adobe/brackets) (32956 stars) - An open source code editor for the web, written in JavaScript, HTML and CSS.
-- [browser-sync](https://github.com/BrowserSync/browser-sync) (12291 stars) - Keep multiple browsers & devices in sync when building websites. https://browsersync.io
-- [browsh](https://github.com/browsh-org/browsh) (19141 stars) - A fully-modern text-based browser, rendering to TTY and browsers
+- [BoostNote-Legacy](https://github.com/BoostIO/BoostNote-Legacy) (16855 stars) - This repository is outdated and new Boost Note app is available! We've launched a new Boost Note app which supports real-time collaborative writing. https://github.com/BoostIO/BoostNote-App
+- [brackets](https://github.com/adobe/brackets) (32955 stars) - An open source code editor for the web, written in JavaScript, HTML and CSS.
+- [browser-sync](https://github.com/BrowserSync/browser-sync) (12290 stars) - Keep multiple browsers & devices in sync when building websites. https://browsersync.io
+- [browsh](https://github.com/browsh-org/browsh) (19143 stars) - A fully-modern text-based browser, rendering to TTY and browsers
 - [browsix](https://github.com/plasma-umass/browsix) (3184 stars) - Browsix is a Unix-like operating system for the browser. 
 - [brunch](https://github.com/brunch/brunch) (6752 stars) - 🍴 Web applications made easy. Since 2011.
-- [buildawesome](https://github.com/11ty/buildawesome) (20063 stars) - A simpler site generator. Transforms a directory of templates (of varying types) into HTML.
-- [bull](https://github.com/OptimalBits/bull) (16270 stars) - Premium Queue package for handling distributed jobs and messages in NodeJS.
+- [buildawesome](https://github.com/11ty/buildawesome) (20067 stars) - A simpler site generator. Transforms a directory of templates (of varying types) into HTML.
+- [bull](https://github.com/OptimalBits/bull) (16271 stars) - Premium Queue package for handling distributed jobs and messages in NodeJS.
 - [butter-desktop](https://github.com/butterproject/butter-desktop) (4251 stars) - All the free parts of  Popcorn Time
 - [bytenode](https://github.com/bytenode/bytenode) (2988 stars) - A minimalist bytecode compiler for Node.js
 - [c8](https://github.com/bcoe/c8) (2127 stars) - output coverage reports using Node.js' built in coverage
 - [caa_helper](https://github.com/SSLMate/caa_helper) (157 stars) - Generate a CAA policy
 - [cabin](https://github.com/vmware-archive/cabin) (646 stars) - The Mobile Dashboard for Kubernetes
-- [cabot](https://github.com/arachnys/cabot) (5669 stars) - Self-hosted, easily-deployable monitoring and alerts service - like a lightweight PagerDuty
+- [cabot](https://github.com/arachnys/cabot) (5670 stars) - Self-hosted, easily-deployable monitoring and alerts service - like a lightweight PagerDuty
 - [cacache](https://github.com/zkat/cacache) (240 stars) - 💩💵 but for your data. If you've got the hash, we've got the cache ™ (moved)
-- [Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) (6698 stars) - Calibre-Web but Automated and with tons of New Features! Fully automate and simplify your eBook set up!
-- [camofox-browser](https://github.com/redf0x1/camofox-browser) (461 stars) - Anti-detection browser server for AI agents — REST API wrapping Camoufox engine with OpenClaw plugin support
+- [Calibre-Web-Automated](https://github.com/crocodilestick/Calibre-Web-Automated) (6711 stars) - Calibre-Web but Automated and with tons of New Features! Fully automate and simplify your eBook set up!
+- [camofox-browser](https://github.com/redf0x1/camofox-browser) (463 stars) - Anti-detection browser server for AI agents — REST API wrapping Camoufox engine with OpenClaw plugin support
 - [carbon](https://github.com/carbon-app/carbon) (36153 stars) - :black_heart: Create and share beautiful images of your source code
 - [cdk8s](https://github.com/cdk8s-team/cdk8s) (4859 stars) - Define Kubernetes native apps and abstractions using object-oriented programming
 - [certstream-js](https://github.com/CaliDog/certstream-js) (66 stars) - Javascript library for connecting to the CertStream network.
 - [chai](https://github.com/chaijs/chai) (8265 stars) - BDD / TDD assertion framework for node.js and the browser that can be paired with any testing framework.
 - [chameleon](https://github.com/ghostwords/chameleon) (548 stars) - Browser fingerprinting protection for everybody.
-- [chart.xkcd](https://github.com/timqian/chart.xkcd) (7883 stars) - xkcd styled chart lib
-- [CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) (34275 stars) - The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.
-- [claude-hud](https://github.com/jarrodwatts/claude-hud) (29336 stars) - A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress
-- [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) (94681 stars) - Clean Code concepts adapted for JavaScript
+- [chart.xkcd](https://github.com/timqian/chart.xkcd) (7885 stars) - xkcd styled chart lib
+- [CheatSheetSeries](https://github.com/OWASP/CheatSheetSeries) (34296 stars) - The OWASP Cheat Sheet Series was created to provide a concise collection of high value information on specific application security topics.
+- [claude-hud](https://github.com/jarrodwatts/claude-hud) (29345 stars) - A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress
+- [clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) (94683 stars) - Clean Code concepts adapted for JavaScript
 - [cliparse-node](https://github.com/CleverCloud/cliparse-node) (82 stars) - Declarative CLI parsing for node
 - [cloudboost](https://github.com/CloudBoost/cloudboost) (1462 stars) - Realtime JavaScript Backend. 
 - [cloudmapper](https://github.com/duo-labs/cloudmapper) (6289 stars) -  CloudMapper helps you analyze your Amazon Web Services (AWS) environments.
-- [cockpit](https://github.com/agentejo/cockpit) (5392 stars) - Add content management functionality to any site - plug & play / headless / api-first CMS
-- [codemirror5](https://github.com/codemirror/codemirror5) (27182 stars) - In-browser code editor (version 5, legacy)
-- [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) (35590 stars) - Use Codex from Claude Code to review code or delegate tasks.
-- [commit-mono](https://github.com/eigilnikolajsen/commit-mono) (2214 stars) - Commit Mono is an anonymous and neutral programming typeface.
+- [cockpit](https://github.com/agentejo/cockpit) (5391 stars) - Add content management functionality to any site - plug & play / headless / api-first CMS
+- [codemirror5](https://github.com/codemirror/codemirror5) (27180 stars) - In-browser code editor (version 5, legacy)
+- [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) (35625 stars) - Use Codex from Claude Code to review code or delegate tasks.
+- [commit-mono](https://github.com/eigilnikolajsen/commit-mono) (2221 stars) - Commit Mono is an anonymous and neutral programming typeface.
 - [community-edition](https://github.com/ramboxapp/community-edition) (6376 stars) - Free and Open Source messaging and emailing app that combines common web applications into one.
 - [concourse-chartmuseum-resource](https://github.com/cathive/concourse-chartmuseum-resource) (13 stars) - interacts with a Chart Museum instance or Harbor (Kubernetes Helm Charts storage)
-- [Consent-O-Matic](https://github.com/cavi-au/Consent-O-Matic) (4351 stars) - Browser extension that automatically fills out cookie popups based on your preferences
+- [Consent-O-Matic](https://github.com/cavi-au/Consent-O-Matic) (4354 stars) - Browser extension that automatically fills out cookie popups based on your preferences
 - [consolidate.js](https://github.com/tj/consolidate.js) (3455 stars) - Template engine consolidation library for node.js
 - [countly-server](https://github.com/Countly/countly-server) (5930 stars) - Countly is a privacy-first, AI-powered analytics and engagement platform for understanding and optimizing customer journeys across digital applications, from desktop and mobile to IoT and connected environments.
-- [curriculum](https://github.com/TheOdinProject/curriculum) (13304 stars) - The open curriculum for learning web development
+- [curriculum](https://github.com/TheOdinProject/curriculum) (13308 stars) - The open curriculum for learning web development
 - [dat](https://github.com/dat-ecosystem/dat) (8215 stars) - :floppy_disk: peer-to-peer sharing & live syncronization of files via command line
 - [dat-node](https://github.com/dat-ecosystem-archive/dat-node) (496 stars) - Node module for creating dat compatible tools on file systems [ DEPRECATED - More info on active projects and modules at https://dat-ecosystem.org/ ] 
-- [decap-cms](https://github.com/decaporg/decap-cms) (19510 stars) - A Git-based CMS for static site generators (formerly Netlify CMS)
+- [decap-cms](https://github.com/decaporg/decap-cms) (19514 stars) - A Git-based CMS for static site generators (formerly Netlify CMS)
 - [dejavu](https://github.com/appbaseio/dejavu) (8468 stars) - A Web UI for Elasticsearch and OpenSearch: Import, browse and edit data with rich filters and query views, create reference search UIs.
 - [designing-distributed-systems-labs](https://github.com/brendandburns/designing-distributed-systems-labs) (1310 stars) - Labs for the Designing Distributed Systems book.
-- [digital-gardeners](https://github.com/MaggieAppleton/digital-gardeners) (4882 stars) - Resources, links, projects, and ideas for gardeners tending their digital notes on the public interwebs
+- [digital-gardeners](https://github.com/MaggieAppleton/digital-gardeners) (4884 stars) - Resources, links, projects, and ideas for gardeners tending their digital notes on the public interwebs
 - [discourse-brand-header](https://github.com/discourse/discourse-brand-header) (31 stars) - Brand header theme component for Discourse
 - [discourse-subscriptions](https://github.com/discourse/discourse-subscriptions) (53 stars) - A Discourse plugin that allows payments and subscription management via Stripe.
-- [distil-ai-slop-detector](https://github.com/distil-labs/distil-ai-slop-detector) (96 stars) - Detect AI-generated text locally in your browser
+- [distil-ai-slop-detector](https://github.com/distil-labs/distil-ai-slop-detector) (97 stars) - Detect AI-generated text locally in your browser
 - [dizquetv](https://github.com/vexorian/dizquetv) (1773 stars) - Create live TV channels from your own media. Access the streams using the simulated HDHomerun tuner or the generated M3U URl.
-- [docsify](https://github.com/docsifyjs/docsify) (31617 stars) - 🃏 A magical documentation site generator.
+- [docsify](https://github.com/docsifyjs/docsify) (31620 stars) - 🃏 A magical documentation site generator.
 - [docsy](https://github.com/docsy/docsy) (2981 stars) - Hugo theme for open source documentation
-- [dotenv](https://github.com/motdotla/dotenv) (20578 stars) - Loads environment variables from .env for nodejs projects.
-- [dotenvx](https://github.com/dotenvx/dotenvx) (5892 stars) - a secure dotenv—from the creator of `dotenv`
+- [dotenv](https://github.com/motdotla/dotenv) (20576 stars) - Loads environment variables from .env for nodejs projects.
+- [dotenvx](https://github.com/dotenvx/dotenvx) (5896 stars) - a secure dotenv—from the creator of `dotenv`
 - [draxt](https://github.com/ramhejazi/draxt) (186 stars) - draxt.js – NodeList/jQuery-like package for File System (node.js) 
 - [dstatuspage](https://github.com/paulogr/dstatuspage) (626 stars) - Decentralized Status Page
 - [dumper.js](https://github.com/ziishaned/dumper.js) (2747 stars) - A better and pretty variable inspector for your Node.js applications
-- [ECC](https://github.com/affaan-m/ECC) (314296 stars) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+- [ECC](https://github.com/affaan-m/ECC) (315263 stars) - The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
 - [edgejs](https://github.com/wasmerio/edgejs) (853 stars) - Edge.js is a secure JavaScript runtime, designed for Edge computing and AI workloads
 - [elasticsearch-dump](https://github.com/elasticsearch-dump/elasticsearch-dump) (7947 stars) - Import and export tools for elasticsearch & opensearch
-- [elasticsearch-head](https://github.com/mobz/elasticsearch-head) (9457 stars) - A web front end for an elastic search cluster
-- [enquirer](https://github.com/enquirer/enquirer) (7956 stars) - Stylish, intuitive and user-friendly prompts. Used by eslint, webpack, yarn, pm2, pnpm, RedwoodJS, FactorJS, salesforce, Cypress, Google Lighthouse, Generate, tencent cloudbase, lint-staged, gluegun, hygen, hardhat, AWS Amplify, GitHub Actions Toolkit, @airbnb/nimbus, and more! Please follow Enquirer's author: https://github.com/jonschlinkert
+- [elasticsearch-head](https://github.com/mobz/elasticsearch-head) (9456 stars) - A web front end for an elastic search cluster
+- [enquirer](https://github.com/enquirer/enquirer) (7957 stars) - Stylish, intuitive and user-friendly prompts. Used by eslint, webpack, yarn, pm2, pnpm, RedwoodJS, FactorJS, salesforce, Cypress, Google Lighthouse, Generate, tencent cloudbase, lint-staged, gluegun, hygen, hardhat, AWS Amplify, GitHub Actions Toolkit, @airbnb/nimbus, and more! Please follow Enquirer's author: https://github.com/jonschlinkert
 - [entropic](https://github.com/entropic-dev/entropic) (5236 stars) - 🦝 :package: a package registry for anything, but mostly javascript 🦝 🦝 🦝
 - [epub-press-clients](https://github.com/haroldtreen/epub-press-clients) (618 stars) - 📦 Clients for building books with EpubPress.
-- [es6-cheatsheet](https://github.com/DrkSephy/es6-cheatsheet) (13280 stars) - ES2015 [ES6] cheatsheet containing tips, tricks, best practices and code snippets
+- [es6-cheatsheet](https://github.com/DrkSephy/es6-cheatsheet) (13282 stars) - ES2015 [ES6] cheatsheet containing tips, tricks, best practices and code snippets
 - [eslint-plugin-security](https://github.com/eslint-community/eslint-plugin-security) (2381 stars) - ESLint rules for Node Security
 - [ets2-local-radio](https://github.com/Koenvh1/ets2-local-radio) (305 stars) - Radio from wherever you are in ETS2/ATS
 - [ets2-mobile-route-advisor](https://github.com/mike-koch/ets2-mobile-route-advisor) (163 stars) - ETS2 / ATS's Route Advisor, for mobile devices
-- [execa](https://github.com/sindresorhus/execa) (7699 stars) - Process execution for humans
+- [execa](https://github.com/sindresorhus/execa) (7711 stars) - Process execution for humans
 - [exocortex](https://github.com/SpencerCDixon/exocortex) (236 stars) - Open source, language independent, modern personal wiki
 - [exui](https://github.com/turboderp-org/exui) (516 stars) - Web UI for ExLlamaV2
 - [fast-jwt](https://github.com/nearform/fast-jwt) (440 stars) - Fast JSON Web Token implementation
-- [fastify](https://github.com/fastify/fastify) (37482 stars) - Fast and low overhead web framework, for Node.js
+- [fastify](https://github.com/fastify/fastify) (37489 stars) - Fast and low overhead web framework, for Node.js
 - [fbt](https://github.com/meta/fbt) (3874 stars) - A JavaScript Internationalization Framework
 - [fela](https://github.com/robinweser/fela) (2277 stars) - State-Driven Styling in JavaScript
-- [fetch](https://github.com/JakeChampion/fetch) (25805 stars) - A window.fetch JavaScript polyfill.
+- [fetch](https://github.com/JakeChampion/fetch) (25806 stars) - A window.fetch JavaScript polyfill.
 - [FIR](https://github.com/certsocietegenerale/FIR) (2053 stars) - Fast Incident Response
-- [firefox](https://github.com/mozilla-firefox/firefox) (14002 stars) - The official repository of Mozilla's Firefox web browser.
-- [flexsearch](https://github.com/nextapps-de/flexsearch) (13823 stars) - Next-generation full-text search library for Browser and Node.js
+- [firefox](https://github.com/mozilla-firefox/firefox) (14004 stars) - The official repository of Mozilla's Firefox web browser.
+- [flexsearch](https://github.com/nextapps-de/flexsearch) (13825 stars) - Next-generation full-text search library for Browser and Node.js
 - [flow-runtime](https://github.com/gajus/flow-runtime) (795 stars) - A runtime type system for JavaScript with full Flow compatibility.
-- [forge](https://github.com/digitalbazaar/forge) (5360 stars) - A native implementation of TLS in Javascript and tools to write crypto-based and network-heavy webapps
+- [forge](https://github.com/digitalbazaar/forge) (5361 stars) - A native implementation of TLS in Javascript and tools to write crypto-based and network-heavy webapps
 - [fraidycat](https://github.com/kickscondor/fraidycat) (1825 stars) - Follow blogs, wikis, YouTube channels, as well as accounts on Twitter, Instagram, etc. from a single page.
-- [friends](https://github.com/moose-team/friends) (3153 stars) - :tv: P2P chat powered by the web.
+- [friends](https://github.com/moose-team/friends) (3152 stars) - :tv: P2P chat powered by the web.
 - [fromscratch](https://github.com/Kilian/fromscratch) (736 stars) - Autosaving Scratchpad. A simple but smart note-taking app
-- [Functional-Light-JS](https://github.com/getify/Functional-Light-JS) (16714 stars) - Pragmatic, balanced FP in JavaScript. @FLJSBook on twitter.
+- [Functional-Light-JS](https://github.com/getify/Functional-Light-JS) (16716 stars) - Pragmatic, balanced FP in JavaScript. @FLJSBook on twitter.
 - [fusuma](https://github.com/hiroppy/fusuma) (5353 stars) - ✍️ Fusuma makes slides with Markdown easily.
 - [gatsby](https://github.com/gatsbyjs/gatsby) (55919 stars) - React-based framework with performance, scalability, and security built in.
 - [gh-board](https://github.com/philschatz/gh-board) (428 stars) - :octocat: "Serverless" Kanban for GitHub Issues using gh-pages
 - [GhostText](https://github.com/fregante/GhostText) (3655 stars) - 👻 Use your text editor to write in your browser. Everything you type in the editor will be instantly updated in the browser (and vice versa).
-- [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) (79847 stars) - :zap: Dynamically generated stats for your github readmes
-- [gitmoji-cli](https://github.com/carloscuesta/gitmoji-cli) (4826 stars) - A gitmoji interactive cli tool for using emojis on commits. 💻
-- [Gladys](https://github.com/GladysAssistant/Gladys) (3286 stars) - A privacy-first, open-source home assistant
+- [github-readme-stats](https://github.com/anuraghazra/github-readme-stats) (79845 stars) - :zap: Dynamically generated stats for your github readmes
+- [gitmoji-cli](https://github.com/carloscuesta/gitmoji-cli) (4827 stars) - A gitmoji interactive cli tool for using emojis on commits. 💻
+- [Gladys](https://github.com/GladysAssistant/Gladys) (3291 stars) - A privacy-first, open-source home assistant
 - [gnome-shell-extension-gsconnect](https://github.com/GSConnect/gnome-shell-extension-gsconnect) (3765 stars) - KDE Connect implementation for GNOME
 - [gokrazy](https://github.com/gokrazy/gokrazy) (3515 stars) - turn your Go program(s) into an appliance running on the Raspberry Pi 3, Pi 4, Pi 5, Pi Zero 2 W, or PCs (x86_64 or ARM64)!
-- [goldpinger](https://github.com/bloomberg/goldpinger) (2747 stars) - Debugging tool for Kubernetes which tests and displays connectivity between nodes in the cluster.
+- [goldpinger](https://github.com/bloomberg/goldpinger) (2746 stars) - Debugging tool for Kubernetes which tests and displays connectivity between nodes in the cluster.
 - [gourmet-ssr](https://github.com/gourmetjs/gourmet-ssr) (45 stars) - A React Server-Side Rendering Engine for Production
-- [gpu.js](https://github.com/gpujs/gpu.js) (15541 stars) - GPU Accelerated JavaScript
+- [gpu.js](https://github.com/gpujs/gpu.js) (15544 stars) - GPU Accelerated JavaScript
 - [GraphLLM](https://github.com/matteoserva/GraphLLM) (214 stars) - Unknown
 - [gridstudio](https://github.com/ricklamers/gridstudio) (8798 stars) - Grid studio is a web-based application for data science with full integration of open source data science frameworks and languages.
 - [gun](https://github.com/amark/gun) (19170 stars) - An open source cybersecurity protocol for syncing decentralized graph data.
 - [h5ai](https://github.com/lrsjng/h5ai) (6063 stars) - HTTP web server index for Apache httpd, lighttpd and nginx.
 - [HackMyResume](https://github.com/hacksalot/HackMyResume) (9324 stars) - Generate polished résumés and CVs in HTML, Markdown, LaTeX, MS Word, PDF, plain text, JSON, XML, YAML, smoke signal, and carrier pigeon.
 - [haproxy](https://github.com/observing/haproxy) (198 stars) - HAProxy management and orchestration
-- [Haraka](https://github.com/haraka/Haraka) (5645 stars) - A fast, highly extensible, and event driven SMTP server
+- [Haraka](https://github.com/haraka/Haraka) (5648 stars) - A fast, highly extensible, and event driven SMTP server
 - [hawk](https://github.com/mozilla/hawk) (1932 stars) - INACTIVE - HTTP Holder-Of-Key Authentication Scheme.  Archived as of April 5th, 2024
 - [headless-cat-n-mouse](https://github.com/paulirish/headless-cat-n-mouse) (655 stars) - Is headless chrome currently detectable? Let's pit the detections and detection evasions against eachother.
-- [headless-chrome-crawler](https://github.com/yujiosaka/headless-chrome-crawler) (5628 stars) - Distributed crawler powered by Headless Chrome
-- [hermes](https://github.com/meta/hermes) (11468 stars) - A JavaScript engine optimized for running React Native.
+- [headless-chrome-crawler](https://github.com/yujiosaka/headless-chrome-crawler) (5629 stars) - Distributed crawler powered by Headless Chrome
+- [hermes](https://github.com/meta/hermes) (11470 stars) - A JavaScript engine optimized for running React Native.
 - [hiper](https://github.com/pod4g/hiper) (2712 stars) - 🚀 A statistical analysis tool for performance testing 
 - [hkube](https://github.com/kube-HPC/hkube) (322 stars) - 🐟 High Performance Computing over Kubernetes - Core Repo 🎣
 - [howtheysre](https://github.com/upgundecha/howtheysre) (9854 stars) - A curated collection of publicly available resources on how technology and tech-savvy organizations around the world practice Site Reliability Engineering (SRE)
@@ -160,192 +160,191 @@
 - [htm](https://github.com/developit/htm) (9048 stars) - Hyperscript Tagged Markup: JSX alternative using standard tagged templates, with compiler support.
 - [httpie](https://github.com/lukeed/httpie) (581 stars) - A Node.js HTTP client as easy as pie! 🥧
 - [hubot](https://github.com/hubotio/hubot) (16799 stars) - A customizable life embetterment robot.
-- [hyperapp](https://github.com/hyperapp/hyperapp) (19185 stars) - 1kB-ish JavaScript framework for building hypertext applications
+- [hyperapp](https://github.com/hyperapp/hyperapp) (19187 stars) - 1kB-ish JavaScript framework for building hypertext applications
 - [hyperdrive](https://github.com/holepunchto/hyperdrive) (2032 stars) - Hyperdrive is a secure, real time distributed file system
 - [hypermind](https://github.com/lklynet/hypermind) (846 stars) - The High-Availability Solution to a Problem That Doesn't Exist.
-- [ImmortalDB](https://github.com/gruns/ImmortalDB) (3052 stars) - :nut_and_bolt: A relentless key-value store for the browser.
+- [ImmortalDB](https://github.com/gruns/ImmortalDB) (3053 stars) - :nut_and_bolt: A relentless key-value store for the browser.
 - [import-http](https://github.com/egoist/import-http) (1235 stars) - Import modules from URL instead of local node_modules
 - [iodide](https://github.com/iodide-project/iodide) (1504 stars) - Literate scientific computing and communication for the web
-- [Iosevka](https://github.com/be5invis/Iosevka) (23436 stars) - Versatile typeface for code, from code.
-- [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) (8405 stars) - A pure JavaScript implementation of git for node and browsers!
+- [Iosevka](https://github.com/be5invis/Iosevka) (23466 stars) - Versatile typeface for code, from code.
+- [isomorphic-git](https://github.com/isomorphic-git/isomorphic-git) (8406 stars) - A pure JavaScript implementation of git for node and browsers!
 - [james](https://github.com/james-proxy/james) (1435 stars) - Web Debugging Proxy Application
 - [jasmine](https://github.com/jasmine/jasmine) (15813 stars) - Simple JavaScript testing framework for browsers and node.js
-- [javascript](https://github.com/airbnb/javascript) (148019 stars) - JavaScript Style Guide
-- [JavaScript](https://github.com/TheAlgorithms/JavaScript) (34272 stars) - Algorithms and Data Structures implemented in JavaScript for beginners, following best practices.
-- [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) (196776 stars) - 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings
-- [jcorp-nomad](https://github.com/Jstudner/jcorp-nomad) (1442 stars) - An extremely compact offline media server for Movies, Shows, Books, and Music.
+- [javascript](https://github.com/airbnb/javascript) (148016 stars) - JavaScript Style Guide
+- [JavaScript](https://github.com/TheAlgorithms/JavaScript) (34274 stars) - Algorithms and Data Structures implemented in JavaScript for beginners, following best practices.
+- [javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) (196770 stars) - 📝 Algorithms and data structures implemented in JavaScript with explanations and links to further readings
+- [jcorp-nomad](https://github.com/Jstudner/jcorp-nomad) (1448 stars) - An extremely compact offline media server for Movies, Shows, Books, and Music.
 - [jellyfin-plugin-streamyfin](https://github.com/streamyfin/jellyfin-plugin-streamyfin) (318 stars) - Companion plugin for Streamyfin
-- [Jellystat](https://github.com/CyferShepard/Jellystat) (2525 stars) - Jellystat is a free and open source Statistics App for Jellyfin
+- [Jellystat](https://github.com/CyferShepard/Jellystat) (2526 stars) - Jellystat is a free and open source Statistics App for Jellyfin
 - [jev-guard](https://github.com/leepokai/jev-guard) (156 stars) - Auto mode for every coding agent, built on Jev: risk-scores every tool call with session context (deny / ask / allow), flags prompt injection in results, checks skills and plugins. Claude Code, Codex, Copilot, Gemini, Cursor, pi, OpenCode, ACP.
-- [joi](https://github.com/hapijs/joi) (21165 stars) - The most powerful data validation library for JS
+- [joi](https://github.com/hapijs/joi) (21166 stars) - The most powerful data validation library for JS
 - [js-ipfs](https://github.com/ipfs/js-ipfs) (7382 stars) - IPFS implementation in JavaScript
-- [js-stack-from-scratch](https://github.com/verekia/js-stack-from-scratch) (20107 stars) - 🛠️⚡ Step-by-step tutorial to build a modern JavaScript stack.
-- [jsdom](https://github.com/jsdom/jsdom) (21769 stars) - A JavaScript implementation of various web standards, for use with Node.js
+- [js-stack-from-scratch](https://github.com/verekia/js-stack-from-scratch) (20108 stars) - 🛠️⚡ Step-by-step tutorial to build a modern JavaScript stack.
+- [jsdom](https://github.com/jsdom/jsdom) (21770 stars) - A JavaScript implementation of various web standards, for use with Node.js
 - [json-to-go](https://github.com/mholt/json-to-go) (4622 stars) - Translates JSON into a Go type in your browser instantly (original)
 - [jsonlint](https://github.com/zaach/jsonlint) (1986 stars) - A JSON parser and validator with a CLI.
-- [jsvu](https://github.com/GoogleChromeLabs/jsvu) (2037 stars) - JavaScript (engine) Version Updater
+- [jsvu](https://github.com/GoogleChromeLabs/jsvu) (2038 stars) - JavaScript (engine) Version Updater
 - [justice](https://github.com/okor/justice) (1431 stars) - Embeddable script for displaying web page performance metrics.
 - [kaiwa](https://github.com/getkaiwa/kaiwa) (1316 stars) - [UNMAINTAINED] A modern XMPP Web client
 - [Kaku](https://github.com/EragonJ/Kaku) (1084 stars) - 🎧 Kaku is a highly integrated music player supports different online platform like YouTube, SoundCloud, Vimeo and more. Available on Mac, Windows and Linux.
 - [kbf_qmk_converter](https://github.com/noroadsleft/kbf_qmk_converter) (25 stars) - A file that, ideally, converts the contents of a KBFirmware-format JSON file to QMK code.
 - [keyboard-layout-editor](https://github.com/ijprest/keyboard-layout-editor) (1529 stars) - Web application to enable the design & editing of keyboard layouts
-- [keystone-classic](https://github.com/keystonejs/keystone-classic) (14478 stars) - Node.js CMS and web app framework
+- [keystone-classic](https://github.com/keystonejs/keystone-classic) (14477 stars) - Node.js CMS and web app framework
 - [kibana-dashboards](https://github.com/markwalkom/kibana-dashboards) (184 stars) - A collection of Kibana 3.X dashboards from the community
 - [kimchi](https://github.com/kimchi-project/kimchi) (3195 stars) - An HTML5 management interface for KVM guests
 - [kimetrak](https://github.com/davlgd/kimetrak) (84 stars) - Quels sont les services qui vous pistent en ligne ? On vous aide à le découvrir. Par l'équipe de Nextinpact
-- [knex](https://github.com/knex/knex) (20332 stars) - A query builder for PostgreSQL, MySQL, CockroachDB, SQL Server, SQLite3 and Oracle, designed to be flexible, portable, and fun to use.
+- [knex](https://github.com/knex/knex) (20335 stars) - A query builder for PostgreSQL, MySQL, CockroachDB, SQL Server, SQLite3 and Oracle, designed to be flexible, portable, and fun to use.
 - [komanda](https://github.com/djcas9/komanda) (1763 stars) - The IRC Client For Developers
-- [koodo-reader](https://github.com/koodo-reader/koodo-reader) (29054 stars) - A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web
-- [kroki](https://github.com/yuzutech/kroki) (4420 stars) - Creates diagrams from textual descriptions!
+- [koodo-reader](https://github.com/koodo-reader/koodo-reader) (29067 stars) - A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web
+- [kroki](https://github.com/yuzutech/kroki) (4423 stars) - Creates diagrams from textual descriptions!
 - [ksql](https://github.com/brendandburns/ksql) (138 stars) - Query Kubernetes API objects using SQL.
 - [kube-tf-reconciler](https://github.com/LEGO/kube-tf-reconciler) (226 stars) - Kubernetes Operator for reconciling terraform resources
 - [kubeasy](https://github.com/marcenacp/kubeasy) (48 stars) - ⛅️ Immersive command-line interface to manage Kubernetes cloud clusters
-- [KubeDiagrams](https://github.com/philippemerle/KubeDiagrams) (2740 stars) - Generate Kubernetes architecture diagrams from Kubernetes manifest files, kustomization files, Helm charts, helmfiles, and actual cluster state
+- [KubeDiagrams](https://github.com/philippemerle/KubeDiagrams) (2739 stars) - Generate Kubernetes architecture diagrams from Kubernetes manifest files, kustomization files, Helm charts, helmfiles, and actual cluster state
 - [kubelive](https://github.com/ameerthehacker/kubelive) (606 stars) - kubectl tool reinvented to be more reactive and interactive :fire:
 - [kubernator](https://github.com/smpio/kubernator) (475 stars) - Alternative Kubernetes UI
 - [kubernetes-external-secrets](https://github.com/external-secrets/kubernetes-external-secrets) (2575 stars) - Integrate external secret management systems with Kubernetes
 - [kubevirt-manager](https://github.com/kubevirt-manager/kubevirt-manager) (284 stars) - Kubevirt Web UI / Web Interface Manager
-- [kutt](https://github.com/thedevs-network/kutt) (11228 stars) - Free Modern URL Shortener.
+- [kutt](https://github.com/thedevs-network/kutt) (11233 stars) - Free Modern URL Shortener.
 - [kyma](https://github.com/kyma-project/kyma) (1561 stars) - Kyma is an opinionated set of Kubernetes-based modular building blocks, including all necessary capabilities to develop and run enterprise-grade cloud-native applications.
 - [laverna](https://github.com/Laverna/laverna) (9156 stars) - Laverna is a JavaScript note taking application with Markdown editor and encryption support. Consider it like open source alternative to Evernote.
-- [lax.js](https://github.com/alexfoxy/lax.js) (10448 stars) - Simple & lightweight (<4kb gzipped) vanilla JavaScript library to create smooth & beautiful animations when you scroll.
+- [lax.js](https://github.com/alexfoxy/lax.js) (10450 stars) - Simple & lightweight (<4kb gzipped) vanilla JavaScript library to create smooth & beautiful animations when you scroll.
 - [learn-react-app](https://github.com/tyroprogrammer/learn-react-app) (3837 stars) - Application that will help you learn React fundamentals. Install this application locally - there's tutorial, code snippets and exercises. The main objective of this project is to help you get off the ground with React!
 - [learntocrypto](https://github.com/sodium-friends/learntocrypto) (1664 stars) - Learn to crypto workshop
 - [lebab](https://github.com/lebab/lebab) (5627 stars) - Turn your ES5 code into readable ES6. Lebab does the opposite of what Babel does.
-- [lets-chat](https://github.com/sdelements/lets-chat) (9783 stars) - Self-hosted chat app for small teams
-- [lighthouse](https://github.com/GoogleChrome/lighthouse) (31256 stars) - Automated auditing, performance metrics, and best practices for the web.
+- [lets-chat](https://github.com/sdelements/lets-chat) (9781 stars) - Self-hosted chat app for small teams
+- [lighthouse](https://github.com/GoogleChrome/lighthouse) (31276 stars) - Automated auditing, performance metrics, and best practices for the web.
 - [lint-staged](https://github.com/lint-staged/lint-staged) (14767 stars) - 🚫💩 — Run tasks like formatters and linters against files staged in Git
 - [llm-comparator](https://github.com/PAIR-code/llm-comparator) (524 stars) - LLM Comparator is an interactive data visualization tool for evaluating and analyzing LLM responses side-by-side, developed by the PAIR team.
 - [llm-leaderboard](https://github.com/JonathanChavezTamales/llm-leaderboard) (355 stars) - A comprehensive set of LLM benchmark scores and provider prices. (deprecated, read more in README)
 - [lockbox-extension](https://github.com/mozilla-lockwise/lockbox-extension) (127 stars) - Experimental Firefox extension for login management experiences, not being actively developed
 - [LokiJS](https://github.com/techfort/LokiJS) (6817 stars) - javascript embeddable / in-memory database
 - [loopback](https://github.com/strongloop/loopback) (13136 stars) - LoopBack makes it easy to build modern applications that require complex integrations.
-- [lowdb](https://github.com/typicode/lowdb) (22576 stars) - Simple and fast JSON database
 - [lusca](https://github.com/krakenjs/lusca) (1771 stars) - Application security for express apps.
 - [Manta](https://github.com/hql287/Manta) (5489 stars) - 🎉 Flexible invoicing desktop app with beautiful & customizable templates.
-- [marko](https://github.com/marko-js/marko) (14480 stars) - A declarative, HTML-based language that makes building web apps fun
-- [materialize](https://github.com/Dogfalo/materialize) (38763 stars) - Materialize, a CSS Framework based on Material Design
-- [mdx](https://github.com/mdx-js/mdx) (19877 stars) - Markdown for the component era
-- [mermaid-cli](https://github.com/mermaid-js/mermaid-cli) (5205 stars) - Command line tool for the Mermaid library
+- [marko](https://github.com/marko-js/marko) (14481 stars) - A declarative, HTML-based language that makes building web apps fun
+- [materialize](https://github.com/Dogfalo/materialize) (38762 stars) - Materialize, a CSS Framework based on Material Design
+- [mdx](https://github.com/mdx-js/mdx) (19881 stars) - Markdown for the component era
+- [mermaid-cli](https://github.com/mermaid-js/mermaid-cli) (5207 stars) - Command line tool for the Mermaid library
 - [metalnx-web](https://github.com/irods-contrib/metalnx-web) (39 stars) - Metalnx Web GUI for iRODS
-- [metalsmith](https://github.com/metalsmith/metalsmith) (7814 stars) - An extremely simple, pluggable static site generator for Node.js
-- [meteor](https://github.com/meteor/meteor) (44786 stars) - Meteor, the JavaScript App Platform
+- [metalsmith](https://github.com/metalsmith/metalsmith) (7815 stars) - An extremely simple, pluggable static site generator for Node.js
+- [meteor](https://github.com/meteor/meteor) (44787 stars) - Meteor, the JavaScript App Platform
 - [min](https://github.com/minbrowser/min) (9275 stars) - A fast, minimal browser that protects your privacy
-- [mocha](https://github.com/mochajs/mocha) (22909 stars) - ☕️ Classic, reliable, trusted test framework for Node.js and the browser
-- [monaco-editor](https://github.com/microsoft/monaco-editor) (47028 stars) - A browser based code editor
+- [mocha](https://github.com/mochajs/mocha) (22908 stars) - ☕️ Classic, reliable, trusted test framework for Node.js and the browser
+- [monaco-editor](https://github.com/microsoft/monaco-editor) (47039 stars) - A browser based code editor
 - [mongo-express](https://github.com/mongo-express/mongo-express) (5987 stars) - Web-based MongoDB admin interface, written with Node.js and Express
-- [mongotron](https://github.com/officert/mongotron) (2663 stars) - Cross platform Mongo DB management
+- [mongotron](https://github.com/officert/mongotron) (2662 stars) - Cross platform Mongo DB management
 - [mosca](https://github.com/moscajs/mosca) (3175 stars) - MQTT broker as a module
 - [mozaik](https://github.com/plouc/mozaik) (3592 stars) - Mozaïk is a tool based on nodejs / react / redux / nivo / d3 to easily craft beautiful dashboards
-- [mStream](https://github.com/IrosTheBeggar/mStream) (2443 stars) - The easiest music streaming server available
-- [nanoid](https://github.com/ai/nanoid) (27151 stars) - A tiny (118 bytes), secure, URL-friendly, unique string ID generator for JavaScript
+- [mStream](https://github.com/IrosTheBeggar/mStream) (2445 stars) - The easiest music streaming server available
+- [nanoid](https://github.com/ai/nanoid) (27153 stars) - A tiny (118 bytes), secure, URL-friendly, unique string ID generator for JavaScript
 - [natsboard](https://github.com/devfacet/natsboard) (382 stars) - Dashboard for monitoring NATS (an open source messaging system)
 - [ncc](https://github.com/vercel/ncc) (9839 stars) - Compile a Node.js project into a single file. Supports TypeScript, binary addons, dynamic requires.
 - [nci-ansible-ui](https://github.com/node-ci/nci-ansible-ui) (254 stars) - Simple web interface for running Ansible playbooks
-- [ndb](https://github.com/GoogleChromeLabs/ndb) (10853 stars) - ndb is an improved debugging experience for Node.js, enabled by Chrome DevTools
+- [ndb](https://github.com/GoogleChromeLabs/ndb) (10852 stars) - ndb is an improved debugging experience for Node.js, enabled by Chrome DevTools
 - [neutrino](https://github.com/neutrinojs/neutrino) (3903 stars) - Create and build modern JavaScript projects with zero initial configuration.
-- [next.js](https://github.com/vercel/next.js) (143895 stars) - The React Framework
-- [nginxconfig.io](https://github.com/digitalocean/nginxconfig.io) (28231 stars) - ⚙️ NGINX config generator on steroids 💉
-- [nightwatch](https://github.com/nightwatchjs/nightwatch) (11953 stars) - Integrated end-to-end testing framework written in Node.js and using W3C Webdriver API. Developed at @browserstack
-- [nlp.js](https://github.com/axa-group/nlp.js) (6583 stars) - An NLP library for building bots, with entity extraction, sentiment analysis, automatic language identify, and so more
-- [node](https://github.com/nodejs/node) (124124 stars) - Node.js JavaScript runtime ✨🐢🚀✨
+- [next.js](https://github.com/vercel/next.js) (143925 stars) - The React Framework
+- [nginxconfig.io](https://github.com/digitalocean/nginxconfig.io) (28232 stars) - ⚙️ NGINX config generator on steroids 💉
+- [nightwatch](https://github.com/nightwatchjs/nightwatch) (11955 stars) - Integrated end-to-end testing framework written in Node.js and using W3C Webdriver API. Developed at @browserstack
+- [nlp.js](https://github.com/axa-group/nlp.js) (6585 stars) - An NLP library for building bots, with entity extraction, sentiment analysis, automatic language identify, and so more
+- [node](https://github.com/nodejs/node) (124187 stars) - Node.js JavaScript runtime ✨🐢🚀✨
 - [node-castv2](https://github.com/thibauts/node-castv2) (793 stars) - An implementation of the Chromecast CASTV2 protocol
-- [node-clinic](https://github.com/clinicjs/node-clinic) (5944 stars) - Clinic.js diagnoses your Node.js performance issues
+- [node-clinic](https://github.com/clinicjs/node-clinic) (5945 stars) - Clinic.js diagnoses your Node.js performance issues
 - [node-convict](https://github.com/mozilla/node-convict) (2372 stars) - Featureful configuration management library for Node.js
 - [node-docker-registry-client](https://github.com/TritonDataCenter/node-docker-registry-client) (68 stars) - node.js client for the docker registry
 - [node-express-api-auth](https://github.com/ylorenzana/node-express-api-auth) (222 stars) - Boilerplate for API auth following secure standards. Includes user registration/login and authentication using bearer tokens and CSRF protection using CSRF-tokens.
-- [node-http-proxy](https://github.com/http-party/node-http-proxy) (14117 stars) - A full-featured http proxy for node.js
+- [node-http-proxy](https://github.com/http-party/node-http-proxy) (14116 stars) - A full-featured http proxy for node.js
 - [node-i3](https://github.com/sidorares/node-i3) (32 stars) - i3-ipc node.js client
 - [node-jose](https://github.com/cisco/node-jose) (721 stars) - Unknown
 - [node-mitm](https://github.com/moll/node-mitm) (657 stars) - Intercept and mock outgoing Node.js network TCP connections and HTTP requests for testing. Intercepts and gives you a Net.Socket, Http.IncomingMessage and Http.ServerResponse to test and respond with. Super useful when testing code that hits remote servers.
-- [node-postgres](https://github.com/brianc/node-postgres) (13248 stars) - PostgreSQL client for node.js.
-- [node-red](https://github.com/node-red/node-red) (23907 stars) - Low-code programming for event-driven applications
+- [node-postgres](https://github.com/brianc/node-postgres) (13249 stars) - PostgreSQL client for node.js.
+- [node-red](https://github.com/node-red/node-red) (23915 stars) - Low-code programming for event-driven applications
 - [node-restify](https://github.com/restify/node-restify) (10695 stars) - The future of Node.js REST development
 - [node-sec-roadmap](https://github.com/google/node-sec-roadmap) (170 stars) - Some thoughts on how Node.js might respond to a changing security environment
-- [node-skills](https://github.com/jasnell/node-skills) (88 stars) - Unknown
+- [node-skills](https://github.com/jasnell/node-skills) (90 stars) - Unknown
 - [node-solid-server](https://github.com/nodeSolidServer/node-solid-server) (1800 stars) - Solid server on top of the file-system in NodeJS
 - [node-tunnel](https://github.com/koichik/node-tunnel) (533 stars) - Node HTTP/HTTPS Agents for tunneling proxies
 - [node-x11](https://github.com/sidorares/node-x11) (543 stars) - X11 node.js network protocol client
-- [NodeBB](https://github.com/NodeBB/NodeBB) (15256 stars) - Node.js based forum software built for the modern web
+- [NodeBB](https://github.com/NodeBB/NodeBB) (15255 stars) - Node.js based forum software built for the modern web
 - [nodejs-dashboard](https://github.com/FormidableLabs/nodejs-dashboard) (3873 stars) -  Telemetry dashboard for node.js apps from the terminal!
 - [nsp](https://github.com/nodesecurity/nsp) (1650 stars) - node security platform command-line tool
 - [nue](https://github.com/nuejs/nue) (8801 stars) - Fastest way to build modern websites
 - [NWPerf](https://github.com/EMSL-MSC/NWPerf) (9 stars) - Cluster performance visualization
-- [nyc](https://github.com/istanbuljs/nyc) (5760 stars) - the Istanbul command line interface
+- [nyc](https://github.com/istanbuljs/nyc) (5761 stars) - the Istanbul command line interface
 - [nylas-mail](https://github.com/nylas/nylas-mail) (24721 stars) - :love_letter: An extensible desktop mail app built on the modern web.  Forks welcome!
 - [Nyuu](https://github.com/animetosho/Nyuu) (295 stars) - Flexible usenet binary posting tool
 - [omgopass](https://github.com/omgovich/omgopass) (243 stars) - *️⃣ A tiny memorable password generator for Node.js and browsers
 - [open-m-monit](https://github.com/littlemaneuver/open-m-monit) (77 stars) - opensource version of m/monit
 - [opencode-devcontainers](https://github.com/athal7/opencode-devcontainers) (225 stars) - Run multiple devcontainer instances with auto-assigned ports for OpenCode
 - [openKB](https://github.com/mrvautin/openKB) (664 stars) - Open Source Nodejs Markdown based knowledge base (FAQ) app
-- [openlayers](https://github.com/openlayers/openlayers) (12693 stars) - OpenLayers
-- [openmct](https://github.com/nasa/openmct) (13236 stars) - A web based mission control framework. 
-- [OpenSign](https://github.com/OpenSignLabs/OpenSign) (7370 stars) - 🔥 The free & Open Source DocuSign alternative
+- [openlayers](https://github.com/openlayers/openlayers) (12696 stars) - OpenLayers
+- [openmct](https://github.com/nasa/openmct) (13239 stars) - A web based mission control framework. 
+- [OpenSign](https://github.com/OpenSignLabs/OpenSign) (7375 stars) - 🔥 The free & Open Source DocuSign alternative
 - [orbitdb](https://github.com/orbitdb/orbitdb) (8826 stars) - Peer-to-Peer Databases for the Decentralized Web
 - [owasp-threat-dragon](https://github.com/mike-goodwin/owasp-threat-dragon) (485 stars) - An open source, online threat modelling tool from OWASP
 - [oz](https://github.com/outmoded/oz) (1509 stars) - Web Authorization Protocol
-- [p-limit](https://github.com/sindresorhus/p-limit) (2948 stars) - Run multiple promise-returning & async functions with limited concurrency
-- [PairDrop](https://github.com/schlagmichdoch/PairDrop) (11942 stars) - PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.
-- [PaperWM](https://github.com/paperwm/PaperWM) (4402 stars) - Tiled scrollable window management for GNOME Shell
+- [p-limit](https://github.com/sindresorhus/p-limit) (2950 stars) - Run multiple promise-returning & async functions with limited concurrency
+- [PairDrop](https://github.com/schlagmichdoch/PairDrop) (11958 stars) - PairDrop: Transfer Files Cross-Platform. No Setup, No Signup.
+- [PaperWM](https://github.com/paperwm/PaperWM) (4403 stars) - Tiled scrollable window management for GNOME Shell
 - [passport-azure-ad-oauth2](https://github.com/auth0/passport-azure-ad-oauth2) (61 stars) - OAuth 2.0 authentication Passport strategies for Windows Azure Active Directory
-- [patchwork](https://github.com/ssbc/patchwork) (3566 stars) - A decentralized messaging and sharing app built on top of Secure Scuttlebutt (SSB).
+- [patchwork](https://github.com/ssbc/patchwork) (3565 stars) - A decentralized messaging and sharing app built on top of Secure Scuttlebutt (SSB).
 - [peers](https://github.com/hyperboria/peers) (203 stars) - A geographically sorted list of public peering credentials for joining Hyperboria
 - [pflames](https://github.com/bengl/pflames) (33 stars) - Easy flamegraphs!
 - [pifi-radio](https://github.com/rc2dev/pifi-radio) (38 stars) - MPD web client to listen to radio, written in React and Sinatra.
 - [pino](https://github.com/pinojs/pino) (18328 stars) - 🌲 super fast, all natural json logger
-- [platformatic](https://github.com/platformatic/platformatic) (2200 stars) - Platformatic Open Source monorepo!
+- [platformatic](https://github.com/platformatic/platformatic) (2201 stars) - Platformatic Open Source monorepo!
 - [plenti](https://github.com/plentico/plenti) (1078 stars) - Pure Go SSG with reactive frontend using Pico & Pattr
-- [pm2](https://github.com/Unitech/pm2) (43343 stars) - Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer.
-- [poisontap](https://github.com/samyk/poisontap) (6484 stars) - Exploits locked/password protected computers over USB, drops persistent WebSocket-based backdoor, exposes internal router, and siphons cookies using Raspberry Pi Zero & Node.js.
+- [pm2](https://github.com/Unitech/pm2) (43344 stars) - Node.js/Typescript/Bun Production Process Manager with a built-in Load Balancer.
+- [poisontap](https://github.com/samyk/poisontap) (6483 stars) - Exploits locked/password protected computers over USB, drops persistent WebSocket-based backdoor, exposes internal router, and siphons cookies using Raspberry Pi Zero & Node.js.
 - [polacode](https://github.com/octref/polacode) (6834 stars) - 📸 Polaroid for your code
-- [polka](https://github.com/lukeed/polka) (5641 stars) - A micro web server so fast, it'll make you dance! :dancers:
-- [pollyjs](https://github.com/Netflix/pollyjs) (10252 stars) - Record, Replay, and Stub HTTP Interactions.
-- [ponytail](https://github.com/DietrichGebert/ponytail) (202738 stars) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
+- [polka](https://github.com/lukeed/polka) (5650 stars) - A micro web server so fast, it'll make you dance! :dancers:
+- [pollyjs](https://github.com/Netflix/pollyjs) (10254 stars) - Record, Replay, and Stub HTTP Interactions.
+- [ponytail](https://github.com/DietrichGebert/ponytail) (203619 stars) - Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 - [popular-movies](https://github.com/sjlu/popular-movies) (432 stars) - Tries to create a list of popular movies based on a series of heuristics
-- [pouchdb](https://github.com/apache/pouchdb) (17634 stars) - :kangaroo: - PouchDB is a pocket-sized database.
-- [preact](https://github.com/preactjs/preact) (39032 stars) - ⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM.
+- [pouchdb](https://github.com/apache/pouchdb) (17637 stars) - :kangaroo: - PouchDB is a pocket-sized database.
+- [preact](https://github.com/preactjs/preact) (39036 stars) - ⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM.
 - [preoom](https://github.com/gajus/preoom) (55 stars) - Retrieves & observes Kubernetes Pod resource (CPU, memory) utilisation.
 - [prerender-loader](https://github.com/GoogleChromeLabs/prerender-loader) (1898 stars) - 📰 Painless universal pre-rendering for Webpack.
-- [prettier](https://github.com/prettier/prettier) (52481 stars) - Prettier is an opinionated code formatter.
+- [prettier](https://github.com/prettier/prettier) (52489 stars) - Prettier is an opinionated code formatter.
 - [pro-gallery](https://github.com/wix-incubator/pro-gallery) (279 stars) - Blazing fast & beautiful galleries built for the web
-- [project-guidelines](https://github.com/elsewhencode/project-guidelines) (29401 stars) - A set of best practices for JavaScript projects
+- [project-guidelines](https://github.com/elsewhencode/project-guidelines) (29402 stars) - A set of best practices for JavaScript projects
 - [promise-it-wont-hurt](https://github.com/stevekane/promise-it-wont-hurt) (736 stars) - A Workshopper module that teaches you to use promises in javascript
 - [psi](https://github.com/GoogleChromeLabs/psi) (3096 stars) - PageSpeed Insights Reporting for Node
 - [pure](https://github.com/pure-css/pure) (23713 stars) - A set of small, responsive CSS modules that you can use in every web project.
 - [quarry](https://github.com/normanjoyner/quarry) (145 stars) - A rock solid, dynamic DNS server with swappable backends and CRUD API
-- [quickchart](https://github.com/typpo/quickchart) (2057 stars) - Chart image and QR code web API
-- [quicklink](https://github.com/GoogleChromeLabs/quicklink) (11312 stars) - ⚡️Faster subsequent page-loads by prefetching in-viewport links during idle time
+- [quickchart](https://github.com/typpo/quickchart) (2058 stars) - Chart image and QR code web API
+- [quicklink](https://github.com/GoogleChromeLabs/quicklink) (11314 stars) - ⚡️Faster subsequent page-loads by prefetching in-viewport links during idle time
 - [random-useragent](https://github.com/skratchdot/random-useragent) (257 stars) - Get a random user agent (with an optional filter to select from a specific set of user agents).
 - [rapid.js](https://github.com/rapidjs/rapid.js) (697 stars) - An ORM-like Interface and a Router For Your API Requests
 - [rapidfireai](https://github.com/RapidFireAI/rapidfireai) (178 stars) - RapidFire AI: Rapid AI Customization from RAG to Fine-Tuning
-- [react](https://github.com/react/react) (253011 stars) - The library for web and native user interfaces.
-- [react-in-patterns](https://github.com/krasimir/react-in-patterns) (13568 stars) - A free book that talks about design patterns/techniques used while developing with React.
-- [reaction](https://github.com/reactioncommerce/reaction) (12394 stars) - Project has been discontinued ////// Mailchimp Open Commerce is an API-first, headless commerce platform built using Node.js, React, GraphQL. Deployed via Docker and Kubernetes. 
-- [readability](https://github.com/mozilla/readability) (11568 stars) - A standalone version of the readability lib
+- [react](https://github.com/react/react) (253056 stars) - The library for web and native user interfaces.
+- [react-in-patterns](https://github.com/krasimir/react-in-patterns) (13570 stars) - A free book that talks about design patterns/techniques used while developing with React.
+- [reaction](https://github.com/reactioncommerce/reaction) (12395 stars) - Project has been discontinued ////// Mailchimp Open Commerce is an API-first, headless commerce platform built using Node.js, React, GraphQL. Deployed via Docker and Kubernetes. 
+- [readability](https://github.com/mozilla/readability) (11573 stars) - A standalone version of the readability lib
 - [relax](https://github.com/relax/relax) (8085 stars) - New generation CMS on top of React, Redux and GraphQL
-- [remote-jobs](https://github.com/remoteintech/remote-jobs) (41234 stars) - Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies
-- [retire.js](https://github.com/RetireJS/retire.js) (4218 stars) - scanner detecting the use of JavaScript libraries with known vulnerabilities. Can also generate an SBOM of the libraries it finds.
-- [rollup](https://github.com/rollup/rollup) (26319 stars) - Next-generation ES module bundler
+- [remote-jobs](https://github.com/remoteintech/remote-jobs) (41273 stars) - Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies
+- [retire.js](https://github.com/RetireJS/retire.js) (4220 stars) - scanner detecting the use of JavaScript libraries with known vulnerabilities. Can also generate an SBOM of the libraries it finds.
+- [rollup](https://github.com/rollup/rollup) (26318 stars) - Next-generation ES module bundler
 - [sails](https://github.com/balderdashy/sails) (22772 stars) - Realtime MVC Framework for Node.js
 - [SAM](https://github.com/riolet/SAM) (172 stars) - System Architecture Mapper
 - [sandstorm](https://github.com/sandstorm-io/sandstorm) (7081 stars) - Sandstorm is a self-hostable web productivity suite. It's implemented as a security-hardened web app package manager.
-- [screenity](https://github.com/alyssaxuu/screenity) (19020 stars) - The free and privacy-friendly screen recorder with no limits 🎥
+- [screenity](https://github.com/alyssaxuu/screenity) (19029 stars) - The free and privacy-friendly screen recorder with no limits 🎥
 - [screwdriver](https://github.com/screwdriver-cd/screwdriver) (1051 stars) - An open source build platform designed for continuous delivery.
 - [sdxjs](https://github.com/gvwilson/sdxjs) (96 stars) - Software Design by Example with JavaScript
 - [seagull](https://github.com/tobegit3hub/seagull) (1929 stars) - Friendly Web UI to manage and monitor docker
 - [secretin-app](https://github.com/secretin/secretin-app) (32 stars) - Open source secret manager with sharing capability
-- [security-audit-skill](https://github.com/cloudflare/security-audit-skill) (81034 stars) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-- [semantic-release](https://github.com/semantic-release/semantic-release) (24215 stars) - 📦🚀 Fully automated version management and package publishing
-- [send](https://github.com/timvisee/send) (5960 stars) - :mailbox_with_mail: Simple, private file sharing. Mirror of https://gitlab.com/timvisee/send
-- [server](https://github.com/franciscop/server) (3552 stars) - :desktop_computer: Simple and powerful server for Node.js
+- [security-audit-skill](https://github.com/cloudflare/security-audit-skill) (81631 stars) - A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
+- [semantic-release](https://github.com/semantic-release/semantic-release) (24219 stars) - 📦🚀 Fully automated version management and package publishing
+- [send](https://github.com/timvisee/send) (5961 stars) - :mailbox_with_mail: Simple, private file sharing. Mirror of https://gitlab.com/timvisee/send
 - [server](https://github.com/localtunnel/server) (3322 stars) - server for localtunnel.me
-- [serverless](https://github.com/serverless/serverless) (46932 stars) - ⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services.
+- [server](https://github.com/franciscop/server) (3552 stars) - :desktop_computer: Simple and powerful server for Node.js
+- [serverless](https://github.com/serverless/serverless) (46935 stars) - ⚡ Serverless Framework – Effortlessly build apps that auto-scale, incur zero costs when idle, and require minimal maintenance using AWS Lambda and other managed cloud services.
 - [serverless-dns](https://github.com/serverless-dns/serverless-dns) (3855 stars) - The RethinkDNS resolver that deploys to Cloudflare Workers, Deno Deploy, Fastly, and Fly.io
 - [shapez.io](https://github.com/tobspr-games/shapez.io) (7016 stars) - shapez is an open source base building game on Steam inspired by factorio!
 - [shout](https://github.com/erming/shout) (3582 stars) - Deprecated. See fork @ https://github.com/thelounge
 - [Sia-UI](https://github.com/NebulousLabs/Sia-UI) (386 stars) - A Graphical Frontend for Sia - https://sia.tech
 - [signale](https://github.com/klaudiosinani/signale) (9169 stars) - Highly configurable logging library
-- [SillyTavern](https://github.com/SillyTavern/SillyTavern) (36281 stars) - LLM Frontend for Power Users.
+- [SillyTavern](https://github.com/SillyTavern/SillyTavern) (36321 stars) - LLM Frontend for Power Users.
 - [sinon](https://github.com/sinonjs/sinon) (9749 stars) - Test spies, stubs and mocks for JavaScript.
 - [sitespeed.io](https://github.com/sitespeedio/sitespeed.io) (5055 stars) - sitespeed.io is an open-source tool for comprehensive web performance analysis, enabling you to test, monitor, and optimize your website’s speed using real browsers in various environments.
 - [size-plugin](https://github.com/GoogleChromeLabs/size-plugin) (1662 stars) - Track compressed Webpack asset sizes over time.
@@ -355,69 +354,69 @@
 - [sns-deploy](https://github.com/Bonfida/sns-deploy) (19 stars) - Unknown
 - [sodium-native](https://github.com/holepunchto/sodium-native) (335 stars) - Low level bindings for libsodium
 - [sourcebuster-js](https://github.com/alex35mil/sourcebuster-js) (421 stars) - Track the sources of your traffic
-- [SpaceX-API](https://github.com/r-spacex/SpaceX-API) (10917 stars) - :rocket: Open Source REST API for SpaceX launch, rocket, core, capsule, starlink, launchpad, and landing pad data.
+- [SpaceX-API](https://github.com/r-spacex/SpaceX-API) (10918 stars) - :rocket: Open Source REST API for SpaceX launch, rocket, core, capsule, starlink, launchpad, and landing pad data.
 - [Sparta](https://github.com/mweagle/Sparta) (710 stars) - go microservices, powered by AWS Lambda
-- [spectrum](https://github.com/withspectrum/spectrum) (10808 stars) - Simple, powerful online communities.
-- [sqlpad](https://github.com/sqlpad/sqlpad) (5180 stars) - Web-based SQL editor
+- [spectrum](https://github.com/withspectrum/spectrum) (10810 stars) - Simple, powerful online communities.
+- [sqlpad](https://github.com/sqlpad/sqlpad) (5181 stars) - Web-based SQL editor
 - [sqlScripts](https://github.com/shane-borden/sqlScripts) (62 stars) - Central collection of sql scripts that can help diagnose problems and expose metadata about various DBMS Products.
-- [sqtracker](https://github.com/tdjsnelling/sqtracker) (282 stars) - A modern private BitTorrent tracker platform
-- [ssb-server](https://github.com/ssbc/ssb-server) (1704 stars) - The gossip and replication server for Secure Scuttlebutt - a distributed social network
-- [ssh2](https://github.com/mscdex/ssh2) (5832 stars) - SSH2 client and server modules written in pure JavaScript for node.js
+- [sqtracker](https://github.com/tdjsnelling/sqtracker) (283 stars) - A modern private BitTorrent tracker platform
+- [ssb-server](https://github.com/ssbc/ssb-server) (1705 stars) - The gossip and replication server for Secure Scuttlebutt - a distributed social network
+- [ssh2](https://github.com/mscdex/ssh2) (5833 stars) - SSH2 client and server modules written in pure JavaScript for node.js
 - [standbot](https://github.com/bradleyboy/standbot) (10 stars) - Scheduled team standups in Slack
 - [stargate](https://github.com/stargate-protocol/stargate) (322 stars) - Unknown
-- [statsd](https://github.com/statsd/statsd) (18075 stars) - Daemon for easy but powerful stats aggregation
+- [statsd](https://github.com/statsd/statsd) (18078 stars) - Daemon for easy but powerful stats aggregation
 - [Stikked](https://github.com/claudehohl/Stikked) (989 stars) - An advanced and beautiful pastebin written in PHP
 - [store.js](https://github.com/marcuswestin/store.js) (13961 stars) - Cross-browser storage for all use cases, used across the web.
-- [storyboarder](https://github.com/wonderunit/storyboarder) (3976 stars) - ✏️ Storyboarder makes it easy to visualize a story as fast you can draw stick figures.
+- [storyboarder](https://github.com/wonderunit/storyboarder) (3979 stars) - ✏️ Storyboarder makes it easy to visualize a story as fast you can draw stick figures.
 - [streama](https://github.com/streamaserver/streama) (9826 stars) - Self hosted streaming media server. https://docs.streama-project.com/
-- [strider](https://github.com/Strider-CD/strider) (4560 stars) - Open Source Continuous Integration & Deployment Server
+- [strider](https://github.com/Strider-CD/strider) (4559 stars) - Open Source Continuous Integration & Deployment Server
 - [stylus](https://github.com/stylus/stylus) (11319 stars) - Expressive, robust, feature-rich CSS language built for nodejs
-- [Superalgos](https://github.com/Superalgos/Superalgos) (5832 stars) - Free, open-source crypto trading bot, automated bitcoin / cryptocurrency trading software, algorithmic trading bots. Visually design your crypto trading bot, leveraging an integrated charting system, data-mining, backtesting, paper trading, and multi-server crypto bot deployments.
-- [svelte](https://github.com/sveltejs/svelte) (90091 stars) - web development for the rest of us
+- [Superalgos](https://github.com/Superalgos/Superalgos) (5833 stars) - Free, open-source crypto trading bot, automated bitcoin / cryptocurrency trading software, algorithmic trading bots. Visually design your crypto trading bot, leveraging an integrated charting system, data-mining, backtesting, paper trading, and multi-server crypto bot deployments.
+- [svelte](https://github.com/sveltejs/svelte) (90160 stars) - web development for the rest of us
 - [swagger-editor](https://github.com/swagger-api/swagger-editor) (9478 stars) - Swagger Editor
 - [synmetrix](https://github.com/synmetrix/synmetrix) (627 stars) - Synmetrix – production-ready open source semantic layer on Cube
 - [sysdig-inspect](https://github.com/draios/sysdig-inspect) (1011 stars) - Sysdig Inspect - A powerful opensource interface for container troubleshooting and security investigation
-- [tabler-icons](https://github.com/tabler/tabler-icons) (22895 stars) - A set of over 6500 free MIT-licensed high-quality SVG icons for you to use in your web projects.
+- [tabler-icons](https://github.com/tabler/tabler-icons) (22917 stars) - A set of over 6500 free MIT-licensed high-quality SVG icons for you to use in your web projects.
 - [taiko](https://github.com/getgauge/taiko) (3667 stars) - A node.js library for testing modern web applications
 - [taskbook](https://github.com/klaudiosinani/taskbook) (9349 stars) - Tasks, boards & notes for the command-line habitat
 - [tellform](https://github.com/tellform/tellform) (3017 stars) - ✏️ Free Opensource Alternative to TypeForm or Google Forms ⛺
 - [terminal-kit](https://github.com/cronvel/terminal-kit) (3382 stars) - Terminal utilities for node.js
-- [terminator-themes](https://github.com/EliverLara/terminator-themes) (1220 stars) - :metal: The biggest collection of themes for Terminator terminal.
-- [tesseract.js](https://github.com/naptha/tesseract.js) (38880 stars) - Pure Javascript OCR for more than 100 Languages 📖🎉🖥
+- [terminator-themes](https://github.com/EliverLara/terminator-themes) (1221 stars) - :metal: The biggest collection of themes for Terminator terminal.
+- [tesseract.js](https://github.com/naptha/tesseract.js) (38883 stars) - Pure Javascript OCR for more than 100 Languages 📖🎉🖥
 - [TimelineJS](https://github.com/NUKnightLab/TimelineJS) (8916 stars) - TimelineJS: A Storytelling Timeline built in JavaScript. 
 - [top-user-agents](https://github.com/microlinkhq/top-user-agents) (385 stars) - Always up-to-date list of the top 100 most common browser user-agents for HTTP clients.
-- [transformer-explainer](https://github.com/poloclub/transformer-explainer) (9243 stars) - Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
-- [transformers.js](https://github.com/huggingface/transformers.js) (16462 stars) - State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!
-- [trust](https://github.com/ncase/trust) (6355 stars) - An interactive guide to the game theory of cooperation
-- [tududi](https://github.com/chrisvel/tududi) (3595 stars) - A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or hosted.
-- [turbo](https://github.com/hotwired/turbo) (7407 stars) - The speed of a single-page web application without having to write any JavaScript
+- [transformer-explainer](https://github.com/poloclub/transformer-explainer) (9250 stars) - Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
+- [transformers.js](https://github.com/huggingface/transformers.js) (16465 stars) - State-of-the-art Machine Learning for the web. Run 🤗 Transformers directly in your browser, with no need for a server!
+- [trust](https://github.com/ncase/trust) (6356 stars) - An interactive guide to the game theory of cooperation
+- [tududi](https://github.com/chrisvel/tududi) (3598 stars) - A calm, open system for organizing life and work. Tasks, projects, notes, areas, and smart workflows - self-hosted or hosted.
+- [turbo](https://github.com/hotwired/turbo) (7408 stars) - The speed of a single-page web application without having to write any JavaScript
 - [twit](https://github.com/ttezel/twit) (4283 stars) - Twitter API Client for node (REST & Streaming API)
-- [TypeChat](https://github.com/microsoft/TypeChat) (8695 stars) - TypeChat is a library that makes it easy to build natural language interfaces using types.
-- [typed.js](https://github.com/mattboldt/typed.js) (16279 stars) - A JavaScript Typing Animation Library
+- [TypeChat](https://github.com/microsoft/TypeChat) (8696 stars) - TypeChat is a library that makes it easy to build natural language interfaces using types.
+- [typed.js](https://github.com/mattboldt/typed.js) (16280 stars) - A JavaScript Typing Animation Library
 - [typeit](https://github.com/alexmacarthur/typeit) (3176 stars) - The most versatile JavaScript typewriter effect library on the planet.
 - [TypeScript-Vue-Starter](https://github.com/microsoft/TypeScript-Vue-Starter) (4411 stars) - A starter template for TypeScript and Vue with a detailed README describing how to use the two together.
-- [typography.js](https://github.com/KyleAMathews/typography.js) (3855 stars) - A powerful toolkit for building websites with beautiful design
+- [typography.js](https://github.com/KyleAMathews/typography.js) (3856 stars) - A powerful toolkit for building websites with beautiful design
 - [ui](https://github.com/criticalstack/ui) (30 stars) - Frontend, backend, and Helm chart for CS UI
 - [unirest-nodejs](https://github.com/Kong/unirest-nodejs) (951 stars) - Unirest in Node.js: Simplified, lightweight HTTP client library.
-- [uptime-kuma](https://github.com/louislam/uptime-kuma) (95095 stars) - A fancy self-hosted monitoring tool
+- [uptime-kuma](https://github.com/louislam/uptime-kuma) (95131 stars) - A fancy self-hosted monitoring tool
 - [UptimeKit-CLI](https://github.com/abhixdd/UptimeKit-CLI) (278 stars) - A modern, cross‑platform CLI to monitor websites and APIs. 
-- [user.js](https://github.com/arkenfox/user.js) (13013 stars) - Firefox privacy, security and anti-tracking: a comprehensive user.js template for configuration and hardening
-- [user.js](https://github.com/pyllyukko/user.js) (2900 stars) - user.js -- Firefox configuration hardening
+- [user.js](https://github.com/arkenfox/user.js) (13019 stars) - Firefox privacy, security and anti-tracking: a comprehensive user.js template for configuration and hardening
+- [user.js](https://github.com/pyllyukko/user.js) (2899 stars) - user.js -- Firefox configuration hardening
 - [v8n](https://github.com/imbrn/v8n) (4140 stars) - ☑️ JavaScript fluent validation library
 - [validate.js](https://github.com/ansman/validate.js) (2587 stars) - A declarative validation library written javascript
-- [validator.js](https://github.com/validatorjs/validator.js) (23735 stars) - String validation
-- [vuepress](https://github.com/vuejs/vuepress) (22713 stars) - 📝 Minimalistic Vue-powered static site generator
+- [validator.js](https://github.com/validatorjs/validator.js) (23734 stars) - String validation
+- [vuepress](https://github.com/vuejs/vuepress) (22712 stars) - 📝 Minimalistic Vue-powered static site generator
 - [walt](https://github.com/ballercat/walt) (4626 stars) - :zap: Walt is a JavaScript-like syntax for WebAssembly text format :zap:
-- [waterfox](https://github.com/BrowserWorks/waterfox) (6406 stars) - The official Waterfox 💧 source code repository
-- [Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) (97212 stars) - 24 Lessons, 12 Weeks, Get Started as a Web Developer
+- [waterfox](https://github.com/BrowserWorks/waterfox) (6410 stars) - The official Waterfox 💧 source code repository
+- [Web-Dev-For-Beginners](https://github.com/microsoft/Web-Dev-For-Beginners) (97217 stars) - 24 Lessons, 12 Weeks, Get Started as a Web Developer
 - [web-fingerprinting](https://github.com/abrahamjuliot/web-fingerprinting) (271 stars) - web fingerprinting research
 - [web-push](https://github.com/web-push-libs/web-push) (3584 stars) - Web Push library for Node.js
 - [webpack](https://github.com/vuejs-templates/webpack) (9598 stars) - A full-featured Webpack + vue-loader setup with hot reload, linting, testing & css extraction.
 - [webpack-command](https://github.com/webpack-contrib/webpack-command) (209 stars) - [DEPRECATED] Lightweight, modular, and opinionated webpack CLI that provides a superior experience
-- [webtorrent](https://github.com/webtorrent/webtorrent) (31484 stars) - ⚡️ Streaming torrent client for the web
+- [webtorrent](https://github.com/webtorrent/webtorrent) (31487 stars) - ⚡️ Streaming torrent client for the web
 - [webtorrent-cli](https://github.com/webtorrent/webtorrent-cli) (1394 stars) - WebTorrent, the streaming torrent client. For the command line.
-- [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) (10154 stars) - ❤️ Streaming torrent app for Mac, Windows, and Linux
-- [wekan](https://github.com/wekan/wekan) (21182 stars) - FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at https://wekan.fi/commercial-support/ only. Translation PRs to imports/i18n/data/en.i18n.json, other translations at https://app.transifex.com/wekan/wekan . No telemetry.
+- [webtorrent-desktop](https://github.com/webtorrent/webtorrent-desktop) (10157 stars) - ❤️ Streaming torrent app for Mac, Windows, and Linux
+- [wekan](https://github.com/wekan/wekan) (21184 stars) - FLOSS kanban, built with Meteor. Official Public Support at GitHub issues only. Official Private Pre-Paid Support at https://wekan.fi/commercial-support/ only. Translation PRs to imports/i18n/data/en.i18n.json, other translations at https://app.transifex.com/wekan/wekan . No telemetry.
 - [Winds](https://github.com/GetStream/Winds) (9078 stars) - A Beautiful Open Source RSS & Podcast App Powered by Getstream.io
 - [winterjs](https://github.com/wasmerio/winterjs) (3182 stars) - Winter is coming... ❄️
 - [wm-is-client](https://github.com/ibm-wm-transition/wm-is-client) (13 stars) - Node.js package for invoking Integration Server services.
@@ -427,4 +426,4 @@
 - [yaml-js](https://github.com/connec/yaml-js) (68 stars) - A port of PyYAML to CommonJS
 - [You-Dont-Need-jQuery](https://github.com/camsong/You-Dont-Need-jQuery) (20123 stars) - Examples of how to do query, style, dom, ajax, event etc like jQuery with plain javascript.
 - [zerorpc-node](https://github.com/0rpc/zerorpc-node) (709 stars) - zerorpc for node.js
-- [zx](https://github.com/google/zx) (45876 stars) - A tool for writing better scripts
+- [zx](https://github.com/google/zx) (45878 stars) - A tool for writing better scripts

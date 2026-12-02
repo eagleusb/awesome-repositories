@@ -1,21 +1,21 @@
 ## Lua (20 repositories) 
 - [APIcast](https://github.com/3scale/APIcast) (323 stars) - 3scale API Gateway
-- [apisix](https://github.com/apache/apisix) (17393 stars) - The Cloud-Native API Gateway and AI Gateway
-- [AstroNvim](https://github.com/AstroNvim/AstroNvim) (14489 stars) - AstroNvim is an aesthetic and feature-rich neovim config that is extensible and easy to use with a great set of plugins 
+- [apisix](https://github.com/apache/apisix) (17394 stars) - The Cloud-Native API Gateway and AI Gateway
+- [AstroNvim](https://github.com/AstroNvim/AstroNvim) (14487 stars) - AstroNvim is an aesthetic and feature-rich neovim config that is extensible and easy to use with a great set of plugins 
 - [awesome](https://github.com/awesomeWM/awesome) (7008 stars) - awesome window manager
 - [haproxy-lua-acme](https://github.com/haproxytech/haproxy-lua-acme) (104 stars) - Unknown
 - [haproxy-lua-oauth](https://github.com/haproxytech/haproxy-lua-oauth) (118 stars) - JWT Validation implementation for HAProxy Lua host
-- [kong](https://github.com/Kong/kong) (44437 stars) - 🦍 The API and AI Gateway
-- [LazyVim](https://github.com/LazyVim/LazyVim) (27938 stars) - Neovim config for the lazy
+- [kong](https://github.com/Kong/kong) (44440 stars) - 🦍 The API and AI Gateway
+- [LazyVim](https://github.com/LazyVim/LazyVim) (27944 stars) - Neovim config for the lazy
 - [lite](https://github.com/rxi/lite) (8244 stars) - A lightweight text editor written in Lua
 - [lsyncd](https://github.com/lsyncd/lsyncd) (6079 stars) - Lsyncd (Live Syncing Daemon) synchronizes local directories with remote targets
 - [lua-resty-openidc](https://github.com/zmartzone/lua-resty-openidc) (1070 stars) - OpenID Connect Relying Party and OAuth 2.0 Resource Server implementation in Lua for NGINX / OpenResty
 - [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) (8206 stars) - A blazing fast and easy to configure neovim statusline plugin written in pure lua.
 - [mise-nix](https://github.com/jbadeau/mise-nix) (231 stars) - A backend plugin for Mise that allows you to install and manage packages using Nix
-- [ntopng](https://github.com/ntop/ntopng) (8378 stars) - Web-based Traffic and Cybersecurity Network Traffic Monitoring
+- [ntopng](https://github.com/ntop/ntopng) (8380 stars) - Web-based Traffic and Cybersecurity Network Traffic Monitoring
 - [nvim-hardline](https://github.com/ojroques/nvim-hardline) (214 stars) - A simple Neovim statusline
-- [packer.nvim](https://github.com/wbthomason/packer.nvim) (8081 stars) - A use-package inspired plugin manager for Neovim. Uses native packages, supports Luarocks dependencies, written in Lua, allows for expressive config
+- [packer.nvim](https://github.com/wbthomason/packer.nvim) (8080 stars) - A use-package inspired plugin manager for Neovim. Uses native packages, supports Luarocks dependencies, written in Lua, allows for expressive config
 - [paq-nvim](https://github.com/savq/paq-nvim) (704 stars) - 🌚  Neovim package manager
 - [tarantool](https://github.com/tarantool/tarantool) (3689 stars) - Get your data in RAM. Get compute close to data. Enjoy the performance.
-- [tl](https://github.com/teal-language/tl) (3027 stars) - The compiler for Teal, a typed dialect of Lua
+- [tl](https://github.com/teal-language/tl) (3029 stars) - The compiler for Teal, a typed dialect of Lua
 - [WireHub](https://github.com/gawen/WireHub) (502 stars) - 🌍 Decentralized, peer-to-peer and secure overlay networks

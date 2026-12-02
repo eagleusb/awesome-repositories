@@ -1,548 +1,549 @@
-## Rust (547 repositories) 
+## Rust (548 repositories) 
 - [adm-controller](https://github.com/kubewarden/adm-controller) (248 stars) - Manage admission policies in your Kubernetes cluster with ease
-- [agent-access](https://github.com/bitwarden/agent-access) (747 stars) - Agent Access is an open protocol, CLI tool, and SDK to provide agents with credentials without exposing their entire vault
-- [agent-browser](https://github.com/vercel-labs/agent-browser) (54942 stars) - Browser automation CLI for AI agents
-- [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) (4790 stars) -  A protocol for connecting any editor to any agent
-- [agentgateway](https://github.com/agentgateway/agentgateway) (6568 stars) - Next Generation Agentic Proxy for AI Agents and MCP servers
-- [agentos](https://github.com/rivet-dev/agentos) (4930 stars) - Tiny, fast, Linux-compatible sandboxes. Powered by WebAssembly.
-- [agnos](https://github.com/krtab/agnos) (360 stars) - Obtain (wildcard) certificates from let's encrypt using dns-01 without the need for API access to your DNS provider.
+- [agent-access](https://github.com/bitwarden/agent-access) (750 stars) - Agent Access is an open protocol, CLI tool, and SDK to provide agents with credentials without exposing their entire vault
+- [agent-browser](https://github.com/vercel-labs/agent-browser) (55159 stars) - Browser automation CLI for AI agents
+- [agent-client-protocol](https://github.com/agentclientprotocol/agent-client-protocol) (4798 stars) -  A protocol for connecting any editor to any agent
+- [agent-desktop](https://github.com/vercel-labs/agent-desktop) (27793 stars) - Computer use CLI for AI agents
+- [agentgateway](https://github.com/agentgateway/agentgateway) (6605 stars) - Next Generation Agentic Proxy for AI Agents and MCP servers
+- [agentos](https://github.com/rivet-dev/agentos) (4936 stars) - Tiny, fast, Linux-compatible sandboxes. Powered by WebAssembly.
+- [agnos](https://github.com/krtab/agnos) (361 stars) - Obtain (wildcard) certificates from let's encrypt using dns-01 without the need for API access to your DNS provider.
 - [ahnlich](https://github.com/deven96/ahnlich) (249 stars) - Suite of tools containing an in-memory vector datastore and AI proxy
 - [ai-memory-mcp](https://github.com/alphaonedev/ai-memory-mcp) (60 stars) - Persistent memory for any AI — MCP server, HTTP API, CLI. Works with Claude, ChatGPT, Grok, Gemini, Codex, Cursor, OpenClaw, and any MCP client. One Rust binary; SQLite or PostgreSQL + Apache AGE + pgvector; rust-a2a wake plane. Apache-2.0.
 - [akri](https://github.com/project-akri/akri) (1267 stars) - A Kubernetes Resource Interface for the Edge
-- [alacritty](https://github.com/alacritty/alacritty) (66416 stars) - A cross-platform, OpenGL terminal emulator.
-- [alien](https://github.com/alienplatform/alien) (256 stars) - Infrastructure for software outside your cloud
+- [alacritty](https://github.com/alacritty/alacritty) (66452 stars) - A cross-platform, OpenGL terminal emulator.
+- [alien](https://github.com/alienplatform/alien) (257 stars) - Infrastructure for software outside your cloud
 - [am-i-isolated](https://github.com/edera-dev/am-i-isolated) (324 stars) - Validate the isolation posture of your container environment.
 - [angle-grinder](https://github.com/rcoh/angle-grinder) (3769 stars) - Slice and dice logs on the command line
-- [anki](https://github.com/ankitects/anki) (33157 stars) - Anki is a smart spaced repetition flashcard program
-- [anylinuxfs](https://github.com/nohajc/anylinuxfs) (1708 stars) - macOS: mount any linux-supported filesystem read/write using NFS and a microVM
+- [anki](https://github.com/ankitects/anki) (33185 stars) - Anki is a smart spaced repetition flashcard program
+- [anylinuxfs](https://github.com/nohajc/anylinuxfs) (1710 stars) - macOS: mount any linux-supported filesystem read/write using NFS and a microVM
 - [appview](https://github.com/colibri-social/appview) (24 stars) - The AppView (backend server) for Colibri
 - [aquatic](https://github.com/greatest-ape/aquatic) (632 stars) - High-performance open BitTorrent tracker (UDP, HTTP, WebTorrent)
 - [Arcadia](https://github.com/Arcadia-Solutions/Arcadia) (367 stars) - Content-agnostic torrent site & tracker framework
-- [arnis](https://github.com/louis-e/arnis) (18955 stars) - Generate any location from the real world in Minecraft with a high level of detail.
-- [arroyo](https://github.com/ArroyoSystems/arroyo) (5088 stars) - Distributed stream processing engine in Rust
-- [asciinema](https://github.com/asciinema/asciinema) (17999 stars) - Terminal session recorder, streamer and player 📹
+- [arnis](https://github.com/louis-e/arnis) (18978 stars) - Generate any location from the real world in Minecraft with a high level of detail.
+- [arroyo](https://github.com/ArroyoSystems/arroyo) (5091 stars) - Distributed stream processing engine in Rust
+- [asciinema](https://github.com/asciinema/asciinema) (18004 stars) - Terminal session recorder, streamer and player 📹
 - [asroute](https://github.com/stevenpack/asroute) (155 stars) - Interpret traceroute output to show names of ASN traversed
-- [ast-grep](https://github.com/ast-grep/ast-grep) (16802 stars) - ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust
-- [asusctl](https://github.com/OpenGamingCollective/asusctl) (707 stars) - Daemon and tools to control your ASUS ROG laptop. Supersedes rog-core.
+- [ast-grep](https://github.com/ast-grep/ast-grep) (16831 stars) - ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust
+- [asusctl](https://github.com/OpenGamingCollective/asusctl) (710 stars) - Daemon and tools to control your ASUS ROG laptop. Supersedes rog-core.
 - [atm0s-media-server](https://github.com/8xFF/atm0s-media-server) (332 stars) - Decentralized, Global-Scale Media Server written in Rust (WebRTC/Whip/Whep/Rtmp/Sip)
-- [atuin](https://github.com/atuinsh/atuin) (32769 stars) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
-- [aube](https://github.com/aubepkg/aube) (2082 stars) - A fast Node.js package manager
+- [atuin](https://github.com/atuinsh/atuin) (32810 stars) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
+- [aube](https://github.com/aubepkg/aube) (2085 stars) - A fast Node.js package manager
 - [aurae](https://github.com/aurae-runtime/aurae) (1920 stars) - Distributed systems runtime daemon written in Rust.
 - [autopush-rs](https://github.com/mozilla-services/autopush-rs) (363 stars) - Push Server in Rust
 - [aws-lambda-web-adapter](https://github.com/aws/aws-lambda-web-adapter) (2762 stars) - Run web applications on AWS Lambda
 - [aws-nitro-enclaves-cli](https://github.com/aws/aws-nitro-enclaves-cli) (159 stars) - Tooling for Nitro Enclave Management
 - [aws-s3-transfer-manager-rs](https://github.com/awslabs/aws-s3-transfer-manager-rs) (68 stars) - A high performance Amazon S3 transfer manager, a high-level transfer utility, for Rust.
-- [bacon](https://github.com/Canop/bacon) (3485 stars) - background code checker
-- [baml](https://github.com/BoundaryML/baml) (9612 stars) - The programming language for agents
-- [bark](https://github.com/haileys/bark) (696 stars) - live sync audio streaming for local networks
-- [bat](https://github.com/sharkdp/bat) (61661 stars) - A cat(1) clone with wings.
+- [bacon](https://github.com/Canop/bacon) (3486 stars) - background code checker
+- [baml](https://github.com/BoundaryML/baml) (9616 stars) - The programming language for agents
+- [bark](https://github.com/haileys/bark) (697 stars) - live sync audio streaming for local networks
+- [bat](https://github.com/sharkdp/bat) (61703 stars) - A cat(1) clone with wings.
 - [bingrep](https://github.com/m4b/bingrep) (1788 stars) - like ~~grep~~ UBER, but for binaries
-- [binsider](https://github.com/orhun/binsider) (4539 stars) - Analyze ELF binaries like a boss 😼🕵️‍♂️
-- [biome](https://github.com/biomejs/biome) (26286 stars) - A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.
+- [binsider](https://github.com/orhun/binsider) (4540 stars) - Analyze ELF binaries like a boss 😼🕵️‍♂️
+- [biome](https://github.com/biomejs/biome) (26307 stars) - A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.
 - [bionic-gpt](https://github.com/bionic-gpt/bionic-gpt) (2413 stars) - Bionic is sovereign Agentic AI for the enterprise — Runs on-premise and can securely work with your sensitive data and systems.
 - [blades](https://github.com/grego/blades) (349 stars) - Blazing fast dead simple static site generator
 - [blogr](https://github.com/bahdotsh/blogr) (343 stars) - Write, edit, and publish your blog without ever leaving your terminal!
 - [bloom](https://github.com/skerkour/bloom) (1528 stars) - Unknown
-- [bore](https://github.com/ekzhang/bore) (11649 stars) - 🕳 bore is a simple CLI tool for making tunnels to localhost
-- [boringtun](https://github.com/cloudflare/boringtun) (7285 stars) - Userspace WireGuard® Implementation in Rust
-- [bottlerocket](https://github.com/bottlerocket-os/bottlerocket) (9708 stars) - An operating system designed for hosting containers
+- [bore](https://github.com/ekzhang/bore) (11651 stars) - 🕳 bore is a simple CLI tool for making tunnels to localhost
+- [boringtun](https://github.com/cloudflare/boringtun) (7287 stars) - Userspace WireGuard® Implementation in Rust
+- [bottlerocket](https://github.com/bottlerocket-os/bottlerocket) (9710 stars) - An operating system designed for hosting containers
 - [bottlerocket-update-operator](https://github.com/bottlerocket-os/bottlerocket-update-operator) (221 stars) - A Kubernetes operator for automated updates to Bottlerocket
-- [bottom](https://github.com/ClementTsang/bottom) (14382 stars) - Yet another cross-platform graphical process/system monitor.
-- [broot](https://github.com/Canop/broot) (13251 stars) - A new way to see and navigate directory trees
-- [buck2](https://github.com/meta/buck2) (4546 stars) - Build system, successor to Buck
+- [bottom](https://github.com/ClementTsang/bottom) (14417 stars) - Yet another cross-platform graphical process/system monitor.
+- [broot](https://github.com/Canop/broot) (13261 stars) - A new way to see and navigate directory trees
+- [buck2](https://github.com/meta/buck2) (4548 stars) - Build system, successor to Buck
 - [buffdb](https://github.com/buffdb/buffdb) (304 stars) - Embedded storage built for AI model management over gRPC. Smart machines don't need to read JSON, they only need protocol buffers. The world's first MODMS (Machine-Oriented Database Management System), built to support SQLite and eventually DuckDB as backends.
-- [bun](https://github.com/oven-sh/bun) (97137 stars) - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
+- [bun](https://github.com/oven-sh/bun) (97187 stars) - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
 - [bupstash](https://github.com/andrewchambers/bupstash) (924 stars) - Easy and efficient encrypted backups.
-- [buzz](https://github.com/block/buzz) (37863 stars) - A hive mind communication platform
-- [cachey](https://github.com/s2-streamstore/cachey) (704 stars) - Read-through cache for object storage
-- [cake](https://github.com/evilsocket/cake) (3143 stars) - Distributed inference for mobile, desktop and server.
-- [candle](https://github.com/huggingface/candle) (21463 stars) - Minimalist ML framework for Rust
-- [Cap](https://github.com/CapSoftware/Cap) (25845 stars) - Open source Loom alternative. Beautiful, shareable screen recordings.
-- [cargo-zigbuild](https://github.com/rust-cross/cargo-zigbuild) (2732 stars) - Compile Cargo project with zig as linker
+- [buzz](https://github.com/block/buzz) (37885 stars) - A hive mind communication platform
+- [cachey](https://github.com/s2-streamstore/cachey) (705 stars) - Read-through cache for object storage
+- [cake](https://github.com/evilsocket/cake) (3144 stars) - Distributed inference for mobile, desktop and server.
+- [candle](https://github.com/huggingface/candle) (21482 stars) - Minimalist ML framework for Rust
+- [Cap](https://github.com/CapSoftware/Cap) (25881 stars) - Open source Loom alternative. Beautiful, shareable screen recordings.
+- [cargo-zigbuild](https://github.com/rust-cross/cargo-zigbuild) (2737 stars) - Compile Cargo project with zig as linker
 - [cavif-rs](https://github.com/kornelski/cavif-rs) (685 stars) - AVIF image creator in pure Rust
-- [cc-switch](https://github.com/farion1231/cc-switch) (158486 stars) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
-- [ccusage](https://github.com/ccusage/ccusage) (19684 stars) - npx ccusage
-- [cedar](https://github.com/cedar-policy/cedar) (1914 stars) - Implementation of the Cedar Policy Language
-- [celld](https://github.com/denoland/celld) (6398 stars) - self-hosted, distributed Durable Objects
+- [cc-switch](https://github.com/farion1231/cc-switch) (158759 stars) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io
+- [ccusage](https://github.com/ccusage/ccusage) (19705 stars) - npx ccusage
+- [cedar](https://github.com/cedar-policy/cedar) (1918 stars) - Implementation of the Cedar Policy Language
+- [celld](https://github.com/denoland/celld) (6409 stars) - self-hosted, distributed Durable Objects
 - [cfnts](https://github.com/cloudflare/cfnts) (174 stars) - Cloudflare's implementation of the NTS protocol written in Rust
 - [chainlink](https://github.com/dollspace-gay/chainlink) (367 stars) - A CLI issue tracker for AI Agents
-- [ChatGPT](https://github.com/lencx/ChatGPT) (54691 stars) - ❄️ ChatGPT Desktop Application (Mac, Windows and Linux)
-- [cheats.rs](https://github.com/ralfbiedert/cheats.rs) (4583 stars) - Rust Language Cheat Sheet - https://cheats.rs
-- [chirpstack](https://github.com/chirpstack/chirpstack) (1154 stars) - ChirpStack open-source LoRaWAN Network Server
-- [chroma](https://github.com/chroma-core/chroma) (29812 stars) - Search infrastructure for AI
-- [Ciphey](https://github.com/bee-san/Ciphey) (21802 stars) - ⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡
+- [ChatGPT](https://github.com/lencx/ChatGPT) (54695 stars) - ❄️ ChatGPT Desktop Application (Mac, Windows and Linux)
+- [cheats.rs](https://github.com/ralfbiedert/cheats.rs) (4584 stars) - Rust Language Cheat Sheet - https://cheats.rs
+- [chirpstack](https://github.com/chirpstack/chirpstack) (1156 stars) - ChirpStack open-source LoRaWAN Network Server
+- [chroma](https://github.com/chroma-core/chroma) (29820 stars) - Search infrastructure for AI
+- [Ciphey](https://github.com/bee-san/Ciphey) (21807 stars) - ⚡ Automatically decrypt encryptions without knowing the key or cipher, decode encodings, and crack hashes ⚡
 - [claudelytics](https://github.com/nwiizo/claudelytics) (89 stars) - A fast CLI tool for analyzing Claude Code usage patterns, token consumption, and costs
-- [cli](https://github.com/rustfs/cli) (196 stars) - A S3-compatible command-line client written in Rust.
-- [cli](https://github.com/googleworkspace/cli) (32593 stars) -  Community CLI for Google Workspace APIs.
+- [cli](https://github.com/googleworkspace/cli) (32611 stars) -  Community CLI for Google Workspace APIs.
+- [cli](https://github.com/rustfs/cli) (199 stars) - A S3-compatible command-line client written in Rust.
 - [click](https://github.com/databricks/click) (1509 stars) - The "Command Line Interactive Controller for Kubernetes"
 - [clock-bound](https://github.com/aws/clock-bound) (359 stars) - Used to generate and compare bounded timestamps.
-- [cloud-hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) (6604 stars) - A Virtual Machine Monitor for modern Cloud workloads. Features include CPU, memory and device hotplug, support for running Windows and Linux guests, device offload with vhost-user and a minimal compact footprint. Written in Rust with a strong focus on security.
-- [cocoindex](https://github.com/cocoindex-io/cocoindex) (11958 stars) - Incremental engine for long horizon agents 🌟 Star if you like it!
-- [code](https://github.com/just-every/code) (4056 stars) - Every Code - push frontier AI to it limits. A fork of the Codex CLI with validation, automation, browser integration, multi-agents, theming, and much more. Orchestrate agents from OpenAI, Claude, Gemini or any provider.
-- [codex](https://github.com/openai/codex) (136994 stars) - Lightweight coding agent that runs in your terminal
-- [Codync](https://github.com/leepokai/Codync) (2576 stars) - Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.
-- [comprehensive-rust](https://github.com/google/comprehensive-rust) (33586 stars) - This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.
+- [cloud-hypervisor](https://github.com/cloud-hypervisor/cloud-hypervisor) (6608 stars) - A Virtual Machine Monitor for modern Cloud workloads. Features include CPU, memory and device hotplug, support for running Windows and Linux guests, device offload with vhost-user and a minimal compact footprint. Written in Rust with a strong focus on security.
+- [cocoindex](https://github.com/cocoindex-io/cocoindex) (11986 stars) - Incremental engine for long horizon agents 🌟 Star if you like it!
+- [code](https://github.com/just-every/code) (4058 stars) - Every Code - push frontier AI to it limits. A fork of the Codex CLI with validation, automation, browser integration, multi-agents, theming, and much more. Orchestrate agents from OpenAI, Claude, Gemini or any provider.
+- [codex](https://github.com/openai/codex) (137123 stars) - Lightweight coding agent that runs in your terminal
+- [Codync](https://github.com/leepokai/Codync) (2586 stars) - Open source Grok Bot alternative, Bring your own agent and subscription: message Claude Code, Codex, Gemini CLI, Cursor, Copilot and 40+ AI agents as bots on your own computer, from iPhone, Mac, Windows, Linux or terminal. Agent-agnostic and free. Also a Muse and Dots alternative. Built in Rust.
+- [comprehensive-rust](https://github.com/google/comprehensive-rust) (33593 stars) - This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.
 - [context-builder](https://github.com/igorls/context-builder) (42 stars) - Fast Rust CLI that packs a codebase into one LLM-friendly markdown file
-- [coop](https://github.com/trailofbits/coop) (836 stars) - Isolated VM environment for running Claude Code and Codex
-- [core](https://github.com/secluso/core) (1702 stars) - A privacy-preserving Raspberry Pi home security camera that uses advanced end-to-end encryption.
-- [coreutils](https://github.com/uutils/coreutils) (24468 stars) - Cross-platform Rust rewrite of the GNU coreutils
+- [coop](https://github.com/trailofbits/coop) (839 stars) - Isolated VM environment for running Claude Code and Codex
+- [core](https://github.com/secluso/core) (1701 stars) - A privacy-preserving Raspberry Pi home security camera that uses advanced end-to-end encryption.
+- [coreutils](https://github.com/uutils/coreutils) (24474 stars) - Cross-platform Rust rewrite of the GNU coreutils
 - [corrosion](https://github.com/superfly/corrosion) (1889 stars) - Gossip-based service discovery (and more) for large distributed systems.
-- [cr-sqlite](https://github.com/vlcn-io/cr-sqlite) (3840 stars) - Convergent, Replicated SQLite. Multi-writer and CRDT support for SQLite
-- [cross](https://github.com/cross-rs/cross) (8369 stars) - “Zero setup” cross compilation and “cross testing” of Rust crates
+- [cr-sqlite](https://github.com/vlcn-io/cr-sqlite) (3841 stars) - Convergent, Replicated SQLite. Multi-writer and CRDT support for SQLite
+- [cross](https://github.com/cross-rs/cross) (8371 stars) - “Zero setup” cross compilation and “cross testing” of Rust crates
 - [crossfyre-toolchain](https://github.com/clickswave/crossfyre-toolchain) (264 stars) - Recon and vulnerability scanning tools that run in your terminal. Find subdomains, scan ports, discover hidden paths, fingerprint what's running, and check it for vulns.
 - [crush](https://github.com/liljencrantz/crush) (1892 stars) - Crush is a command line shell that is also a powerful modern programming language.
-- [crux](https://github.com/redbadger/crux) (2867 stars) - Cross-platform app development in Rust
+- [crux](https://github.com/redbadger/crux) (2873 stars) - Cross-platform app development in Rust
 - [crw-camofox](https://github.com/adambenhassen/crw-camofox) (80 stars) - Fast, lightweight and stealth Firecrawl alternative in Rust. Web scraper, crawler & search API with MCP server for AI agents. Drop-in Firecrawl-compatible. Low RAM, single binary. Self-hosted only.
 - [cryfs](https://github.com/cryfs/cryfs) (2336 stars) - Cryptographic filesystem for the cloud
-- [cship](https://github.com/stephenleo/cship) (435 stars) - ⚡ A beautiful, fully customizable statusline for Claude Code - Starship-style TOML config, themeable colours, Nerd Font glyphs, and tunable cost/context/usage thresholds.
-- [cua](https://github.com/trycua/cua) (33624 stars) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
-- [cube](https://github.com/cube-js/cube) (21323 stars) - 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
-- [cursor-bridge](https://github.com/hkc5/cursor-bridge) (69 stars) - Claude Code that runs on your Cursor subscription. One Rust binary, zero config.
-- [Daft](https://github.com/Eventual-Inc/Daft) (5877 stars) - High-performance data engine for AI and multimodal workloads. Process images, audio, video, and structured data at any scale
+- [cship](https://github.com/stephenleo/cship) (434 stars) - ⚡ A beautiful, fully customizable statusline for Claude Code - Starship-style TOML config, themeable colours, Nerd Font glyphs, and tunable cost/context/usage thresholds.
+- [cua](https://github.com/trycua/cua) (33792 stars) - Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
+- [cube](https://github.com/cube-js/cube) (21335 stars) - 📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
+- [cursor-bridge](https://github.com/hkc5/cursor-bridge) (70 stars) - Claude Code that runs on your Cursor subscription. One Rust binary, zero config.
+- [Daft](https://github.com/Eventual-Inc/Daft) (5880 stars) - High-performance data engine for AI and multimodal workloads. Process images, audio, video, and structured data at any scale
 - [daphne](https://github.com/cloudflare/daphne) (146 stars) - Implementation of DAP
-- [datafusion-ballista](https://github.com/apache/datafusion-ballista) (2183 stars) - Apache DataFusion Ballista Distributed Query Engine
+- [datafusion-ballista](https://github.com/apache/datafusion-ballista) (2184 stars) - Apache DataFusion Ballista Distributed Query Engine
 - [deciduous](https://github.com/notactuallytreyanastasio/deciduous) (172 stars) - Decision graph tooling for AI-assisted development - track every choice, query your reasoning
-- [delta](https://github.com/dandavison/delta) (32970 stars) - A syntax-highlighting interface for git, diff, blame, and grep/ripgrep
-- [deno](https://github.com/denoland/deno) (109083 stars) - A modern runtime for JavaScript and TypeScript.
-- [devenv](https://github.com/cachix/devenv) (7869 stars) - Fast, Declarative, Reproducible, and Composable Developer Environments using Nix
+- [delta](https://github.com/dandavison/delta) (33012 stars) - A syntax-highlighting interface for git, diff, blame, and grep/ripgrep
+- [deno](https://github.com/denoland/deno) (109113 stars) - A modern runtime for JavaScript and TypeScript.
+- [devenv](https://github.com/cachix/devenv) (7872 stars) - Fast, Declarative, Reproducible, and Composable Developer Environments using Nix
 - [diem](https://github.com/diem/diem) (16654 stars) - Diem’s mission is to build a trusted and innovative financial network that empowers people and businesses around the world.
-- [difftastic](https://github.com/Wilfred/difftastic) (26310 stars) - a structural diff that understands syntax 🟥🟩
+- [difftastic](https://github.com/Wilfred/difftastic) (26337 stars) - a structural diff that understands syntax 🟥🟩
 - [dijo](https://github.com/oppiliappan/dijo) (2922 stars) - scriptable, curses-based, digital habit tracker
 - [dispatch](https://github.com/alexkirsz/dispatch) (638 stars) - Combine internet connections, increase your download speed
 - [distill-cli](https://github.com/awslabs/distill-cli) (230 stars) - Unknown
 - [dog](https://github.com/ogham/dog) (6695 stars) - A command-line DNS client.
-- [dotslash](https://github.com/meta/dotslash) (923 stars) - Simplified executable deployment
+- [dotslash](https://github.com/meta/dotslash) (924 stars) - Simplified executable deployment
 - [dotter](https://github.com/SuperCuber/dotter) (2034 stars) - A dotfile manager and templater written in rust 🦀
 - [drop-app](https://github.com/Drop-OSS/drop-app) (178 stars) - Moved to a monorepo at https://github.com/Drop-OSS/drop
-- [dumbpipe](https://github.com/n0-computer/dumbpipe) (835 stars) - Unix pipes between devices
+- [dumbpipe](https://github.com/n0-computer/dumbpipe) (836 stars) - Unix pipes between devices
 - [duplodocus](https://github.com/allenai/duplodocus) (99 stars) - Tooling for exact and MinHash deduplication of large-scale text datasets
-- [dynamo](https://github.com/ai-dynamo/dynamo) (8602 stars) - A Datacenter Scale Distributed Inference Serving Framework
-- [EasyTier](https://github.com/EasyTier/EasyTier) (15149 stars) - A simple, decentralized mesh VPN with WireGuard support.
-- [edgee](https://github.com/edgee-ai/edgee) (143 stars) - Official Edgee CLI to interract with Edgee's Agent Gateway. Route Claude Code, Codex, Cursor, VS Code + Copilot, and more through Edgee's hosted gateway to cut token spend.
+- [dynamo](https://github.com/ai-dynamo/dynamo) (8614 stars) - A Datacenter Scale Distributed Inference Serving Framework
+- [EasyTier](https://github.com/EasyTier/EasyTier) (15190 stars) - A simple, decentralized mesh VPN with WireGuard support.
+- [edgee](https://github.com/edgee-ai/edgee) (142 stars) - Official Edgee CLI to interract with Edgee's Agent Gateway. Route Claude Code, Codex, Cursor, VS Code + Copilot, and more through Edgee's hosted gateway to cut token spend.
 - [eksup](https://github.com/clowdhaus/eksup) (184 stars) - EKS cluster upgrade guidance
 - [emval](https://github.com/bnkc/emval) (229 stars) - emval is a blazingly fast email validator.
-- [ende](https://github.com/theende/ende) (238 stars) - The modern runtime for TypeScript.
-- [engine](https://github.com/Qovery/engine) (2481 stars) - The Orchestration Engine To Deliver Self-Service Infrastructure ⚡️
-- [enroute](https://github.com/enroute-sh/enroute) (474 stars) - Programmable git infrastructure on top of object storage. Think turbopuffer for git. Open source alternative to Pierre (code.storage) and Cloudflare Artifacts.
+- [ende](https://github.com/theende/ende) (239 stars) - The modern runtime for TypeScript.
+- [engine](https://github.com/Qovery/engine) (2483 stars) - The Orchestration Engine To Deliver Self-Service Infrastructure ⚡️
+- [enroute](https://github.com/enroute-sh/enroute) (477 stars) - Programmable git infrastructure on top of object storage. Think turbopuffer for git. Open source alternative to Pierre (code.storage) and Cloudflare Artifacts.
 - [envio](https://github.com/humblepenguinn/envio) (990 stars) - A secure command-line tool for managing environment variables
-- [espanso](https://github.com/espanso/espanso) (14863 stars) - A Privacy-first, Cross-platform Text Expander written in Rust
+- [espanso](https://github.com/espanso/espanso) (14873 stars) - A Privacy-first, Cross-platform Text Expander written in Rust
 - [etl](https://github.com/supabase/etl) (2358 stars) - A high-performance Postgres replication engine written in Rust. Embed it in your Rust application or run it as a standalone binary.
-- [extenddb](https://github.com/ExtendDB/extenddb) (588 stars) - ExtendDB
-- [extism](https://github.com/extism/extism) (5854 stars) - The framework for building with WebAssembly (wasm). Easily & securely load wasm modules, move data, call functions, and build extensible apps.
-- [FalkorDB](https://github.com/FalkorDB/FalkorDB) (10576 stars) - A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goal is to provide the best Knowledge Graph for LLM (GraphRAG).
-- [fallow](https://github.com/fallow-rs/fallow) (5442 stars) - Codebase intelligence for TypeScript and JavaScript. Health, complexity hotspots, duplication, architecture boundaries, circular dependencies, design-system drift, and unused code, from one graph. CLI, GitHub Action, LSP, MCP, and VS Code. Rust, MIT licensed.
-- [fd](https://github.com/sharkdp/fd) (45317 stars) - A simple, fast and user-friendly alternative to 'find'
+- [extenddb](https://github.com/ExtendDB/extenddb) (590 stars) - ExtendDB
+- [extism](https://github.com/extism/extism) (5856 stars) - The framework for building with WebAssembly (wasm). Easily & securely load wasm modules, move data, call functions, and build extensible apps.
+- [FalkorDB](https://github.com/FalkorDB/FalkorDB) (10577 stars) - A super fast Graph Database uses GraphBLAS under the hood for its sparse adjacency matrix graph representation. Our goal is to provide the best Knowledge Graph for LLM (GraphRAG).
+- [fallow](https://github.com/fallow-rs/fallow) (5449 stars) - Codebase intelligence for TypeScript and JavaScript. Health, complexity hotspots, duplication, architecture boundaries, circular dependencies, design-system drift, and unused code, from one graph. CLI, GitHub Action, LSP, MCP, and VS Code. Rust, MIT licensed.
+- [fd](https://github.com/sharkdp/fd) (45367 stars) - A simple, fast and user-friendly alternative to 'find'
 - [ffdash](https://github.com/bcherb2/ffdash) (147 stars) - A terminal UI for batch AV1 & VP9 video encoding with hardware acceleration, real-time progress monitoring, and full control over quality settings.  Made to work as a viable encoding dashboard over SSH.
-- [ffsend](https://github.com/timvisee/ffsend) (7426 stars) - :mailbox_with_mail: Easily and securely share files from the command line. A fully featured Firefox Send client.
-- [figcraft](https://github.com/storytold/figcraft) (5625 stars) - FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust
-- [firecracker](https://github.com/firecracker-microvm/firecracker) (38297 stars) - Secure and fast microVMs for serverless computing.
-- [fish-shell](https://github.com/fish-shell/fish-shell) (34588 stars) - The user-friendly command line shell.
+- [ffsend](https://github.com/timvisee/ffsend) (7427 stars) - :mailbox_with_mail: Easily and securely share files from the command line. A fully featured Firefox Send client.
+- [figcraft](https://github.com/storytold/figcraft) (5668 stars) - FigCraft: interface design and prototyping; an open-source, clean-room reimplementation of collaborative design workflows in pure Rust
+- [firecracker](https://github.com/firecracker-microvm/firecracker) (38324 stars) - Secure and fast microVMs for serverless computing.
+- [fish-shell](https://github.com/fish-shell/fish-shell) (34606 stars) - The user-friendly command line shell.
 - [flowgger](https://github.com/awslabs/flowgger) (883 stars) - A fast data collector in Rust
-- [flox](https://github.com/flox/flox) (4225 stars) - The Deterministic Foundation for your SDLC
-- [fluvio](https://github.com/fluvio-community/fluvio) (5272 stars) - 🦀 event stream processing for developers to collect and transform data in motion to power responsive data intensive applications.
-- [fnm](https://github.com/Schniz/fnm) (27560 stars) - 🚀 Fast and simple Node.js version manager, built in Rust
-- [fnox](https://github.com/jdx/fnox) (2439 stars) - encrypted/remote secret manager
+- [flox](https://github.com/flox/flox) (4226 stars) - The Deterministic Foundation for your SDLC
+- [fluvio](https://github.com/fluvio-community/fluvio) (5273 stars) - 🦀 event stream processing for developers to collect and transform data in motion to power responsive data intensive applications.
+- [fnm](https://github.com/Schniz/fnm) (27569 stars) - 🚀 Fast and simple Node.js version manager, built in Rust
+- [fnox](https://github.com/jdx/fnox) (2445 stars) - encrypted/remote secret manager
 - [freeq](https://github.com/freeq-irc/freeq) (92 stars) - What if we could go back to using irc?
-- [fresh](https://github.com/sinelaw/fresh) (9611 stars) - Terminal based IDE & text editor: easy, powerful and fast
+- [fresh](https://github.com/sinelaw/fresh) (9644 stars) - Terminal based IDE & text editor: easy, powerful and fast
 - [Fyin](https://github.com/shadowfax92/Fyin) (237 stars) - Open source alternative to Perplexity AI with ability to run locally
 - [gcsf](https://github.com/harababurel/gcsf) (2385 stars) - a FUSE file system based on Google Drive
 - [gig](https://github.com/dgerlanc/gig) (1 stars) - Simple CLI for multi-language .gitignore creation
-- [git-branchless](https://github.com/arxanas/git-branchless) (4145 stars) - High-velocity, monorepo-scale workflow for Git
-- [git-cliff](https://github.com/orhun/git-cliff) (12444 stars) - A highly customizable Changelog Generator that follows Conventional Commit specifications ⛰️ 
+- [git-branchless](https://github.com/arxanas/git-branchless) (4146 stars) - High-velocity, monorepo-scale workflow for Git
+- [git-cliff](https://github.com/orhun/git-cliff) (12450 stars) - A highly customizable Changelog Generator that follows Conventional Commit specifications ⛰️ 
 - [git-dit](https://github.com/git-dit/git-dit) (464 stars) - Decentralized Issue Tracking for git
 - [git-mirror](https://github.com/bachp/git-mirror) (172 stars) - A small utility that allows mirroring external repositories to GitLab, GitHub and possibly more.
-- [gitbutler](https://github.com/gitbutlerapp/gitbutler) (22059 stars) - The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte
-- [gitlogue](https://github.com/unhappychoice/gitlogue) (5293 stars) - A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story.
-- [gitoxide](https://github.com/GitoxideLabs/gitoxide) (12185 stars) - A tasteful, lean, fast & safe pure Rust implementation of Git
-- [gitu](https://github.com/altsem/gitu) (2967 stars) - A TUI Git client inspired by Magit
-- [gitui](https://github.com/gitui-org/gitui) (22702 stars) - Blazing 💥 fast terminal-ui for git written in rust 🦀
-- [gleam](https://github.com/gleam-lang/gleam) (22151 stars) - ⭐️ A friendly language for building type-safe, scalable systems!
-- [gluesql](https://github.com/gluesql/gluesql) (3143 stars) - GlueSQL is quite sticky. It sticks to anything.
-- [goose](https://github.com/aaif-goose/goose) (57201 stars) - an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
-- [gotatun](https://github.com/mullvad/gotatun) (1418 stars) - Userspace WireGuard® Implementation in Rust
+- [gitbutler](https://github.com/gitbutlerapp/gitbutler) (22064 stars) - The GitButler version control client, backed by Git, powered by Tauri/Rust/Svelte
+- [gitlogue](https://github.com/unhappychoice/gitlogue) (5294 stars) - A cinematic Git commit replay tool for the terminal, turning your Git history into a living, animated story.
+- [gitoxide](https://github.com/GitoxideLabs/gitoxide) (12190 stars) - A tasteful, lean, fast & safe pure Rust implementation of Git
+- [gitu](https://github.com/altsem/gitu) (2968 stars) - A TUI Git client inspired by Magit
+- [gitui](https://github.com/gitui-org/gitui) (22703 stars) - Blazing 💥 fast terminal-ui for git written in rust 🦀
+- [gleam](https://github.com/gleam-lang/gleam) (22171 stars) - ⭐️ A friendly language for building type-safe, scalable systems!
+- [gluesql](https://github.com/gluesql/gluesql) (3144 stars) - GlueSQL is quite sticky. It sticks to anything.
+- [goose](https://github.com/aaif-goose/goose) (57256 stars) - an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
+- [gotatun](https://github.com/mullvad/gotatun) (1419 stars) - Userspace WireGuard® Implementation in Rust
 - [gping](https://github.com/orf/gping) (12764 stars) - Ping, but with a graph
-- [Graphite](https://github.com/GraphiteEditor/Graphite) (28089 stars) - Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine
-- [greptimedb](https://github.com/GreptimeTeam/greptimedb) (6853 stars) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.
+- [Graphite](https://github.com/GraphiteEditor/Graphite) (28097 stars) - Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine
+- [greptimedb](https://github.com/GreptimeTeam/greptimedb) (6857 stars) - The open-source observability database. One columnar engine for metrics, logs, and traces, on object storage.
 - [habitat](https://github.com/habitat-sh/habitat) (2751 stars) - Modern applications with built-in automation
-- [halloy](https://github.com/squidowl/halloy) (4655 stars) - IRC application written in Rust
-- [Handy](https://github.com/cjpais/Handy) (41037 stars) - A free, open source, and extensible speech-to-text application that works completely offline.
-- [harper](https://github.com/Automattic/harper) (18086 stars) - Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
-- [helix](https://github.com/helix-editor/helix) (47149 stars) - A post-modern modal text editor.
-- [herdr](https://github.com/herdrdev/herdr) (53799 stars) - the runtime your coding agents live on
-- [herdr-app](https://github.com/herdrdev/herdr-app) (3741 stars) - herdr desktop app
+- [halloy](https://github.com/squidowl/halloy) (4657 stars) - IRC application written in Rust
+- [Handy](https://github.com/cjpais/Handy) (41201 stars) - A free, open source, and extensible speech-to-text application that works completely offline.
+- [harper](https://github.com/Automattic/harper) (18128 stars) - Offline, privacy-first grammar checker. Fast, open-source, Rust-powered
+- [helix](https://github.com/helix-editor/helix) (47188 stars) - A post-modern modal text editor.
+- [herdr](https://github.com/herdrdev/herdr) (53949 stars) - the runtime your coding agents live on
+- [herdr-app](https://github.com/herdrdev/herdr-app) (3785 stars) - herdr desktop app
 - [hermit](https://github.com/facebookexperimental/hermit) (1440 stars) - Hermit launches linux x86_64 programs in a special, hermetically isolated sandbox to control their execution. Hermit translates normal, nondeterministic behavior, into deterministic, repeatable behavior. This can be used for various applications, including replay-debugging, reproducible artifacts, chaos mode concurrency testing and bug analysis.
-- [hexyl](https://github.com/sharkdp/hexyl) (10374 stars) - A command-line hex viewer
-- [hibiki](https://github.com/kyutai-labs/hibiki) (1544 stars) - Hibiki is a model for streaming speech translation (also known as simultaneous translation). Unlike offline translation—where one waits for the end of the source utterance to start translating--- Hibiki adapts its flow to accumulate just enough context to produce a correct translation in real-time, chunk by chunk. 
-- [hickory-dns](https://github.com/hickory-dns/hickory-dns) (5516 stars) - A Rust based DNS client, server, and resolver
-- [hk](https://github.com/jdx/hk) (1380 stars) - git hooks and project lints
-- [hl](https://github.com/pamburus/hl) (3343 stars) - A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format.
+- [hexyl](https://github.com/sharkdp/hexyl) (10389 stars) - A command-line hex viewer
+- [hibiki](https://github.com/kyutai-labs/hibiki) (1545 stars) - Hibiki is a model for streaming speech translation (also known as simultaneous translation). Unlike offline translation—where one waits for the end of the source utterance to start translating--- Hibiki adapts its flow to accumulate just enough context to produce a correct translation in real-time, chunk by chunk. 
+- [hickory-dns](https://github.com/hickory-dns/hickory-dns) (5518 stars) - A Rust based DNS client, server, and resolver
+- [hk](https://github.com/jdx/hk) (1385 stars) - git hooks and project lints
+- [hl](https://github.com/pamburus/hl) (3344 stars) - A fast and powerful log viewer and processor that converts JSON logs or logfmt logs into a clear human-readable format.
 - [hook0](https://github.com/hook0/hook0) (1514 stars) - Open-source webhook server that helps you provide webhooks to your users. It handles for you a great amount of features that are usually tedious to (re)implement.
 - [hopp](https://github.com/gethopp/hopp) (751 stars) - The best OSS remote pair programming app.
-- [hub](https://github.com/traceloop/hub) (235 stars) - High-scale LLM gateway, written in Rust. OpenTelemetry-based observability included
-- [hurl](https://github.com/Orange-OpenSource/hurl) (19410 stars) - Hurl, run and test HTTP requests with plain text.
-- [hydradb](https://github.com/hydra-db/hydradb) (13112 stars) - HydraDB - fast graph database on object storage
-- [hyperfine](https://github.com/sharkdp/hyperfine) (29423 stars) - A command-line benchmarking tool
-- [hyperlight](https://github.com/hyperlight-dev/hyperlight) (4838 stars) - Hyperlight is a lightweight Virtual Machine Manager (VMM) designed to be embedded within applications. It enables safe execution of untrusted code within micro virtual machines with very low latency and minimal overhead.
+- [hub](https://github.com/traceloop/hub) (236 stars) - High-scale LLM gateway, written in Rust. OpenTelemetry-based observability included
+- [hurl](https://github.com/Orange-OpenSource/hurl) (19424 stars) - Hurl, run and test HTTP requests with plain text.
+- [hydradb](https://github.com/hydra-db/hydradb) (13115 stars) - HydraDB - fast graph database on object storage
+- [hyperfine](https://github.com/sharkdp/hyperfine) (29436 stars) - A command-line benchmarking tool
+- [hyperlight](https://github.com/hyperlight-dev/hyperlight) (4839 stars) - Hyperlight is a lightweight Virtual Machine Manager (VMM) designed to be embedded within applications. It enables safe execution of untrusted code within micro virtual machines with very low latency and minimal overhead.
 - [hyperlight-sandbox](https://github.com/hyperlight-dev/hyperlight-sandbox) (83 stars) - A multi-backend sandboxing framework for running untrusted code with controlled host capabilities built on Hyperlight.
 - [hyperlight-unikraft](https://github.com/hyperlight-dev/hyperlight-unikraft) (77 stars) - Run ordinary Linux programs (e.g., Python, Node.js, .NET, Go, Bash) inside Hyperlight micro-VMs
-- [hyperswitch](https://github.com/juspay/hyperswitch) (45957 stars) - Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation
+- [hyperswitch](https://github.com/juspay/hyperswitch) (45963 stars) - Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation
 - [i3-style](https://github.com/altdesktop/i3-style) (674 stars) - 🎨 Make your i3 config a little more stylish.
-- [i3status-rust](https://github.com/greshake/i3status-rust) (3160 stars) - Very resourcefriendly and feature-rich replacement for i3status, written in pure Rust
-- [iam-policy-autopilot](https://github.com/awslabs/iam-policy-autopilot) (509 stars) - IAM Policy Autopilot is an open source static code analysis tool that helps you quickly create baseline AWS IAM policies that you can refine as your application evolves. This tool is available as a command-line utility and MCP server for use within AI coding assistants for quickly building IAM policies.
-- [icm](https://github.com/rtk-ai/icm) (646 stars) - Permanent memory for AI agents. Single binary, zero dependencies, MCP native.
+- [i3status-rust](https://github.com/greshake/i3status-rust) (3161 stars) - Very resourcefriendly and feature-rich replacement for i3status, written in pure Rust
+- [iam-policy-autopilot](https://github.com/awslabs/iam-policy-autopilot) (510 stars) - IAM Policy Autopilot is an open source static code analysis tool that helps you quickly create baseline AWS IAM policies that you can refine as your application evolves. This tool is available as a command-line utility and MCP server for use within AI coding assistants for quickly building IAM policies.
+- [icm](https://github.com/rtk-ai/icm) (648 stars) - Permanent memory for AI agents. Single binary, zero dependencies, MCP native.
 - [iftta](https://github.com/graze-social/iftta) (76 stars) - AT Protocol automation service written in Rust
-- [iggy](https://github.com/apache/iggy) (5381 stars) - Apache Iggy: Hyper-Efficient Message Streaming at Laser Speed
-- [iii](https://github.com/iii-hq/iii) (18978 stars) - Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
-- [imager](https://github.com/imager-io/imager) (728 stars) - Automated image compression for efficiently distributing images on the web.
-- [impeccable](https://github.com/pbakaus/impeccable) (120137 stars) - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
-- [influxdb](https://github.com/influxdata/influxdb) (31838 stars) - Scalable datastore for metrics, events, and real-time analytics
-- [innernet](https://github.com/tonarino/innernet) (5589 stars) - A private network system that uses WireGuard under the hood.
-- [intelli-shell](https://github.com/lasantosr/intelli-shell) (1312 stars) - Like IntelliSense, but for shells
-- [iroh](https://github.com/n0-computer/iroh) (13153 stars) - IP addresses break, dial keys instead. A library that adds QUIC + NAT Traversal to your apps.
+- [iggy](https://github.com/apache/iggy) (5387 stars) - Apache Iggy: Hyper-Efficient Message Streaming at Laser Speed
+- [iii](https://github.com/iii-hq/iii) (18980 stars) - Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever.
+- [imager](https://github.com/imager-io/imager) (729 stars) - Automated image compression for efficiently distributing images on the web.
+- [impeccable](https://github.com/pbakaus/impeccable) (120937 stars) - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
+- [influxdb](https://github.com/influxdata/influxdb) (31842 stars) - Scalable datastore for metrics, events, and real-time analytics
+- [innernet](https://github.com/tonarino/innernet) (5591 stars) - A private network system that uses WireGuard under the hood.
+- [intelli-shell](https://github.com/lasantosr/intelli-shell) (1313 stars) - Like IntelliSense, but for shells
+- [iroh](https://github.com/n0-computer/iroh) (13169 stars) - IP addresses break, dial keys instead. A library that adds QUIC + NAT Traversal to your apps.
 - [iroh-ssh](https://github.com/rustonbsd/iroh-ssh) (340 stars) - SSH to any machine without ip
 - [IronCalc](https://github.com/ironcalc/IronCalc) (4300 stars) - Main engine of the IronCalc ecosystem
-- [island](https://github.com/landlock-lsm/island) (366 stars) - Sandboxing tool powered by Landlock
-- [jan](https://github.com/janhq/jan) (46320 stars) - Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
-- [jaq](https://github.com/01mf02/jaq) (3859 stars) - A jq clone focussed on correctness, speed, and simplicity
-- [jj](https://github.com/jj-vcs/jj) (32709 stars) - A Git-compatible VCS that is both simple and powerful
-- [jj-musubi](https://github.com/bos/jj-musubi) (96 stars) - Keep jj repos in sync across your machines, live
-- [just](https://github.com/casey/just) (36957 stars) - 🤖 Just a command runner
+- [island](https://github.com/landlock-lsm/island) (365 stars) - Sandboxing tool powered by Landlock
+- [jan](https://github.com/janhq/jan) (46349 stars) - Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.
+- [jaq](https://github.com/01mf02/jaq) (3860 stars) - A jq clone focussed on correctness, speed, and simplicity
+- [jj](https://github.com/jj-vcs/jj) (32722 stars) - A Git-compatible VCS that is both simple and powerful
+- [jj-musubi](https://github.com/bos/jj-musubi) (98 stars) - Keep jj repos in sync across your machines, live
+- [just](https://github.com/casey/just) (36981 stars) - 🤖 Just a command runner
 - [k3sec](https://github.com/mlab-sh/k3sec) (12 stars) - Runtime security for Kubernetes in one Rust binary: k8s events, pod logs, eBPF and YARA detections, and CVEs ranked by code actually loaded in memory. Built for k3s, Thalos and Docker
-- [kanidm](https://github.com/kanidm/kanidm) (5607 stars) - Kanidm: A simple, secure, and fast identity management platform
+- [kanidm](https://github.com/kanidm/kanidm) (5617 stars) - Kanidm: A simple, secure, and fast identity management platform
 - [kaskada](https://github.com/datastax-archive/kaskada) (360 stars) - Modern, open-source event-processing
-- [kata-containers](https://github.com/kata-containers/kata-containers) (9255 stars) - Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload isolation and security advantages of VMs. https://katacontainers.io/
-- [kcl](https://github.com/kcl-lang/kcl) (2451 stars) - KCL Language Core and API
+- [kata-containers](https://github.com/kata-containers/kata-containers) (9264 stars) - Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload isolation and security advantages of VMs. https://katacontainers.io/
+- [kcl](https://github.com/kcl-lang/kcl) (2453 stars) - KCL Language Core and API
 - [kdash](https://github.com/kdash-rs/kdash) (2559 stars) - A simple and fast dashboard for Kubernetes
 - [kerla](https://github.com/nuta/kerla) (3470 stars) - A new operating system kernel with Linux binary compatibility written in Rust.
 - [keyberon](https://github.com/TeXitoi/keyberon) (1193 stars) - A rust crate to create a pure rust keyboard firmware.
 - [kftray](https://github.com/hcavarsan/kftray) (1583 stars) - kubectl port-forward manager and reverse tunnel (ngrok-like) for exposing local  services publicly, with TLS termination, HTTP traffic inspection, UDP forwarding,  multi-hop proxy routing through k8s clusters, stateful config via filesystem or  git - GUI and TUI available
 - [kiro-editor](https://github.com/rhysd/kiro-editor) (764 stars) - A small terminal UTF-8 text editor written in Rust 📝🦀
 - [kmon](https://github.com/orhun/kmon) (2969 stars) - Linux Kernel Manager and Activity Monitor 🐧💻
-- [komodo](https://github.com/moghtech/komodo) (13068 stars) - 🦎 a tool to build and deploy software on many servers 🦎
-- [Kooha](https://github.com/SeaDve/Kooha) (3571 stars) - Elegantly record your screen
-- [krunkit](https://github.com/libkrun/krunkit) (414 stars) - Launch configurable virtual machines with libkrun
-- [krunvm](https://github.com/libkrun/krunvm) (1791 stars) - Create microVMs from OCI images
+- [komodo](https://github.com/moghtech/komodo) (13087 stars) - 🦎 a tool to build and deploy software on many servers 🦎
+- [Kooha](https://github.com/SeaDve/Kooha) (3573 stars) - Elegantly record your screen
+- [krunkit](https://github.com/libkrun/krunkit) (415 stars) - Launch configurable virtual machines with libkrun
+- [krunvm](https://github.com/libkrun/krunvm) (1792 stars) - Create microVMs from OCI images
 - [krustlet](https://github.com/krustlet/krustlet) (3598 stars) - Kubernetes Rust Kubelet
 - [ktrl](https://github.com/ItayGarin/ktrl) (352 stars) - A Supercharged Keyboard Programming Daemon ⌨️
 - [kuasar](https://github.com/kuasar-io/kuasar) (1464 stars) - A multi-sandbox container runtime that provides cloud-native, all-scenario multiple sandbox container solutions.
-- [kubie](https://github.com/kubie-org/kubie) (2675 stars) - A more powerful alternative to kubectx and kubens
-- [kuna](https://github.com/Noelo-Lab/kuna) (1029 stars) - An agent-first decompiler designed to be refined by other agents. Kuna is written in Rust and was originally ported from Ghidra.
-- [LACT](https://github.com/ilya-zlobintsev/LACT) (5968 stars) - Linux GPU Configuration And Monitoring Tool
-- [ladybird](https://github.com/LadybirdBrowser/ladybird) (70132 stars) - Truly independent web browser
-- [lapce](https://github.com/lapce/lapce) (39148 stars) - Lightning-fast and Powerful Code Editor written in Rust
+- [kubie](https://github.com/kubie-org/kubie) (2676 stars) - A more powerful alternative to kubectx and kubens
+- [kuna](https://github.com/Noelo-Lab/kuna) (1047 stars) - An agent-first decompiler designed to be refined by other agents. Kuna is written in Rust and was originally ported from Ghidra.
+- [LACT](https://github.com/ilya-zlobintsev/LACT) (5974 stars) - Linux GPU Configuration And Monitoring Tool
+- [ladybird](https://github.com/LadybirdBrowser/ladybird) (70226 stars) - Truly independent web browser
+- [lapce](https://github.com/lapce/lapce) (39158 stars) - Lightning-fast and Powerful Code Editor written in Rust
 - [leftwm](https://github.com/leftwm/leftwm) (3052 stars) - A tiling window manager for Adventurers
 - [legba](https://github.com/evilsocket/legba) (1957 stars) - The fastest and more comprehensive multiprotocol credentials bruteforcer / password sprayer and enumerator.  🥷
-- [lemmy](https://github.com/LemmyNet/lemmy) (14695 stars) - 🐀 A decentralised discussion platform for communities.
-- [lexe](https://github.com/Ray-D-Song/lexe) (671 stars) - Node.js-compatible runtime built on QuickJS.
-- [libkrun](https://github.com/libkrun/libkrun) (2984 stars) - A dynamic library providing Virtualization-based process isolation capabilities
-- [librespot](https://github.com/librespot-org/librespot) (7415 stars) - Open Source Spotify client library
-- [lightcraft](https://github.com/storytold/lightcraft) (16616 stars) - LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust
+- [lemmy](https://github.com/LemmyNet/lemmy) (14700 stars) - 🐀 A decentralised discussion platform for communities.
+- [lexe](https://github.com/Ray-D-Song/lexe) (672 stars) - Node.js-compatible runtime built on QuickJS.
+- [libkrun](https://github.com/libkrun/libkrun) (2994 stars) - A dynamic library providing Virtualization-based process isolation capabilities
+- [librespot](https://github.com/librespot-org/librespot) (7416 stars) - Open Source Spotify client library
+- [lightcraft](https://github.com/storytold/lightcraft) (16658 stars) - LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust
 - [linkerd-tcp](https://github.com/linkerd/linkerd-tcp) (531 stars) - A TCP/TLS load balancer for Linkerd 1.x.
-- [litebox](https://github.com/microsoft/litebox) (3309 stars) - A security-focused library OS supporting kernel- and user-mode execution
-- [liteparse](https://github.com/run-llama/liteparse) (13554 stars) - A fast, helpful, and open-source document parser
-- [LlamaEdge](https://github.com/LlamaEdge/LlamaEdge) (1667 stars) - The easiest & fastest way to run customized and fine-tuned LLMs locally or on the edge
-- [llmfit](https://github.com/AlexsJones/llmfit) (39524 stars) - Hundreds of models & providers. One command to find what runs on your hardware.
-- [llrt](https://github.com/awslabs/llrt) (8861 stars) - LLRT (Low Latency Runtime) is an experimental, lightweight JavaScript runtime designed to address the growing demand for fast and efficient Serverless applications.
+- [litebox](https://github.com/microsoft/litebox) (3312 stars) - A security-focused library OS supporting kernel- and user-mode execution
+- [liteparse](https://github.com/run-llama/liteparse) (13581 stars) - A fast, helpful, and open-source document parser
+- [LlamaEdge](https://github.com/LlamaEdge/LlamaEdge) (1668 stars) - The easiest & fastest way to run customized and fine-tuned LLMs locally or on the edge
+- [llmfit](https://github.com/AlexsJones/llmfit) (39548 stars) - Hundreds of models & providers. One command to find what runs on your hardware.
+- [llrt](https://github.com/awslabs/llrt) (8862 stars) - LLRT (Low Latency Runtime) is an experimental, lightweight JavaScript runtime designed to address the growing demand for fast and efficient Serverless applications.
 - [llumen](https://github.com/pinkfuwa/llumen) (103 stars) - 🕯️ A lightweight but powerful LLM chat application
 - [lm.rs](https://github.com/samuel-vitorino/lm.rs) (1030 stars) - Minimal LLM inference in Rust
-- [loco](https://github.com/loco-rs/loco) (9687 stars) - 🚂 🦀 The one-person framework for Rust for side-projects and startups
+- [loco](https://github.com/loco-rs/loco) (9726 stars) - 🚂 🦀 The one-person framework for Rust for side-projects and startups
 - [LocustDB](https://github.com/cswinter/LocustDB) (1644 stars) - Blazingly fast analytics database that will rapidly devour all of your data.
 - [Loop](https://github.com/Miserlou/Loop) (695 stars) - UNIX's missing `loop` command
-- [lsd](https://github.com/lsd-rs/lsd) (16369 stars) - The next gen ls command
+- [lsd](https://github.com/lsd-rs/lsd) (16380 stars) - The next gen ls command
 - [lucet](https://github.com/bytecodealliance/lucet) (4037 stars) - Lucet, the Sandboxing WebAssembly Compiler.
 - [maelstrom](https://github.com/maelstrom-software/maelstrom) (740 stars) - Maelstrom is a fast Rust, Go, and Python test runner that runs every test in its own container. Tests are either run locally or distributed to a clustered job runner.
-- [magic-wormhole.rs](https://github.com/magic-wormhole/magic-wormhole.rs) (1068 stars) - Rust implementation of Magic Wormhole, with new features and enhancements
-- [magika](https://github.com/google/magika) (18885 stars) - Fast and accurate AI powered file content types detection 
-- [maki](https://github.com/tontinton/maki) (1477 stars) - An efficient AI coding agent extendable by neovim-like Lua plugins
-- [martin](https://github.com/maplibre/martin) (4112 stars) - Blazing fast and lightweight PostGIS, MBtiles and PMtiles tile server, tile generation, and mbtiles tooling.
+- [magic-wormhole.rs](https://github.com/magic-wormhole/magic-wormhole.rs) (1069 stars) - Rust implementation of Magic Wormhole, with new features and enhancements
+- [magika](https://github.com/google/magika) (18899 stars) - Fast and accurate AI powered file content types detection 
+- [maki](https://github.com/tontinton/maki) (1483 stars) - An efficient AI coding agent extendable by neovim-like Lua plugins
+- [martin](https://github.com/maplibre/martin) (4114 stars) - Blazing fast and lightweight PostGIS, MBtiles and PMtiles tile server, tile generation, and mbtiles tooling.
 - [matano](https://github.com/matanolabs/matano) (1708 stars) - Open source security data lake for threat hunting, detection & response, and cybersecurity analytics at petabyte scale on AWS
 - [materialize](https://github.com/MaterializeInc/materialize) (6417 stars) - The live data layer for apps and AI agents. Create up-to-the-second views into your business, just using SQL
-- [mcfly](https://github.com/cantino/mcfly) (7831 stars) - Fly through your shell history. Great Scott!
+- [mcfly](https://github.com/cantino/mcfly) (7832 stars) - Fly through your shell history. Great Scott!
 - [mcfly-fzf](https://github.com/bnprks/mcfly-fzf) (60 stars) - Integrate Mcfly with fzf to combine a solid command history database with a widely-loved fuzzy search UI
 - [mcp](https://github.com/rustfs/mcp) (34 stars) - High-performance MCP server providing S3-compatible object storage operations for AI/LLM integration
-- [mdBook](https://github.com/rust-lang/mdBook) (22342 stars) - Create book from markdown files. Like Gitbook but implemented in Rust
-- [meetily](https://github.com/Zackriya-Solutions/meetily) (33184 stars) - Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai
-- [meilisearch](https://github.com/meilisearch/meilisearch) (60075 stars) - A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.
-- [memvid](https://github.com/memvid/memvid) (17442 stars) - Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.
+- [mdBook](https://github.com/rust-lang/mdBook) (22344 stars) - Create book from markdown files. Like Gitbook but implemented in Rust
+- [meetily](https://github.com/Zackriya-Solutions/meetily) (33227 stars) - Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and speaker diarization, no meeting bot. Open-source alternative to Granola, Otter and Fireflies. https://meetily.ai
+- [meilisearch](https://github.com/meilisearch/meilisearch) (60091 stars) - A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.
+- [memvid](https://github.com/memvid/memvid) (17449 stars) - Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval and long-term memory.
 - [microbin](https://github.com/szabodanika/microbin) (4648 stars) - A secure, configurable file-sharing and URL shortening web app written in Rust.
-- [microsandbox](https://github.com/superradcompany/microsandbox) (9284 stars) - 🧱 easy, fast, programmable and local-first microVM runtime and library
-- [minutes](https://github.com/silverstein/minutes) (1630 stars) - Open-source, local-first Granola/Otter alternative that Claude Code, Codex, Cursor, and any MCP client can query. Meetings, calls, and voice memos transcribed on-device into markdown you own.
-- [mirrord](https://github.com/metalbear-co/mirrord) (5436 stars) - Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic.
-- [mise](https://github.com/jdx/mise) (36706 stars) - dev tools, env vars, task runner
-- [mistral.rs](https://github.com/EricLBuehler/mistral.rs) (7884 stars) - Fast, flexible LLM inference
-- [moon](https://github.com/moonrepo/moon) (4209 stars) - A build system and monorepo management tool for the web ecosystem, written in Rust.
-- [moq](https://github.com/moq-dev/moq) (1648 stars) - Media over QUIC: Real-time latency at massive scale
-- [mountpoint-s3](https://github.com/awslabs/mountpoint-s3) (5806 stars) - A simple, high-throughput file client for mounting an Amazon S3 bucket as a local file system.
-- [mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) (7833 stars) - The Mullvad VPN client app for desktop and mobile
-- [muvm](https://github.com/AsahiLinux/muvm) (1031 stars) - muvm - run programs from your system in a microVM
-- [mxc](https://github.com/microsoft/mxc) (3218 stars) - Policy-driven, layered isolation and containment 
-- [nativelink](https://github.com/TraceMachina/nativelink) (1655 stars) - NativeLink is a Nix-powered, open source, high-performance build cache and remote execution server, compatible with Bazel, Soong, Pants, Buck2, Reclient, and other RE-compatible build systems. It offers drastically faster builds, reduced test flakiness, and support for specialized hardware.
-- [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) (31969 stars) - Production-grade Rust-native trading engine with deterministic event-driven architecture
-- [neon](https://github.com/neondatabase/neon) (23453 stars) - Neon: Serverless Postgres. We separated storage and compute to offer autoscaling, code-like database branching, and scale to zero.
+- [microsandbox](https://github.com/superradcompany/microsandbox) (9294 stars) - 🧱 easy, fast, programmable and local-first microVM runtime and library
+- [minutes](https://github.com/silverstein/minutes) (1633 stars) - Open-source, local-first Granola/Otter alternative that Claude Code, Codex, Cursor, and any MCP client can query. Meetings, calls, and voice memos transcribed on-device into markdown you own.
+- [mirrord](https://github.com/metalbear-co/mirrord) (5438 stars) - Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic.
+- [mise](https://github.com/jdx/mise) (36741 stars) - dev tools, env vars, task runner
+- [mistral.rs](https://github.com/EricLBuehler/mistral.rs) (7890 stars) - Fast, flexible LLM inference
+- [moon](https://github.com/moonrepo/moon) (4213 stars) - A build system and monorepo management tool for the web ecosystem, written in Rust.
+- [moq](https://github.com/moq-dev/moq) (1652 stars) - Media over QUIC: Real-time latency at massive scale
+- [mountpoint-s3](https://github.com/awslabs/mountpoint-s3) (5808 stars) - A simple, high-throughput file client for mounting an Amazon S3 bucket as a local file system.
+- [mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app) (7836 stars) - The Mullvad VPN client app for desktop and mobile
+- [muvm](https://github.com/AsahiLinux/muvm) (1032 stars) - muvm - run programs from your system in a microVM
+- [mxc](https://github.com/microsoft/mxc) (3220 stars) - Policy-driven, layered isolation and containment 
+- [nativelink](https://github.com/TraceMachina/nativelink) (1660 stars) - NativeLink is a Nix-powered, open source, high-performance build cache and remote execution server, compatible with Bazel, Soong, Pants, Buck2, Reclient, and other RE-compatible build systems. It offers drastically faster builds, reduced test flakiness, and support for specialized hardware.
+- [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) (32003 stars) - Production-grade Rust-native trading engine with deterministic event-driven architecture
+- [neon](https://github.com/neondatabase/neon) (23457 stars) - Neon: Serverless Postgres. We separated storage and compute to offer autoscaling, code-like database branching, and scale to zero.
 - [neond](https://github.com/matisiekpl/neond) (148 stars) - DX-focused control plane for Postgres dedicated to non-critical workloads. Your postgres:latest replacement 🐘 
-- [neovide](https://github.com/neovide/neovide) (15314 stars) - No Nonsense Neovim Client in Rust
+- [neovide](https://github.com/neovide/neovide) (15318 stars) - No Nonsense Neovim Client in Rust
 - [network-flow-monitor-agent](https://github.com/aws/network-flow-monitor-agent) (32 stars) - Amazon CloudWatch Network Monitoring - Network Flow Monitor agent repository
-- [niri](https://github.com/niri-wm/niri) (29349 stars) - A scrollable-tiling Wayland compositor.
+- [niri](https://github.com/niri-wm/niri) (29367 stars) - A scrollable-tiling Wayland compositor.
 - [nix-installer](https://github.com/DeterminateSystems/nix-installer) (3731 stars) - Install Nix and flakes with the fast and reliable Determinate Nix Installer, with over 7 million installs.
-- [nmstate](https://github.com/nmstate/nmstate) (401 stars) - Nmstate is a library with an accompanying command line tool that manages host networking settings in a declarative manner.
-- [nono](https://github.com/nolabs-ai/nono) (5173 stars) - agent runtime security - zero trust, zero setup, zero latency agent sandboxing
+- [nmstate](https://github.com/nmstate/nmstate) (402 stars) - Nmstate is a library with an accompanying command line tool that manages host networking settings in a declarative manner.
+- [nono](https://github.com/nolabs-ai/nono) (5186 stars) - agent runtime security - zero trust, zero setup, zero latency agent sandboxing
 - [noria](https://github.com/mit-pdos/noria) (5243 stars) - Fast web applications through dynamic, partially-stateful dataflow
-- [nub](https://github.com/nubjs/nub) (4454 stars) - The fast all-in-one Node.js toolkit
-- [numa](https://github.com/razvandimescu/numa) (1998 stars) - Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC
+- [nub](https://github.com/nubjs/nub) (4455 stars) - The fast all-in-one Node.js toolkit
+- [numa](https://github.com/razvandimescu/numa) (2003 stars) - Portable DNS resolver in Rust: .numa local domains, ad blocking, developer overrides, DoT/DoH/ODoH and DNSSEC
 - [numaflow](https://github.com/numaproj/numaflow) (2836 stars) - Kubernetes-native platform to run massively parallel data/streaming jobs
-- [nushell](https://github.com/nushell/nushell) (41219 stars) - A new type of shell
-- [omicron](https://github.com/oxidecomputer/omicron) (631 stars) - Omicron: Oxide control plane
-- [omnigraph](https://github.com/ModernRelay/omnigraph) (3377 stars) - Object-storage native graph database with branching and typed ontology
-- [openab](https://github.com/openabdev/openab) (859 stars) - A lightweight, secure, cloud-native ACP harness that bridges Discord and any ACP-compatible coding CLI.
-- [openinterpreter](https://github.com/openinterpreter/openinterpreter) (69014 stars) - A coding agent for open models like Kimi K3.1 and GLM 5.3
-- [openshell](https://github.com/ai-openshell/openshell) (22099 stars) - OpenShell is the safe, private runtime for autonomous AI agents.
+- [nushell](https://github.com/nushell/nushell) (41262 stars) - A new type of shell
+- [omicron](https://github.com/oxidecomputer/omicron) (632 stars) - Omicron: Oxide control plane
+- [omnigraph](https://github.com/ModernRelay/omnigraph) (3401 stars) - Object-storage native graph database with branching and typed ontology
+- [openab](https://github.com/openabdev/openab) (860 stars) - A lightweight, secure, cloud-native ACP harness that bridges Discord and any ACP-compatible coding CLI.
+- [openinterpreter](https://github.com/openinterpreter/openinterpreter) (69017 stars) - A coding agent for open models like Kimi K3.1 and GLM 5.3
+- [openshell](https://github.com/ai-openshell/openshell) (22149 stars) - OpenShell is the safe, private runtime for autonomous AI agents.
 - [OpenSK](https://github.com/google/OpenSK) (3496 stars) - OpenSK is an open-source implementation for security keys written in Rust that supports both FIDO U2F and FIDO2 standards.
-- [openvas-scanner](https://github.com/greenbone/openvas-scanner) (4975 stars) - This repository contains the scanner component for Greenbone Community Edition.
-- [openvmm](https://github.com/microsoft/openvmm) (1987 stars) - Home of OpenVMM and OpenHCL
+- [openvas-scanner](https://github.com/greenbone/openvas-scanner) (4982 stars) - This repository contains the scanner component for Greenbone Community Edition.
+- [openvmm](https://github.com/microsoft/openvmm) (1986 stars) - Home of OpenVMM and OpenHCL
 - [openworkers-runner](https://github.com/openworkers/openworkers-runner) (240 stars) - Unknown
 - [oryx](https://github.com/pythops/oryx) (2617 stars) - 🕵️‍♂️ TUI for sniffing network traffic using eBPF on Linux
 - [oso](https://github.com/osohq/oso) (3480 stars) - Legacy Oso open source library (archived)
 - [otelite](https://github.com/planetf1/otelite) (100 stars) - Lightweight OpenTelemetry receiver and local dashboard for LLM development — single binary, zero dependencies
-- [ouch](https://github.com/ouch-org/ouch) (3890 stars) - Painless compression and decompression in the terminal
+- [ouch](https://github.com/ouch-org/ouch) (3905 stars) - Painless compression and decompression in the terminal
 - [ox](https://github.com/curlpipe/ox) (3756 stars) - The simple but flexible text editor
-- [oxc](https://github.com/oxc-project/oxc) (23701 stars) - ⚓ A collection of high-performance JavaScript tools.
+- [oxc](https://github.com/oxc-project/oxc) (23725 stars) - ⚓ A collection of high-performance JavaScript tools.
 - [oxdraw](https://github.com/RohanAdwankar/oxdraw) (2359 stars) - Diagram as Code Tool Written in Rust with Draggable Editing
-- [OxiCloud](https://github.com/AtalayaLabs/OxiCloud) (3759 stars) - ☁️ Ultra-fast, secure & lightweight self-hosted cloud storage — your files, photos, calendars & contacts, all in one place. Built in Rust.
+- [OxiCloud](https://github.com/AtalayaLabs/OxiCloud) (3763 stars) - ☁️ Ultra-fast, secure & lightweight self-hosted cloud storage — your files, photos, calendars & contacts, all in one place. Built in Rust.
 - [pacquet](https://github.com/pnpm/pacquet) (1153 stars) - The official pnpm rewrite in Rust
 - [paddler](https://github.com/intentee/paddler) (1698 stars) - Open-source LLM/VLM load balancer and serving platform for self-hosting LLMs (and VLMs) at scale 🏓🦙 Alternative to projects like llm-d, Docker Model Runner, etc but with less moving parts and simple deployments built around ggml ecosystem. Runs on CPU and GPU.
 - [papito](https://github.com/pepsighan/papito) (51 stars) - A Beginner Friendly Rusty WASM Framework
-- [paradedb](https://github.com/paradedb/paradedb) (9582 stars) - One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.
-- [parcel](https://github.com/parcel-bundler/parcel) (44036 stars) - The zero configuration build tool for the web. 📦🚀
+- [paradedb](https://github.com/paradedb/paradedb) (9585 stars) - One Postgres for your application data, full-text search, vector retrieval, and aggregations. Home of the pg_search extension.
+- [parcel](https://github.com/parcel-bundler/parcel) (44039 stars) - The zero configuration build tool for the web. 📦🚀
 - [parseable](https://github.com/parseablehq/parseable) (2591 stars) - Parseable is an open source, unified infrastructure observability platform built in Rust on a data lake architecture. It tracks logs, metrics, traces, and events across apps, agents, and systems, reducing storage costs by up to 90% through columnar telemetry compression.
-- [pdfcraft](https://github.com/storytold/pdfcraft) (22285 stars) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust
+- [pdfcraft](https://github.com/storytold/pdfcraft) (22383 stars) - PdfCraft: An open-source PDF reader and editor written from scratch in pure Rust
 - [pds-migration-backend](https://github.com/NorthskySocial/pds-migration-backend) (38 stars) - Backend Application for user PDS migration
 - [pg-ferret](https://github.com/ChrisBellew/pg-ferret) (121 stars) - 🔍️ All-in-one tracing toolkit for Postgres
 - [pg_doorman](https://github.com/ozontech/pg_doorman) (299 stars) - PostgreSQL Pooler
-- [pg_durable](https://github.com/microsoft/pg_durable) (2867 stars) - PostgreSQL in-database durable execution
+- [pg_durable](https://github.com/microsoft/pg_durable) (2870 stars) - PostgreSQL in-database durable execution
 - [pg_graphql](https://github.com/supabase/pg_graphql) (3367 stars) - GraphQL support for PostgreSQL 
-- [pg_jsonschema](https://github.com/supabase/pg_jsonschema) (1216 stars) - PostgreSQL extension providing JSON Schema validation
+- [pg_jsonschema](https://github.com/supabase/pg_jsonschema) (1218 stars) - PostgreSQL extension providing JSON Schema validation
 - [pg_later](https://github.com/ChuckHend/pg_later) (376 stars) - Execute SQL now and get the results later.
 - [pg_parquet](https://github.com/CrunchyData/pg_parquet) (697 stars) - Copy to/from Parquet in S3, Azure Blob Storage, Google Cloud Storage, http(s) stores, local files or standard inout stream from within PostgreSQL
-- [pg_vectorize](https://github.com/ChuckHend/pg_vectorize) (835 stars) - Full-text and semantic search on any Postgres
+- [pg_vectorize](https://github.com/ChuckHend/pg_vectorize) (836 stars) - Full-text and semantic search on any Postgres
 - [pgcat](https://github.com/postgresml/pgcat) (4044 stars) - PostgreSQL pooler with sharding, load balancing and failover support.
-- [pgdog](https://github.com/pgdogdev/pgdog) (5673 stars) - PostgreSQL connection pooler, load balancer and database sharder.
+- [pgdog](https://github.com/pgdogdev/pgdog) (5675 stars) - PostgreSQL connection pooler, load balancer and database sharder.
 - [pgfmt](https://github.com/gmr/pgfmt) (94 stars) - A PostgreSQL specific SQL statement formatter
 - [pgmicro](https://github.com/glommer/pgmicro) (1206 stars) - An in-process reimplementation of PostgreSQL, backed by a SQLite-compatible storage engine
-- [pgrust](https://github.com/malisper/pgrust) (6348 stars) - Postgres rewritten in Rust, now faster than Postgres and Clickhouse
-- [pgrx](https://github.com/pgcentralfoundation/pgrx) (4838 stars) - Build Postgres Extensions with Rust!
+- [pgrust](https://github.com/malisper/pgrust) (6371 stars) - Postgres rewritten in Rust, now faster than Postgres and Clickhouse
+- [pgrx](https://github.com/pgcentralfoundation/pgrx) (4839 stars) - Build Postgres Extensions with Rust!
 - [pgvecto.rs](https://github.com/tensorchord/pgvecto.rs) (2189 stars) - Scalable, Low-latency and Hybrid-enabled Vector Search in Postgres. Revolutionize Vector Search, not Database.
-- [pgvectorscale](https://github.com/timescale/pgvectorscale) (3170 stars) - Postgres extension for vector search (DiskANN), complements pgvector for performance and scale. Postgres OSS licensed.
+- [pgvectorscale](https://github.com/timescale/pgvectorscale) (3172 stars) - Postgres extension for vector search (DiskANN), complements pgvector for performance and scale. Postgres OSS licensed.
 - [pgwire](https://github.com/sunng87/pgwire) (815 stars) - PostgreSQL wire protocol implemented as a rust library.
-- [photocraft](https://github.com/storytold/photocraft) (82465 stars) - PhotoCraft: An open-source photo editor written from scratch in pure Rust
+- [photocraft](https://github.com/storytold/photocraft) (82682 stars) - PhotoCraft: An open-source photo editor written from scratch in pure Rust
 - [photondb](https://github.com/photondb/photondb) (520 stars) - A high-performance storage engine for modern hardware and platforms.
 - [picomq](https://github.com/PicoMQ/picomq) (380 stars) - Durable streams and Kafka on object storage
-- [pingap](https://github.com/vicanso/pingap) (1463 stars) - A reverse proxy like nginx, built on pingora, simple and efficient.
+- [pingap](https://github.com/vicanso/pingap) (1466 stars) - A reverse proxy like nginx, built on pingora, simple and efficient.
 - [pingoo](https://github.com/pingooio/pingoo) (1044 stars) - The fast and secure Load Balancer / API Gateway / Reverse Proxy with built-in service discovery, GeoIP, WAF, bot protection and much more - https://pingoo.io
-- [pingora](https://github.com/cloudflare/pingora) (28219 stars) - A library for building fast, reliable and evolvable network services.
-- [pivot](https://github.com/pivotlake/pivot) (183 stars) - Pivot is a high-performance real time analytics database on open data formats.
-- [pixi](https://github.com/prefix-dev/pixi) (8030 stars) - Powerful system-level package manager for Linux, macOS and Windows written in Rust – building on top of the Conda ecosystem.
+- [pingora](https://github.com/cloudflare/pingora) (28243 stars) - A library for building fast, reliable and evolvable network services.
+- [pivot](https://github.com/pivotlake/pivot) (184 stars) - Pivot is a high-performance real time analytics database on open data formats.
+- [pixi](https://github.com/prefix-dev/pixi) (8028 stars) - Powerful system-level package manager for Linux, macOS and Windows written in Rust – building on top of the Conda ecosystem.
 - [pkarr](https://github.com/pubky/pkarr) (474 stars) - Public Key Addressable Resource Records (sovereign TLDs)
 - [pkdns](https://github.com/pubky/pkdns) (201 stars) - DNS server resolving pkarr self-sovereign domains
-- [plano](https://github.com/katanemo/plano) (7130 stars) - Plano is an AI-native proxy server and data plane for agentic apps. Smart LLM routing, observability, agent orchestration, and guardrails so you stay focused on your agents core logic.
+- [plano](https://github.com/katanemo/plano) (7131 stars) - Plano is an AI-native proxy server and data plane for agentic apps. Smart LLM routing, observability, agent orchestration, and guardrails so you stay focused on your agents core logic.
 - [pleezer](https://github.com/roderickvd/pleezer) (59 stars) - Headless Deezer Connect player 💜
 - [plz-cli](https://github.com/m1guelpf/plz-cli) (1587 stars) - Copilot for your terminal
-- [pnpm](https://github.com/pnpm/pnpm) (37199 stars) - Fast, disk space efficient package manager
-- [polaris](https://github.com/agersant/polaris) (2747 stars) - Polaris is a music streaming application, designed to let you enjoy your music collection from any computer or mobile device.
-- [polars](https://github.com/pola-rs/polars) (40627 stars) - Extremely fast Query Engine for DataFrames, written in Rust
+- [pnpm](https://github.com/pnpm/pnpm) (37213 stars) - Fast, disk space efficient package manager
+- [polaris](https://github.com/agersant/polaris) (2748 stars) - Polaris is a music streaming application, designed to let you enjoy your music collection from any computer or mobile device.
+- [polars](https://github.com/pola-rs/polars) (40667 stars) - Extremely fast Query Engine for DataFrames, written in Rust
 - [policy-server](https://github.com/kubewarden/policy-server) (151 stars) - Webhook server that evaluates WebAssembly policies to validate Kubernetes requests
 - [polybar-forecast](https://github.com/kamek-pf/polybar-forecast) (100 stars) - A weather forecast module for Polybar
 - [portier-broker](https://github.com/portier/portier-broker) (580 stars) - Portier Broker reference implementation, written in Rust
 - [postgres-language-server](https://github.com/supabase-community/postgres-language-server) (5266 stars) - A Language Server for Postgres
 - [postgresml](https://github.com/postgresml/postgresml) (6834 stars) - Postgres with GPUs for ML/AI apps.
 - [pr-reviewer](https://github.com/NicholaiVogel/pr-reviewer) (7 stars) -  A self-hosted PR review daemon written in Rust. It watches your GitHub repositories for pull requests, spawns a local AI coding CLI to review them, and posts comments back to GitHub automatically.
-- [presenterm](https://github.com/mfontanini/presenterm) (9008 stars) - A markdown terminal slideshow tool
-- [procs](https://github.com/dalance/procs) (6295 stars) - A modern replacement for ps written in Rust
+- [presenterm](https://github.com/mfontanini/presenterm) (9013 stars) - A markdown terminal slideshow tool
+- [procs](https://github.com/dalance/procs) (6303 stars) - A modern replacement for ps written in Rust
 - [Project-Lightspeed](https://github.com/GRVYDEV/Project-Lightspeed) (3658 stars) - A self contained OBS -> FTL -> WebRTC live streaming server. Comprised of 3 parts once configured anyone can achieve sub-second OBS to the browser livestreaming
-- [psst](https://github.com/jpochyla/psst) (9523 stars) - Fast and multi-platform Spotify client with native GUI
-- [pueue](https://github.com/Nukesor/pueue) (6448 stars) - :stars: Manage your shell commands.
-- [py-spy](https://github.com/benfred/py-spy) (15675 stars) - Sampling profiler for Python programs
-- [pyrefly](https://github.com/pyrefly-org/pyrefly) (7276 stars) - A fast type checker and language server for Python
-- [qdrant](https://github.com/qdrant/qdrant) (35819 stars) - Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/
-- [qobine](https://github.com/SofusA/qobine) (290 stars) - Tui, web and rfid player for Qobuz
+- [psst](https://github.com/jpochyla/psst) (9525 stars) - Fast and multi-platform Spotify client with native GUI
+- [pueue](https://github.com/Nukesor/pueue) (6463 stars) - :stars: Manage your shell commands.
+- [py-spy](https://github.com/benfred/py-spy) (15677 stars) - Sampling profiler for Python programs
+- [pyrefly](https://github.com/pyrefly-org/pyrefly) (7286 stars) - A fast type checker and language server for Python
+- [qdrant](https://github.com/qdrant/qdrant) (35857 stars) - Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/
+- [qobine](https://github.com/SofusA/qobine) (289 stars) - Tui, web and rfid player for Qobuz
 - [qovery-cli](https://github.com/Qovery/qovery-cli) (85 stars) - Qovery Command Line Interface
-- [quiche](https://github.com/cloudflare/quiche) (12905 stars) - 🥧 Savoury implementation of the QUIC transport protocol and HTTP/3
-- [quickwit](https://github.com/quickwit-oss/quickwit) (11832 stars) - Cloud-native OSS search engine for observability
+- [quiche](https://github.com/cloudflare/quiche) (12906 stars) - 🥧 Savoury implementation of the QUIC transport protocol and HTTP/3
+- [quickwit](https://github.com/quickwit-oss/quickwit) (11835 stars) - Cloud-native OSS search engine for observability
 - [quilkin](https://github.com/EmbarkStudios/quilkin) (1604 stars) - Quilkin is a non-transparent UDP proxy specifically designed for use with large scale multiplayer dedicated game server deployments, to ensure security, access control, telemetry data, metrics and more.
-- [rainfrog](https://github.com/achristmascarl/rainfrog) (5426 stars) - 🐸 a database tool for the terminal
-- [rathole](https://github.com/rathole-org/rathole) (14519 stars) - A lightweight and high-performance reverse proxy for NAT traversal, written in Rust. An alternative to frp and ngrok.
-- [rauthy](https://github.com/sebadob/rauthy) (1494 stars) - Single Sign-On Identity & Access Management via OpenID Connect, OAuth 2, PAM
-- [rayhunter](https://github.com/EFForg/rayhunter) (6100 stars) - Rust tool to detect cell site simulators on an orbic mobile hotspot 
+- [rainfrog](https://github.com/achristmascarl/rainfrog) (5428 stars) - 🐸 a database tool for the terminal
+- [rathole](https://github.com/rathole-org/rathole) (14523 stars) - A lightweight and high-performance reverse proxy for NAT traversal, written in Rust. An alternative to frp and ngrok.
+- [rauthy](https://github.com/sebadob/rauthy) (1501 stars) - Single Sign-On Identity & Access Management via OpenID Connect, OAuth 2, PAM
+- [rayhunter](https://github.com/EFForg/rayhunter) (6102 stars) - Rust tool to detect cell site simulators on an orbic mobile hotspot 
 - [rdedup](https://github.com/dpc/rdedup) (858 stars) - Data deduplication engine, supporting optional compression and public key encryption.
-- [readyset](https://github.com/readysettech/readyset) (5302 stars) - Readyset is a MySQL and Postgres wire-compatible caching layer that sits in front of existing databases to speed up queries and horizontally scale read throughput. Under the hood, ReadySet caches the results of cached select statements and incrementally updates these results over time as the underlying data changes.
+- [readyset](https://github.com/readysettech/readyset) (5303 stars) - Readyset is a MySQL and Postgres wire-compatible caching layer that sits in front of existing databases to speed up queries and horizontally scale read throughput. Under the hood, ReadySet caches the results of cached select statements and incrementally updates these results over time as the underlying data changes.
 - [RedisJSON](https://github.com/RedisJSON/RedisJSON) (3939 stars) - RedisJSON - a JSON data type for Redis
-- [redlib](https://github.com/redlib-org/redlib) (4048 stars) -  Private front-end for Reddit 
-- [redox](https://github.com/redox-os/redox) (16771 stars) - Mirror of https://gitlab.redox-os.org/redox-os/redox
-- [refact](https://github.com/smallcloudai/refact) (3529 stars) - AI Agent that handles engineering tasks end-to-end: integrates with developers’ tools, plans, executes, and iterates until it achieves a successful result.
-- [relate](https://github.com/relatedb/relate) (605 stars) - An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem.
-- [Replibyte](https://github.com/Qovery/Replibyte) (4419 stars) - Seed your development database with real data ⚡️
+- [redlib](https://github.com/redlib-org/redlib) (4047 stars) -  Private front-end for Reddit 
+- [redox](https://github.com/redox-os/redox) (16774 stars) - Mirror of https://gitlab.redox-os.org/redox-os/redox
+- [refact](https://github.com/smallcloudai/refact) (3531 stars) - AI Agent that handles engineering tasks end-to-end: integrates with developers’ tools, plans, executes, and iterates until it achieves a successful result.
+- [relate](https://github.com/relatedb/relate) (692 stars) - An embedded local, agent-native graph database supporting Cypher 25 written in Rust. Memory or transactional filesystem.
+- [Replibyte](https://github.com/Qovery/Replibyte) (4420 stars) - Seed your development database with real data ⚡️
 - [rex-attach](https://github.com/nivox/rex-attach) (22 stars) - Terminal client for Superlogical Rex
-- [reylo](https://github.com/reylosql/reylo) (1819 stars) - Import .sql files into TypeScript with full type inference and zero codegen.
+- [reylo](https://github.com/reylosql/reylo) (1834 stars) - Import .sql files into TypeScript with full type inference and zero codegen.
 - [rezolus](https://github.com/twitter/rezolus) (1604 stars) - Systems performance telemetry
-- [rio](https://github.com/raphamorim/rio) (7782 stars) - A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers.
-- [ripgrep](https://github.com/BurntSushi/ripgrep) (70613 stars) - ripgrep recursively searches directories for a regex pattern while respecting your gitignore
-- [risingwave](https://github.com/risingwavelabs/risingwave) (9436 stars) - Event streaming platform for agentic AI. Continuously ingest, transform, and serve event streams in real time, at scale.
-- [rivet](https://github.com/rivet-dev/rivet) (7007 stars) - The orchestrator for agentic workloads. A fast, high-density and scalable orchestrator for every workload an agent needs.
-- [rolldown](https://github.com/rolldown/rolldown) (14119 stars) - Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.
+- [rio](https://github.com/raphamorim/rio) (7787 stars) - A hardware-accelerated GPU terminal emulator focusing to run in desktops and browsers.
+- [ripgrep](https://github.com/BurntSushi/ripgrep) (70688 stars) - ripgrep recursively searches directories for a regex pattern while respecting your gitignore
+- [risingwave](https://github.com/risingwavelabs/risingwave) (9438 stars) - Event streaming platform for agentic AI. Continuously ingest, transform, and serve event streams in real time, at scale.
+- [rivet](https://github.com/rivet-dev/rivet) (7010 stars) - The orchestrator for agentic workloads. A fast, high-density and scalable orchestrator for every workload an agent needs.
+- [rolldown](https://github.com/rolldown/rolldown) (14133 stars) - Fast Rust bundler for JavaScript/TypeScript with Rollup-compatible API.
 - [rotel](https://github.com/rotel-dev/rotel) (415 stars) - High Performance, Resource Efficient OpenTelemetry Collection
-- [rspack](https://github.com/web-infra-dev/rspack) (13008 stars) - Fast Rust-based bundler for the web with a modernized webpack API 🦀
-- [rtk](https://github.com/rtk-ai/rtk) (88408 stars) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
+- [rspack](https://github.com/web-infra-dev/rspack) (13014 stars) - Fast Rust-based bundler for the web with a modernized webpack API 🦀
+- [rtk](https://github.com/rtk-ai/rtk) (88582 stars) - CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 - [rudr](https://github.com/oam-dev/rudr) (1522 stars) - A Kubernetes implementation of the Open Application Model specification
-- [ruff](https://github.com/astral-sh/ruff) (51641 stars) - An extremely fast Python linter and code formatter, written in Rust.
+- [ruff](https://github.com/astral-sh/ruff) (51730 stars) - An extremely fast Python linter and code formatter, written in Rust.
 - [runscript](https://github.com/TheOnlyMrCat/runscript) (9 stars) - A tool to manage a project's build and run commands
 - [runwasi](https://github.com/containerd/runwasi) (1351 stars) - Facilitates running Wasm / WASI workloads managed by containerd
 - [ruroco](https://github.com/beac0n/ruroco) (557 stars) - Ruroco is a tool that lets you execute commands on a server by sending UDP packets. The commands are configured on the server side, so the client does not define what is going to be executed, it only picks from existing commands.
-- [Rust](https://github.com/TheAlgorithms/Rust) (26223 stars) -  All Algorithms implemented in Rust 
+- [Rust](https://github.com/TheAlgorithms/Rust) (26225 stars) -  All Algorithms implemented in Rust 
 - [rustbgpd](https://github.com/lance0/rustbgpd) (67 stars) - An API-first BGP daemon in Rust for programmable route-server and control-plane use cases
-- [rustdesk](https://github.com/rustdesk/rustdesk) (132488 stars) - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
-- [rustfs](https://github.com/rustfs/rustfs) (36748 stars) - RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.
+- [rustdesk](https://github.com/rustdesk/rustdesk) (132784 stars) - An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.
+- [rustfs](https://github.com/rustfs/rustfs) (36845 stars) - RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.
 - [RustGPT](https://github.com/tekaratzas/RustGPT) (3201 stars) - An transformer based LLM. Written completely in Rust
-- [rustpad](https://github.com/ekzhang/rustpad) (4088 stars) - Efficient and minimal collaborative code editor, self-hosted, no database required
-- [RustPython](https://github.com/RustPython/RustPython) (22516 stars) - A Python Interpreter written in Rust
-- [RustScan](https://github.com/bee-san/RustScan) (20870 stars) - 🤖 The Modern Port Scanner 🤖
-- [RuVector](https://github.com/ruvnet/RuVector) (4727 stars) - RuVector provides High Performance, Real-Time decisions and agent memory , Self-Learning Ai, Vector GNN DB built in Rust.
-- [RuView](https://github.com/ruvnet/RuView) (105764 stars) - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
+- [rustpad](https://github.com/ekzhang/rustpad) (4089 stars) - Efficient and minimal collaborative code editor, self-hosted, no database required
+- [RustPython](https://github.com/RustPython/RustPython) (22522 stars) - A Python Interpreter written in Rust
+- [RustScan](https://github.com/bee-san/RustScan) (20873 stars) - 🤖 The Modern Port Scanner 🤖
+- [RuVector](https://github.com/ruvnet/RuVector) (4734 stars) - RuVector provides High Performance, Real-Time decisions and agent memory , Self-Learning Ai, Vector GNN DB built in Rust.
+- [RuView](https://github.com/ruvnet/RuView) (105893 stars) - π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 - [s3grep](https://github.com/dacort/s3grep) (225 stars) - CLI tool for searching logs and unstructured content in Amazon S3 buckets
-- [safetensors](https://github.com/safetensors/safetensors) (4038 stars) - Simple, safe way to store and distribute tensors
-- [sail](https://github.com/lakehq/sail) (3516 stars) - Drop-in Apache Spark replacement written in Rust, unifying batch processing, stream processing, and compute-intensive AI workloads.
+- [safetensors](https://github.com/safetensors/safetensors) (4057 stars) - Simple, safe way to store and distribute tensors
+- [sail](https://github.com/lakehq/sail) (3522 stars) - Drop-in Apache Spark replacement written in Rust, unifying batch processing, stream processing, and compute-intensive AI workloads.
 - [Samira](https://github.com/jsnli/Samira) (272 stars) - Steam Achievement Manager for Linux. Created with Tauri and Rust.
-- [sandstorm](https://github.com/deeplethe/sandstorm) (5470 stars) - Run thousands of AI agent sandboxes on the cheapest machines.
-- [sapling](https://github.com/meta/sapling) (7277 stars) - A Scalable, User-Friendly Source Control System.
-- [Satty](https://github.com/Satty-org/Satty) (2529 stars) - Satty - Modern Screenshot Annotation.
+- [sandstorm](https://github.com/deeplethe/sandstorm) (5633 stars) - Run thousands of AI agent sandboxes on the cheapest machines.
+- [sapling](https://github.com/meta/sapling) (7278 stars) - A Scalable, User-Friendly Source Control System.
+- [Satty](https://github.com/Satty-org/Satty) (2530 stars) - Satty - Modern Screenshot Annotation.
 - [scaphandre](https://github.com/hubblo-org/scaphandre) (2019 stars) - ⚡ Energy consumption metrology agent. Let "scaph" dive and bring back the metrics that will help you make your systems and applications more sustainable !
-- [sd](https://github.com/chmln/sd) (7504 stars) - Intuitive find & replace CLI (sed alternative)
+- [sd](https://github.com/chmln/sd) (7517 stars) - Intuitive find & replace CLI (sed alternative)
 - [sear](https://github.com/iqlusioninc/sear) (352 stars) - Signed/Encrypted ARchive: always-encrypted tar-like archive tool with optional signature support
 - [secondwind](https://github.com/orchetron/secondwind) (41 stars) - Losslessly compress the tool output your AI agent sends the model, prove every value survived, and report the exact tokens removed. Run it as a proxy, a library, or middleware.
-- [sem](https://github.com/Ataraxy-Labs/sem) (3473 stars) - Semantic version control => entity-level diffs, blame, and impact analysis on top of git. 28 languages via tree-sitter. Built for coding agents.
+- [sem](https://github.com/Ataraxy-Labs/sem) (3478 stars) - Semantic version control => entity-level diffs, blame, and impact analysis on top of git. 28 languages via tree-sitter. Built for coding agents.
 - [semtools](https://github.com/run-llama/semtools) (1892 stars) - Semantic search and document parsing tools for the command line
-- [sendme](https://github.com/n0-computer/sendme) (1270 stars) - A tool to send files and directories, based on iroh
+- [sendme](https://github.com/n0-computer/sendme) (1271 stars) - A tool to send files and directories, based on iroh
 - [serai](https://github.com/serai-dex/serai) (428 stars) - Unknown
 - [shadow](https://github.com/shadow/shadow) (1751 stars) - Shadow is a discrete-event network simulator that directly executes real application code, enabling you to simulate distributed systems with thousands of network-connected processes in realistic and scalable private network experiments using your laptop, desktop, or server running Linux.
 - [shai](https://github.com/ovh/shai) (634 stars) - shai is a coding agent, your pair programming buddy that lives in the terminal. Written in rust with love <3
 - [shard-kv](https://github.com/d-tietjen/shard-kv) (18 stars) - thread-per-core layer cache implementation 
 - [shisho](https://github.com/flatt-security/shisho) (384 stars) - Lightweight static analyzer for several programming languages
 - [shorty](https://github.com/ffissore/shorty) (32 stars) - URL shortener available as library, microservice (even containerized), aws lambda, and azure function
-- [signway](https://github.com/gabotechs/signway) (100 stars) - Bring the power of pre-signed URLs to your apps. Signway is a gateway for redirecting ephimeral signed URLs to the requested API
+- [signway](https://github.com/gabotechs/signway) (101 stars) - Bring the power of pre-signed URLs to your apps. Signway is a gateway for redirecting ephimeral signed URLs to the requested API
 - [silicon](https://github.com/Aloxaf/silicon) (3590 stars) - Create beautiful image of your source code.
 - [simkube](https://github.com/acrlabs/simkube) (405 stars) - Record-and-replay Kubernetes simulator based on KWOK
 - [skytable](https://github.com/skytable/skytable) (2665 stars) - Skytable is a modern scalable NoSQL database with BlueQL, designed for performance, scalability and flexibility. Skytable gives you spaces, models, data types, complex collections and more to build powerful experiences
-- [slatedb](https://github.com/slatedb/slatedb) (3697 stars) - A cloud native embedded storage engine built on object storage.
-- [slint](https://github.com/slint-ui/slint) (24791 stars) - Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.
-- [smolvm](https://github.com/smol-machines/smolvm) (7266 stars) - An embeddable, portable, branchable virtual machine to safely run Agents locally.
-- [sniffnet](https://github.com/GyulyVGC/sniffnet) (43448 stars) - Comfortably monitor your network traffic 🕵️‍♂️
-- [sonic](https://github.com/valeriansaliou/sonic) (21399 stars) - 🦔 Fast, lightweight & schema-less search backend. An alternative to Elasticsearch that runs on a few MBs of RAM.
+- [slatedb](https://github.com/slatedb/slatedb) (3707 stars) - A cloud native embedded storage engine built on object storage.
+- [slint](https://github.com/slint-ui/slint) (24809 stars) - Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.
+- [smolvm](https://github.com/smol-machines/smolvm) (7277 stars) - An embeddable, portable, branchable virtual machine to safely run Agents locally.
+- [sniffnet](https://github.com/GyulyVGC/sniffnet) (43475 stars) - Comfortably monitor your network traffic 🕵️‍♂️
+- [sonic](https://github.com/valeriansaliou/sonic) (21400 stars) - 🦔 Fast, lightweight & schema-less search backend. An alternative to Elasticsearch that runs on a few MBs of RAM.
 - [sonnerie](https://github.com/njaard/sonnerie) (278 stars) - A simple timeseries database
-- [sozu](https://github.com/sozu-proxy/sozu) (3766 stars) - Sōzu HTTP reverse proxy, configurable at runtime, fast and safe, built in Rust. It is awesome!
-- [spacedrive](https://github.com/spacedriveapp/spacedrive) (39655 stars) - Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust.
+- [sozu](https://github.com/sozu-proxy/sozu) (3769 stars) - Sōzu HTTP reverse proxy, configurable at runtime, fast and safe, built in Rust. It is awesome!
+- [spacedrive](https://github.com/spacedriveapp/spacedrive) (39670 stars) - Spacedrive is an open source cross-platform file explorer, powered by a virtual distributed filesystem written in Rust.
 - [SpacetimeDB](https://github.com/clockworklabs/SpacetimeDB) (25577 stars) - Development at the speed of light
-- [spiceai](https://github.com/spiceai/spiceai) (3140 stars) - Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.
+- [spiceai](https://github.com/spiceai/spiceai) (3142 stars) - Add a real-time analytics node to your operational database. Spice is a portable, accelerated SQL query, search, and LLM-inference engine in Rust for data-grounded AI apps and agents.
 - [spin](https://github.com/spinframework/spin) (6590 stars) - Spin is the open source developer tool for building and running serverless applications powered by WebAssembly.
 - [spooled-backend](https://github.com/Spooled-Cloud/spooled-backend) (86 stars) - High-performance webhook queue and job scheduler for distributed systems.    10k+ jobs/sec with PostgreSQL, Redis, and WebSocket real-time updates.    Includes REST & gRPC APIs, multi-tenant isolation, and production monitoring.
 - [spotifyd](https://github.com/Spotifyd/spotifyd) (10850 stars) - A spotify daemon
-- [sshx](https://github.com/ekzhang/sshx) (7731 stars) - Fast, collaborative live terminal sharing over the web
-- [stalwart](https://github.com/stalwartlabs/stalwart) (16675 stars) - All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).
+- [sshx](https://github.com/ekzhang/sshx) (7732 stars) - Fast, collaborative live terminal sharing over the web
+- [stalwart](https://github.com/stalwartlabs/stalwart) (16711 stars) - All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).
 - [starina](https://github.com/starina-os/starina) (432 stars) - Unknown
-- [starship](https://github.com/starship/starship) (61058 stars) - ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!
-- [static-analysis](https://github.com/analysis-tools-dev/static-analysis) (14937 stars) - ⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.
-- [stoatchat](https://github.com/stoatchat/stoatchat) (3497 stars) - The software powering Stoat
-- [stoolap](https://github.com/stoolap/stoolap) (1274 stars) - A Modern Embedded SQL Database written in Rust
+- [starship](https://github.com/starship/starship) (61103 stars) - ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!
+- [static-analysis](https://github.com/analysis-tools-dev/static-analysis) (14938 stars) - ⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.
+- [stoatchat](https://github.com/stoatchat/stoatchat) (3502 stars) - The software powering Stoat
+- [stoolap](https://github.com/stoolap/stoolap) (1275 stars) - A Modern Embedded SQL Database written in Rust
 - [stratisd](https://github.com/stratis-storage/stratisd) (878 stars) - Easy to use local storage management for Linux.
-- [stu](https://github.com/lusingander/stu) (928 stars) - TUI explorer application for Amazon S3 (AWS S3) 🪣
+- [stu](https://github.com/lusingander/stu) (929 stars) - TUI explorer application for Amazon S3 (AWS S3) 🪣
 - [sui](https://github.com/denoland/sui) (154 stars) - Embed custom RO data into precompiled executables
-- [sui](https://github.com/MystenLabs/sui) (7781 stars) -  Sui, a next-generation smart contract platform with high throughput, low latency, and an asset-oriented programming model powered by the Move programming language
-- [surrealdb](https://github.com/surrealdb/surrealdb) (33383 stars) - A scalable, distributed, collaborative, document-graph database, for the realtime web
-- [swc](https://github.com/swc-project/swc) (34224 stars) - Rust-based platform for the Web
+- [sui](https://github.com/MystenLabs/sui) (7783 stars) -  Sui, a next-generation smart contract platform with high throughput, low latency, and an asset-oriented programming model powered by the Move programming language
+- [surrealdb](https://github.com/surrealdb/surrealdb) (33389 stars) - A scalable, distributed, collaborative, document-graph database, for the realtime web
+- [swc](https://github.com/swc-project/swc) (34225 stars) - Rust-based platform for the Web
 - [syncstorage-rs](https://github.com/mozilla-services/syncstorage-rs) (1859 stars) - Sync Storage server in Rust
 - [system76-scheduler](https://github.com/pop-os/system76-scheduler) (645 stars) - Auto-configure CFS and process priorities for improved desktop responsiveness
 - [tabby](https://github.com/TabbyML/tabby) (33943 stars) - Self-hosted AI coding assistant
-- [tantivy](https://github.com/quickwit-oss/tantivy) (16512 stars) - Tantivy is a full-text search engine library inspired by Apache Lucene and written in Rust
-- [tauri](https://github.com/tauri-apps/tauri) (113383 stars) - Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
-- [television](https://github.com/alexpasmantier/television) (6455 stars) - A very fast, portable and hackable fuzzy finder.
+- [tantivy](https://github.com/quickwit-oss/tantivy) (16528 stars) - Tantivy is a full-text search engine library inspired by Apache Lucene and written in Rust
+- [tauri](https://github.com/tauri-apps/tauri) (113467 stars) - Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
+- [television](https://github.com/alexpasmantier/television) (6454 stars) - A very fast, portable and hackable fuzzy finder.
 - [tenere](https://github.com/pythops/tenere) (687 stars) - 🤖 TUI for LLMs 
-- [tensorzero](https://github.com/tensorzero/tensorzero) (11701 stars) - TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation.
+- [tensorzero](https://github.com/tensorzero/tensorzero) (11702 stars) - TensorZero is an open-source LLMOps platform that unifies an LLM gateway, observability, evaluation, optimization, and experimentation.
 - [terrashine](https://github.com/Isawan/terrashine) (63 stars) - A terraform provider network mirror with dynamic provider fetching
 - [terustry](https://github.com/veepee-oss/terustry) (73 stars) - Open Source terraform provider registry 
-- [text-embeddings-inference](https://github.com/huggingface/text-embeddings-inference) (5143 stars) - A blazing fast inference solution for text embeddings models
+- [text-embeddings-inference](https://github.com/huggingface/text-embeddings-inference) (5150 stars) - A blazing fast inference solution for text embeddings models
 - [tfs](https://github.com/redox-os/tfs) (2935 stars) - Mirror of https://gitlab.redox-os.org/redox-os/tfs
-- [tikv](https://github.com/tikv/tikv) (16975 stars) - Distributed transactional key-value database, originally created to complement TiDB
+- [tikv](https://github.com/tikv/tikv) (16979 stars) - Distributed transactional key-value database, originally created to complement TiDB
 - [tmpo](https://github.com/perryrh0dan/tmpo) (30 stars) - Command line interface to create new workspaces based on templates
 - [toast](https://github.com/stepchowfun/toast) (1636 stars) - Containerize your development and continuous integration environments. 🥂
-- [tokenizers](https://github.com/huggingface/tokenizers) (11359 stars) - 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production
+- [tokenizers](https://github.com/huggingface/tokenizers) (11367 stars) - 💥 Fast State-of-the-Art Tokenizers optimized for Research and Production
 - [toktrack](https://github.com/mag123c/toktrack) (195 stars) - Ultra-fast token & cost tracker for LLM Token Usage (e.g. Claude Code)
 - [torrust-index](https://github.com/torrust/torrust-index) (98 stars) - This repository serves as the backend for the Torrust Index project.
 - [torrust-tracker](https://github.com/torrust/torrust-tracker) (539 stars) - A modern and feature-rich (private) BitTorrent tracker.
 - [Toshi](https://github.com/toshi-search/Toshi) (4261 stars) - A full-text search engine in rust
-- [tract](https://github.com/sonos/tract) (3147 stars) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
-- [trailbase](https://github.com/trailbaseio/trailbase) (5792 stars) - An open, sub-millisecond, single-executable Firebase alternative with type-safe APIs, built-in WebAssembly runtime, realtime subscriptions, auth, MCP and admin UI built on Rust, SQLite (PG) & Wasmtime.
-- [trippy](https://github.com/fujiapple852/trippy) (8218 stars) - A network diagnostic tool 
-- [trow](https://github.com/Trow-Registry/trow) (1034 stars) - Container Registry and Image Management for Kubernetes Clusters
-- [tsrs](https://github.com/oxc-project/tsrs) (3506 stars) - Rust port of the TypeScript 7 type checker
-- [ttl](https://github.com/lance0/ttl) (1505 stars) - Fast, modern traceroute with real-time TUI, per-hop stats, ASN/geo lookup, ECMP detection, and MPLS label parsing. A better mtr.
+- [tract](https://github.com/sonos/tract) (3148 stars) - Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference
+- [trailbase](https://github.com/trailbaseio/trailbase) (5794 stars) - An open, sub-millisecond, single-executable Firebase alternative with type-safe APIs, built-in WebAssembly runtime, realtime subscriptions, auth, MCP and admin UI built on Rust, SQLite (PG) & Wasmtime.
+- [trippy](https://github.com/fujiapple852/trippy) (8222 stars) - A network diagnostic tool 
+- [trow](https://github.com/Trow-Registry/trow) (1033 stars) - Container Registry and Image Management for Kubernetes Clusters
+- [tsrs](https://github.com/oxc-project/tsrs) (3547 stars) - Rust port of the TypeScript 7 type checker
+- [ttl](https://github.com/lance0/ttl) (1507 stars) - Fast, modern traceroute with real-time TUI, per-hop stats, ASN/geo lookup, ECMP detection, and MPLS label parsing. A better mtr.
 - [turbo-cache-server](https://github.com/brunojppb/turbo-cache-server) (227 stars) - Blazingly fast Turborepo remote cache server written in Rust as a Github Action with Docker support for Linux and MacOS
-- [turborepo](https://github.com/vercel/turborepo) (31409 stars) - The build system for coding agents.
-- [turso](https://github.com/tursodatabase/turso) (25411 stars) - A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.
-- [typst](https://github.com/typst/typst) (57600 stars) - A markup-based typesetting system that is powerful and easy to learn.
-- [ubi](https://github.com/houseabsolute/ubi) (603 stars) - The Universal Binary Installer
+- [turborepo](https://github.com/vercel/turborepo) (31415 stars) - The build system for coding agents.
+- [turso](https://github.com/tursodatabase/turso) (25427 stars) - A SQL database in Rust: SQLite-compatible, now also speaking Postgres (experimental). The LLVM of databases.
+- [typst](https://github.com/typst/typst) (57650 stars) - A markup-based typesetting system that is powerful and easy to learn.
+- [ubi](https://github.com/houseabsolute/ubi) (604 stars) - The Universal Binary Installer
 - [undermoon](https://github.com/doyoubi/undermoon) (705 stars) - Mordern Redis Cluster solution for easy operation.
-- [uv](https://github.com/astral-sh/uv) (92815 stars) - An extremely fast Python package and project manager, written in Rust.
-- [uzu](https://github.com/trymirai/uzu) (3399 stars) - A high-performance inference engine for AI models
-- [vaultwarden](https://github.com/dani-garcia/vaultwarden) (71936 stars) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
-- [vector](https://github.com/vectordotdev/vector) (23032 stars) - A high-performance observability data pipeline.
+- [uv](https://github.com/astral-sh/uv) (92904 stars) - An extremely fast Python package and project manager, written in Rust.
+- [uzu](https://github.com/trymirai/uzu) (3438 stars) - A high-performance inference engine for AI models
+- [vaultwarden](https://github.com/dani-garcia/vaultwarden) (72012 stars) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
+- [vector](https://github.com/vectordotdev/vector) (23046 stars) - A high-performance observability data pipeline.
 - [VectorChord](https://github.com/supervc-stack/VectorChord) (1849 stars) - Scalable, fast, and disk-friendly vector search in Postgres, the successor of pgvecto.rs.
-- [vibe-kanban](https://github.com/BloopAI/vibe-kanban) (28877 stars) - Get 10X more out of Claude Code, Codex or any coding agent
-- [viddy](https://github.com/sachaos/viddy) (5454 stars) - 👀 A modern watch command. Time machine and pager etc.
+- [vibe-kanban](https://github.com/BloopAI/vibe-kanban) (28891 stars) - Get 10X more out of Claude Code, Codex or any coding agent
+- [viddy](https://github.com/sachaos/viddy) (5457 stars) - 👀 A modern watch command. Time machine and pager etc.
 - [vlpds](https://github.com/jazware/vlpds) (65 stars) - Very Large PDS, a world-scale, incredibly efficient, incredibly resilient, atproto personal data server
 - [void](https://github.com/void-rs/void) (1142 stars) - terminal-based personal organizer
-- [vortex](https://github.com/vortex-data/vortex) (3371 stars) - An extensible, state-of-the-art framework for columnar compression, and the fastest FOSS columnar file format. Formerly at @spiraldb, now an Incubation Stage project at LFAI&Data, part of the Linux Foundation.
+- [vortex](https://github.com/vortex-data/vortex) (3374 stars) - An extensible, state-of-the-art framework for columnar compression, and the fastest FOSS columnar file format. Formerly at @spiraldb, now an Incubation Stage project at LFAI&Data, part of the Linux Foundation.
 - [wadm](https://github.com/wasmCloud/wadm) (129 stars) - wasmCloud Application Deployment Manager (wadm) is a Wasm-native orchestrator for managing and scaling declarative wasmCloud applications.
 - [wadm-operator](https://github.com/wasmCloud/wadm-operator) (42 stars) - Kubernetes operator for declaratively deploying wasmCloud applications (via wadm) and hosts on Kubernetes.
 - [wagi](https://github.com/deislabs/wagi) (896 stars) - Write HTTP handlers in WebAssembly with a minimal amount of work
-- [walker](https://github.com/abenz1267/walker) (3111 stars) - Multi-Purpose Launcher with a lot of features. Highly Customizable and fast.
+- [walker](https://github.com/abenz1267/walker) (3112 stars) - Multi-Purpose Launcher with a lot of features. Highly Customizable and fast.
 - [walrus](https://github.com/nubskr/walrus) (1947 stars) - 🦭 Distributed log streaming engine built from first principles
-- [warp](https://github.com/warpdotdev/warp) (66197 stars) - Warp is an agentic development environment, born out of the terminal.
-- [warpgate](https://github.com/warp-tech/warpgate) (8379 stars) - Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn't need additional client-side software
-- [wasmCloud](https://github.com/wasmCloud/wasmCloud) (2496 stars) - wasmCloud is an open source Cloud Native Computing Foundation (CNCF) project that enables teams to build, manage, and scale polyglot apps across any cloud, K8s, or edge.
-- [wasmer](https://github.com/wasmerio/wasmer) (21268 stars) - 🚀 Fast and lightweight sandboxes for your apps and AI agents
+- [warp](https://github.com/warpdotdev/warp) (66201 stars) - Warp is an agentic development environment, born out of the terminal.
+- [warpgate](https://github.com/warp-tech/warpgate) (8400 stars) - Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn't need additional client-side software
+- [wasmCloud](https://github.com/wasmCloud/wasmCloud) (2498 stars) - wasmCloud is an open source Cloud Native Computing Foundation (CNCF) project that enables teams to build, manage, and scale polyglot apps across any cloud, K8s, or edge.
+- [wasmer](https://github.com/wasmerio/wasmer) (21274 stars) - 🚀 Fast and lightweight sandboxes for your apps and AI agents
 - [wasmer-postgres](https://github.com/wasmerio/wasmer-postgres) (430 stars) - 💽🕸 Postgres library to run WebAssembly binaries.
-- [wasmtime](https://github.com/bytecodealliance/wasmtime) (18925 stars) - A lightweight WebAssembly runtime that is fast, secure, and standards-compliant
-- [watchexec](https://github.com/watchexec/watchexec) (7379 stars) - Executes commands in response to file modifications
+- [wasmtime](https://github.com/bytecodealliance/wasmtime) (18933 stars) - A lightweight WebAssembly runtime that is fast, secure, and standards-compliant
+- [watchexec](https://github.com/watchexec/watchexec) (7398 stars) - Executes commands in response to file modifications
 - [wdcrypt](https://github.com/stefins/wdcrypt) (45 stars) - 🔐A CLI to encrypt all the files and folder in your current working directory.
-- [wealthfolio](https://github.com/wealthfolio/wealthfolio) (9850 stars) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.
-- [wezterm](https://github.com/wezterm/wezterm) (29766 stars) - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
-- [wifi-connect](https://github.com/balena-os/wifi-connect) (1515 stars) - Easy WiFi setup for Linux devices from your mobile phone or laptop
-- [windmill](https://github.com/windmill-labs/windmill) (18798 stars) - Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.
+- [wealthfolio](https://github.com/wealthfolio/wealthfolio) (9870 stars) - A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.
+- [wezterm](https://github.com/wezterm/wezterm) (29782 stars) - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
+- [wifi-connect](https://github.com/balena-os/wifi-connect) (1516 stars) - Easy WiFi setup for Linux devices from your mobile phone or laptop
+- [windmill](https://github.com/windmill-labs/windmill) (18818 stars) - Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.
 - [wonnx](https://github.com/webonnx/wonnx) (1753 stars) - A WebGPU-accelerated ONNX inference run-time written 100% in Rust, ready for native and the web
-- [wordcraft](https://github.com/storytold/wordcraft) (18836 stars) - WordCraft: an open-source, clean-room word processor in pure Rust
-- [worktrunk](https://github.com/max-sixty/worktrunk) (12874 stars) - Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows
-- [wstunnel](https://github.com/erebe/wstunnel) (7229 stars) - Tunnel all your traffic over Websocket or HTTP2 - Bypass firewalls/DPI - Static binary available 
+- [wordcraft](https://github.com/storytold/wordcraft) (18884 stars) - WordCraft: an open-source, clean-room word processor in pure Rust
+- [worktrunk](https://github.com/max-sixty/worktrunk) (12898 stars) - Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows
+- [wstunnel](https://github.com/erebe/wstunnel) (7232 stars) - Tunnel all your traffic over Websocket or HTTP2 - Bypass firewalls/DPI - Static binary available 
 - [wtftw](https://github.com/Kintaro/wtftw) (2374 stars) - Window Tiling For The Win. A tiling window manager written in Rust
-- [xberg](https://github.com/xberg-io/xberg) (9640 stars) - The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
+- [xberg](https://github.com/xberg-io/xberg) (9652 stars) - The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
 - [xfr](https://github.com/lance0/xfr) (596 stars) - A modern iperf3 alternative with a live TUI, multi-client server, and QUIC support. Built in Rust.
-- [xh](https://github.com/ducaale/xh) (8272 stars) - Friendly and fast tool for sending HTTP requests
+- [xh](https://github.com/ducaale/xh) (8283 stars) - Friendly and fast tool for sending HTTP requests
 - [xi-editor](https://github.com/xi-editor/xi-editor) (19789 stars) - A modern editor with a backend written in Rust.
 - [xray](https://github.com/atom-archive/xray) (8409 stars) - An experimental next-generation Electron-based text editor
-- [xsv](https://github.com/BurntSushi/xsv) (10809 stars) - A fast CSV command line toolkit written in Rust.
-- [yaak](https://github.com/mountain-loop/yaak) (19577 stars) - The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSockets, Server Sent Events, and gRPC 🦬
+- [xsv](https://github.com/BurntSushi/xsv) (10814 stars) - A fast CSV command line toolkit written in Rust.
+- [yaak](https://github.com/mountain-loop/yaak) (19581 stars) - The most intuitive desktop API client. Organize and execute REST, GraphQL, WebSockets, Server Sent Events, and gRPC 🦬
 - [yek](https://github.com/prooflinedev/yek) (2479 stars) - A fast Rust based tool to serialize text-based files in a repository or directory for LLM consumption
 - [yes-rs](https://github.com/jedisct1/yes-rs) (334 stars) - 🚀 A blazingly fast, memory-safe rewrite of the classic Unix 'yes' command. Written in Rust! 🦀
 - [yew](https://github.com/yewstack/yew) (32874 stars) - Rust / Wasm framework for creating reliable and efficient web applications
 - [yomo](https://github.com/yomorun/yomo) (1932 stars) - 🦖 Serverless AI Agent Framework with Geo-distributed Edge AI Infra.
 - [zbox](https://github.com/zboxfs/zbox) (1542 stars) - Zero-details, privacy-focused in-app file system.
-- [zed](https://github.com/zed-industries/zed) (96132 stars) - Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
-- [zellij](https://github.com/zellij-org/zellij) (36396 stars) - A terminal workspace with batteries included
-- [zen](https://github.com/gorules/zen) (2165 stars) - Open-source Business Rules Engine for your Rust, NodeJS, Python, Go, Java, C#, Kotlin (JVM), Kotlin (Android) and Swift (iOS) applications.
+- [zed](https://github.com/zed-industries/zed) (96238 stars) - Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
+- [zellij](https://github.com/zellij-org/zellij) (36442 stars) - A terminal workspace with batteries included
+- [zen](https://github.com/gorules/zen) (2170 stars) - Open-source Business Rules Engine for your Rust, NodeJS, Python, Go, Java, C#, Kotlin (JVM), Kotlin (Android) and Swift (iOS) applications.
 - [zenith](https://github.com/bvaisvil/zenith) (3078 stars) - Zenith - sort of like top or htop but with zoom-able charts, CPU, GPU, network, and disk usage
-- [zeroboot](https://github.com/zerobootdev/zeroboot) (2493 stars) - Sub-millisecond VM sandboxes for AI agents via copy-on-write forking
-- [ZeroFS](https://github.com/Barre/ZeroFS) (3214 stars) - ZeroFS: A log-structured filesystem for S3.  ZeroFS serves S3-compatible buckets as POSIX filesystems over NFS and 9P, or as raw block devices over NBD. 
-- [zizmor](https://github.com/zizmorcore/zizmor) (7222 stars) - Static analysis for GitHub Actions (and more)
+- [zeroboot](https://github.com/zerobootdev/zeroboot) (2494 stars) - Sub-millisecond VM sandboxes for AI agents via copy-on-write forking
+- [ZeroFS](https://github.com/Barre/ZeroFS) (3219 stars) - ZeroFS: A log-structured filesystem for S3.  ZeroFS serves S3-compatible buckets as POSIX filesystems over NFS and 9P, or as raw block devices over NBD. 
+- [zizmor](https://github.com/zizmorcore/zizmor) (7235 stars) - Static analysis for GitHub Actions (and more)
 - [zksync-era](https://github.com/matter-labs/zksync-era) (3230 stars) - zkSync era
-- [ZLUDA](https://github.com/vosen/ZLUDA) (15243 stars) - CUDA on non-NVIDIA GPUs
-- [zola](https://github.com/getzola/zola) (17630 stars) - A fast static site generator in a single binary with everything built-in. https://www.getzola.org
-- [zoxide](https://github.com/ajeetdsouza/zoxide) (40913 stars) - A smarter cd command. Supports all major shells.
+- [ZLUDA](https://github.com/vosen/ZLUDA) (15251 stars) - CUDA on non-NVIDIA GPUs
+- [zola](https://github.com/getzola/zola) (17636 stars) - A fast static site generator in a single binary with everything built-in. https://www.getzola.org
+- [zoxide](https://github.com/ajeetdsouza/zoxide) (40960 stars) - A smarter cd command. Supports all major shells.
 - [ztunnel](https://github.com/istio/ztunnel) (496 stars) - The `ztunnel` component of ambient mesh
 - [zuri](https://github.com/zuri-lang/zuri) (200 stars) -  One language, one binary, the entire development lifecycle.
-- [zvec-grep](https://github.com/zvec-ai/zvec-grep) (4396 stars) - Local-first search across your workspace, built for humans and AI agents.
+- [zvec-grep](https://github.com/zvec-ai/zvec-grep) (4398 stars) - Local-first search across your workspace, built for humans and AI agents.
