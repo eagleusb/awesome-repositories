@@ -1,2 +1,2 @@
 ## Elm (1 repositories) 
-- [azimutt](https://github.com/azimuttapp/azimutt) (2203 stars) - Explore, document and optimize any database
+- [azimutt](https://github.com/azimuttapp/azimutt) (2204 stars) - Explore, document and optimize any database

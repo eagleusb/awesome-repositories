@@ -1,9 +1,9 @@
 ## Elixir (8 repositories) 
-- [analytics](https://github.com/plausible/analytics) (29998 stars) - Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.
+- [analytics](https://github.com/plausible/analytics) (30007 stars) - Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.
 - [cog](https://github.com/operable/cog) (917 stars) - Bringing the power of the command line to chat
-- [firezone](https://github.com/firezone/firezone) (9214 stars) - Blazing-fast remote access
+- [firezone](https://github.com/firezone/firezone) (9216 stars) - Blazing-fast remote access
 - [Lynx](https://github.com/Clivern/Lynx) (369 stars) - 🐺 A Fast, Secure and Reliable Terraform Backend, Set up in Minutes.
-- [phoenix](https://github.com/phoenixframework/phoenix) (23307 stars) - Peace of mind from prototype to production
-- [phoenix_live_view](https://github.com/phoenixframework/phoenix_live_view) (6840 stars) - Rich, real-time user experiences with server-rendered HTML
-- [serviceradar](https://github.com/carverauto/serviceradar) (940 stars) - Open-Source Network Management, Monitoring, ITOM, Observability, and Security Analytics
-- [supavisor](https://github.com/supabase/supavisor) (2294 stars) - A cloud-native, multi-tenant Postgres connection pooler.
+- [phoenix](https://github.com/phoenixframework/phoenix) (23315 stars) - Peace of mind from prototype to production
+- [phoenix_live_view](https://github.com/phoenixframework/phoenix_live_view) (6839 stars) - Rich, real-time user experiences with server-rendered HTML
+- [serviceradar](https://github.com/carverauto/serviceradar) (941 stars) - Open-Source Network Management, Monitoring, ITOM, Observability, and Security Analytics
+- [supavisor](https://github.com/supabase/supavisor) (2293 stars) - A cloud-native, multi-tenant Postgres connection pooler.
