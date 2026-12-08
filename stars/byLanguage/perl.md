@@ -1,8 +1,8 @@
 ## Perl (11 repositories) 
-- [ddclient](https://github.com/ddclient/ddclient) (3598 stars) - ddclient updates dynamic DNS entries for accounts on a wide range of dynamic DNS services.
+- [ddclient](https://github.com/ddclient/ddclient) (3599 stars) - ddclient updates dynamic DNS entries for accounts on a wide range of dynamic DNS services.
 - [openstack-image-tools](https://github.com/cernops/openstack-image-tools) (8 stars) - Oz imput files to create SLC and Windows images
 - [pg_stat_ch](https://github.com/ClickHouse/pg_stat_ch) (128 stars) - Unknown
-- [pg_stat_monitor](https://github.com/percona/pg_stat_monitor) (596 stars) - Query Performance Monitoring Tool for PostgreSQL
+- [pg_stat_monitor](https://github.com/percona/pg_stat_monitor) (597 stars) - Query Performance Monitoring Tool for PostgreSQL
 - [pgbadger](https://github.com/darold/pgbadger) (4080 stars) - A fast PostgreSQL Log Analyzer
 - [pgcluu](https://github.com/darold/pgcluu) (350 stars) - PostgreSQL Cluster performances monitoring and auditing tool
 - [SmokePing](https://github.com/oetiker/SmokePing) (2006 stars) - The Active Monitoring System

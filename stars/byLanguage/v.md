@@ -1,6 +1,6 @@
 ## V (5 repositories) 
-- [gitly](https://github.com/gitlylabs/gitly) (1542 stars) - Light and fast GitHub/GitLab alternative written in V
+- [gitly](https://github.com/gitlylabs/gitly) (1544 stars) - Light and fast GitHub/GitLab alternative written in V
 - [lilly](https://github.com/tauraamui/lilly) (472 stars) - TUI editor and VIM/Neovim alternative
-- [ui](https://github.com/vlang/ui) (2544 stars) - A cross-platform UI library written in V
-- [v](https://github.com/vlang/v) (38184 stars) - Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library dependencies. Supports automatic C => V translation. https://vlang.io
-- [vinix](https://github.com/vinixorg/vinix) (2730 stars) - Vinix is an effort to write a modern, fast, and useful operating system in the V programming language
+- [ui](https://github.com/vlang/ui) (2549 stars) - A cross-platform UI library written in V
+- [v](https://github.com/vlang/v) (38217 stars) - Simple, fast, safe, compiled language for developing maintainable software. Compiles itself in <1s with zero library dependencies. Supports automatic C => V translation. https://vlang.io
+- [vinix](https://github.com/vinixorg/vinix) (2734 stars) - Vinix is an effort to write a modern, fast, and useful operating system in the V programming language

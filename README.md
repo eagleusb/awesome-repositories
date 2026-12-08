@@ -1,7 +1,7 @@
 # awesome-repositories
 
 ## Top 5 Languages
-- [Go](stars/byLanguage/go.md) (2277 repositories, 34.80%)
+- [Go](stars/byLanguage/go.md) (2278 repositories, 34.82%)
 - [Python](stars/byLanguage/python.md) (906 repositories, 13.85%)
 - [TypeScript](stars/byLanguage/typescript.md) (579 repositories, 8.85%)
 - [Rust](stars/byLanguage/rust.md) (554 repositories, 8.47%)
@@ -14,7 +14,7 @@
 - [Batchfile](stars/byLanguage/batchfile.md) (2 repositories, 0.03%)
 - [Bikeshed](stars/byLanguage/bikeshed.md) (1 repositories, 0.02%)
 - [BitBake](stars/byLanguage/bitbake.md) (1 repositories, 0.02%)
-- [C](stars/byLanguage/c.md) (360 repositories, 5.50%)
+- [C](stars/byLanguage/c.md) (359 repositories, 5.49%)
 - [C#](stars/byLanguage/c.md) (28 repositories, 0.43%)
 - [C++](stars/byLanguage/c.md) (233 repositories, 3.56%)
 - [Clojure](stars/byLanguage/clojure.md) (8 repositories, 0.12%)
@@ -39,7 +39,7 @@
 - [G-code](stars/byLanguage/gcode.md) (1 repositories, 0.02%)
 - [GDScript](stars/byLanguage/gdscript.md) (1 repositories, 0.02%)
 - [GLSL](stars/byLanguage/glsl.md) (1 repositories, 0.02%)
-- [Go](stars/byLanguage/go.md) (2277 repositories, 34.80%)
+- [Go](stars/byLanguage/go.md) (2278 repositories, 34.82%)
 - [Go Template](stars/byLanguage/gotemplate.md) (4 repositories, 0.06%)
 - [Groovy](stars/byLanguage/groovy.md) (2 repositories, 0.03%)
 - [Hack](stars/byLanguage/hack.md) (1 repositories, 0.02%)
