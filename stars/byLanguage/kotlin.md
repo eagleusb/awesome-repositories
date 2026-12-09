@@ -1,20 +1,20 @@
 ## Kotlin (19 repositories) 
 - [amethyst](https://github.com/vitorpamplona/amethyst) (1633 stars) - Nostr client for Android
-- [android](https://github.com/owntracks/android) (1798 stars) - OwnTracks Android App
-- [android-app](https://github.com/ProtonVPN/android-app) (4404 stars) - Official ProtonVPN Android app
-- [gallery](https://github.com/google-ai-edge/gallery) (25640 stars) - A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.
+- [android](https://github.com/owntracks/android) (1799 stars) - OwnTracks Android App
+- [android-app](https://github.com/ProtonVPN/android-app) (4408 stars) - Official ProtonVPN Android app
+- [gallery](https://github.com/google-ai-edge/gallery) (25662 stars) - A gallery that showcases on-device ML/GenAI use cases and allows people to try and use models locally.
 - [github-workflows-kt](https://github.com/typesafegithub/github-workflows-kt) (666 stars) - Authoring GitHub Actions workflows in Kotlin. You won't go back to YAML!
-- [HeliBoard](https://github.com/HeliBorg/HeliBoard) (6776 stars) - Customizable and privacy-conscious open-source keyboard
-- [KernelSU](https://github.com/tiann/KernelSU) (21550 stars) - A Kernel based root solution for Android
-- [librepods](https://github.com/librepods-org/librepods) (31180 stars) - AirPods liberated from Apple's ecosystem.
-- [LibreTube](https://github.com/libre-tube/LibreTube) (13138 stars) - An alternative frontend for YouTube, for Android.
-- [listenbrainz-mobile](https://github.com/metabrainz/listenbrainz-mobile) (225 stars) - Official Mobile Apps of ListenBrainz
-- [pano-scrobbler](https://github.com/kawaiiDango/pano-scrobbler) (2405 stars) - Feature rich scrobbler for Windows, Linux & Android. Supports Last.fm, ListenBrainz, Libre.fm, Teal.fm & Pleroma. With regex edits, charts & Discord Rich Presence.
+- [HeliBoard](https://github.com/HeliBorg/HeliBoard) (6780 stars) - Customizable and privacy-conscious open-source keyboard
+- [KernelSU](https://github.com/tiann/KernelSU) (21590 stars) - A Kernel based root solution for Android
+- [librepods](https://github.com/librepods-org/librepods) (31201 stars) - AirPods liberated from Apple's ecosystem.
+- [LibreTube](https://github.com/libre-tube/LibreTube) (13143 stars) - An alternative frontend for YouTube, for Android.
+- [listenbrainz-mobile](https://github.com/metabrainz/listenbrainz-mobile) (227 stars) - Official Mobile Apps of ListenBrainz
+- [pano-scrobbler](https://github.com/kawaiiDango/pano-scrobbler) (2409 stars) - Feature rich scrobbler for Windows, Linux & Android. Supports Last.fm, ListenBrainz, Libre.fm, Teal.fm & Pleroma. With regex edits, charts & Discord Rich Presence.
 - [partiql-lang-kotlin](https://github.com/partiql/partiql-lang-kotlin) (547 stars) - PartiQL libraries and tools in Kotlin.
-- [revanced-manager](https://github.com/ReVanced/revanced-manager) (30365 stars) - 💊 Application to use ReVanced on Android 
-- [tasks](https://github.com/tasks/tasks) (5858 stars) - Bringing Astrid Tasks back from the dead
-- [thunderbird-android](https://github.com/thunderbird/thunderbird-android) (14354 stars) - Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)
-- [Trail-Sense](https://github.com/kylecorry31/Trail-Sense) (3081 stars) - An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.
-- [trailblaze](https://github.com/block/trailblaze) (336 stars) - 🥾 AI-Driven UI Testing Framework with Recorded Trails
+- [revanced-manager](https://github.com/ReVanced/revanced-manager) (30377 stars) - 💊 Application to use ReVanced on Android 
+- [tasks](https://github.com/tasks/tasks) (5859 stars) - Bringing Astrid Tasks back from the dead
+- [thunderbird-android](https://github.com/thunderbird/thunderbird-android) (14358 stars) - Thunderbird for Android – Open Source Email App for Android (fka K-9 Mail)
+- [Trail-Sense](https://github.com/kylecorry31/Trail-Sense) (3085 stars) - An offline multi-tool Android app for hiking, backpacking, camping, wilderness survival, foraging, and hunting.
+- [trailblaze](https://github.com/block/trailblaze) (337 stars) - 🥾 AI-Driven UI Testing Framework with Recorded Trails
 - [Twidere-Android](https://github.com/TwidereProject/Twidere-Android) (2710 stars) - Unknown
-- [Wholphin](https://github.com/damontecres/Wholphin) (3480 stars) - An OSS Android TV client for Jellyfin
+- [Wholphin](https://github.com/damontecres/Wholphin) (3487 stars) - An OSS Android TV client for Jellyfin
