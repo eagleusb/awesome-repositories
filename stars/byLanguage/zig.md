@@ -1,17 +1,17 @@
 ## Zig (16 repositories) 
 - [boo](https://github.com/coder/boo) (799 stars) - A GNU screen style terminal multiplexer built on libghostty.
-- [browser](https://github.com/lightpanda-io/browser) (43118 stars) - Lightpanda: the headless browser designed for AI and automation
+- [browser](https://github.com/lightpanda-io/browser) (43141 stars) - Lightpanda: the headless browser designed for AI and automation
 - [cyber](https://github.com/fubark/cyber) (1522 stars) - Fast and concurrent scripting.
-- [fx](https://github.com/vercel-labs/fx) (4307 stars) - Unix like coding agent
+- [fx](https://github.com/vercel-labs/fx) (4316 stars) - Unix like coding agent
 - [ghostty](https://github.com/ghostty-org/ghostty) (65154 stars) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
 - [hys](https://github.com/paulilaaso/hys) (276 stars) - Terminal RSS Reader for Digital Minimalists — Tool for Escaping the Doomscroll
 - [ly](https://github.com/fairyglade/ly) (7711 stars) - A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of https://codeberg.org/fairyglade/ly).
 - [meshguard](https://github.com/igorls/meshguard) (23 stars) - Decentralized, serverless, WireGuard®-compatible mesh VPN daemon.
-- [minipg](https://github.com/progrium/minipg) (365 stars) - SQLite and PostgreSQL had a baby
-- [native](https://github.com/vercel-labs/native) (7880 stars) - Toolkit for building native desktop apps
-- [zig](https://github.com/ziglang/zig) (43637 stars) - Moved to Codeberg
-- [zml](https://github.com/zml/zml) (4534 stars) - Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild
-- [zmx](https://github.com/neurosnap/zmx) (2332 stars) - Session attach/detach for the terminal
+- [minipg](https://github.com/progrium/minipg) (367 stars) - SQLite and PostgreSQL had a baby
+- [native](https://github.com/vercel-labs/native) (7883 stars) - Toolkit for building native desktop apps
+- [zig](https://github.com/ziglang/zig) (43547 stars) - Moved to Codeberg
+- [zml](https://github.com/zml/zml) (4535 stars) - Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild
+- [zmx](https://github.com/neurosnap/zmx) (2333 stars) - Session attach/detach for the terminal
 - [zpdf](https://github.com/Lulzx/zpdf) (930 stars) - Zero-copy PDF text extraction library written in Zig. High-performance, memory-mapped parsing with SIMD acceleration.
 - [zs3](https://github.com/Lulzx/zs3) (205 stars) - S3-compatible storage in Zig. Zero dependencies.
 - [ztick](https://github.com/awf-project/ztick) (2 stars) - A time-based job scheduler written in Zig

@@ -1,43 +1,43 @@
 ## Jupyter Notebook (42 repositories) 
-- [100days](https://github.com/coells/100days) (7468 stars) - 100 days of algorithms
+- [100days](https://github.com/coells/100days) (7467 stars) - 100 days of algorithms
 - [2018-MachineLearning-Lectures-ESA](https://github.com/jmartinezheras/2018-MachineLearning-Lectures-ESA) (382 stars) - Machine Learning Lectures at the European Space Agency (ESA) in 2018
-- [AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) (71733 stars) - 12 Weeks, 24 Lessons, AI for All!
-- [audiocraft](https://github.com/facebookresearch/audiocraft) (24022 stars) - Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.
+- [AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) (71756 stars) - 12 Weeks, 24 Lessons, AI for All!
+- [audiocraft](https://github.com/facebookresearch/audiocraft) (24025 stars) - Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning.
 - [burst](https://github.com/burstable-ai/burst) (133 stars) - Command-line tool to remotely execute code in the cloud
 - [calculette-impots-m-language-parser](https://github.com/etalab/calculette-impots-m-language-parser) (15 stars) - Calculette de l'impôt sur le revenu parsée
-- [claude-cookbooks](https://github.com/anthropics/claude-cookbooks) (56111 stars) - A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
+- [claude-cookbooks](https://github.com/anthropics/claude-cookbooks) (56177 stars) - A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
 - [community](https://github.com/kubernetes/community) (13087 stars) - Kubernetes Community Documentation
-- [cookbook](https://github.com/google-gemma/cookbook) (4198 stars) - A collection of guides and examples for the Gemma open models from Google.
-- [cookbook](https://github.com/google-gemini/cookbook) (18191 stars) - Examples and guides for using the Gemini API
+- [cookbook](https://github.com/google-gemini/cookbook) (18198 stars) - Examples and guides for using the Gemini API
+- [cookbook](https://github.com/google-gemma/cookbook) (4201 stars) - A collection of guides and examples for the Gemma open models from Google.
 - [course-nlp](https://github.com/fastai/course-nlp) (3487 stars) - A Code-First Introduction to NLP course
-- [datasets](https://github.com/unsplash/datasets) (2820 stars) - 🎁  7,400,000+ Unsplash images made available for research and machine learning
-- [DeepLearningExamples](https://github.com/NVIDIA/DeepLearningExamples) (14901 stars) - State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastructure.
+- [datasets](https://github.com/unsplash/datasets) (2821 stars) - 🎁  7,400,000+ Unsplash images made available for research and machine learning
+- [DeepLearningExamples](https://github.com/NVIDIA/DeepLearningExamples) (14900 stars) - State-of-the-Art Deep Learning scripts organized by models - easy to train and deploy with reproducible accuracy and performance on enterprise-grade infrastructure.
 - [europilot](https://github.com/marsauto/europilot) (1516 stars) - A toolkit for controlling Euro Truck Simulator 2 with the end-to-end driving model
-- [fastai](https://github.com/fastai/fastai) (28290 stars) - The fastai deep learning library
-- [gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) (18418 stars) - Get started with building Fullstack Agents using Gemini 2.5 and LangGraph
-- [generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) (18062 stars) - Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform
-- [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) (125210 stars) - 21 Lessons, Get Started Building with Generative AI 
-- [GPU-Benchmarks-on-LLM-Inference](https://github.com/XiongjieDai/GPU-Benchmarks-on-LLM-Inference) (1935 stars) - Multiple NVIDIA GPUs or Apple Silicon for Large Language Model Inference?
-- [homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) (24887 stars) - 🤖 Python examples of popular machine learning algorithms with interactive Jupyter demos and math being explained
-- [interpretable-ml-book](https://github.com/christophM/interpretable-ml-book) (5423 stars) - Book about interpretable machine learning
-- [llama-cookbook](https://github.com/meta-llama/llama-cookbook) (18611 stars) - Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model family and using them on various provider services  
-- [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) (109842 stars) - Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
-- [llms-txt](https://github.com/AnswerDotAI/llms-txt) (2732 stars) - The /llms.txt file, helping language models use your website
-- [machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) (22339 stars) - Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.
+- [fastai](https://github.com/fastai/fastai) (28292 stars) - The fastai deep learning library
+- [gemini-fullstack-langgraph-quickstart](https://github.com/google-gemini/gemini-fullstack-langgraph-quickstart) (18417 stars) - Get started with building Fullstack Agents using Gemini 2.5 and LangGraph
+- [generative-ai](https://github.com/GoogleCloudPlatform/generative-ai) (18074 stars) - Sample code and notebooks for Generative AI on Google Cloud, with Gemini platform
+- [generative-ai-for-beginners](https://github.com/microsoft/generative-ai-for-beginners) (125263 stars) - 21 Lessons, Get Started Building with Generative AI 
+- [GPU-Benchmarks-on-LLM-Inference](https://github.com/XiongjieDai/GPU-Benchmarks-on-LLM-Inference) (1934 stars) - Multiple NVIDIA GPUs or Apple Silicon for Large Language Model Inference?
+- [homemade-machine-learning](https://github.com/trekhleb/homemade-machine-learning) (24886 stars) - 🤖 Python examples of popular machine learning algorithms with interactive Jupyter demos and math being explained
+- [interpretable-ml-book](https://github.com/christophM/interpretable-ml-book) (5424 stars) - Book about interpretable machine learning
+- [llama-cookbook](https://github.com/meta-llama/llama-cookbook) (18609 stars) - Welcome to the Llama Cookbook! This is your go to guide for Building with Llama: Getting started with Inference, Fine-Tuning, RAG. We also show you how to solve end to end problems using Llama model family and using them on various provider services  
+- [LLMs-from-scratch](https://github.com/rasbt/LLMs-from-scratch) (109873 stars) - Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
+- [llms-txt](https://github.com/AnswerDotAI/llms-txt) (2733 stars) - The /llms.txt file, helping language models use your website
+- [machine-learning-for-trading](https://github.com/stefan-jansen/machine-learning-for-trading) (22348 stars) - Code for Machine Learning for Trading, 3rd edition — from data sourcing to live execution.
 - [max-llm-book](https://github.com/modular/max-llm-book) (85 stars) - Build an LLM from scratch with MAX
-- [mistral-inference](https://github.com/mistralai/mistral-inference) (10822 stars) - Official inference library for Mistral models
+- [mistral-inference](https://github.com/mistralai/mistral-inference) (10821 stars) - Official inference library for Mistral models
 - [ml-retreat](https://github.com/hesamsheikh/ml-retreat) (2384 stars) - Machine Learning Journal for Intermediate to Advanced Topics. 
 - [nlp-tutorial](https://github.com/graykode/nlp-tutorial) (14933 stars) - Natural Language Processing Tutorial for Deep Learning Researchers
-- [notebooks](https://github.com/unslothai/notebooks) (5914 stars) - 250+ Fine-tuning & RL Notebooks for text, vision, audio, embedding, TTS models.
+- [notebooks](https://github.com/unslothai/notebooks) (5917 stars) - 250+ Fine-tuning & RL Notebooks for text, vision, audio, embedding, TTS models.
 - [notes](https://github.com/CME211/notes) (261 stars) - CME211 Notes
 - [OLMoE](https://github.com/allenai/OLMoE) (1109 stars) - OLMoE: Open Mixture-of-Experts Language Models
-- [optimum-intel](https://github.com/huggingface/optimum-intel) (640 stars) - 🤗 Optimum Intel: Accelerate inference with Intel optimization tools
-- [Qwen2.5-Omni](https://github.com/QwenLM/Qwen2.5-Omni) (4108 stars) - Qwen2.5-Omni is an end-to-end multimodal model by Qwen team at Alibaba Cloud, capable of understanding text, audio, vision, video, and performing real-time speech generation.
-- [Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) (20321 stars) - Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.
+- [optimum-intel](https://github.com/huggingface/optimum-intel) (641 stars) - 🤗 Optimum Intel: Accelerate inference with Intel optimization tools
+- [Qwen2.5-Omni](https://github.com/QwenLM/Qwen2.5-Omni) (4110 stars) - Qwen2.5-Omni is an end-to-end multimodal model by Qwen team at Alibaba Cloud, capable of understanding text, audio, vision, video, and performing real-time speech generation.
+- [Qwen3-VL](https://github.com/QwenLM/Qwen3-VL) (20326 stars) - Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.
 - [smart-image-sorter](https://github.com/bellingcat/smart-image-sorter) (68 stars) - User friendly zero-shot image classification using open-source models from the Hugging Face library
-- [smol-course](https://github.com/huggingface/smol-course) (6832 stars) - A course on aligning smol models.
+- [smol-course](https://github.com/huggingface/smol-course) (6831 stars) - A course on aligning smol models.
 - [tarmac](https://github.com/adrida/tarmac) (12 stars) - Explainable git diff for your ML models
 - [vigogne](https://github.com/bofenghuang/vigogne) (505 stars) - French instruction-following and chat models
 - [Virgilio](https://github.com/virgili0/Virgilio) (15021 stars) - Your new Mentor for Data Science E-Learning.
-- [vosk-api](https://github.com/alphacep/vosk-api) (15315 stars) - Offline speech recognition API for Android, iOS, Raspberry Pi and servers with Python, Java, C# and Node
+- [vosk-api](https://github.com/alphacep/vosk-api) (15318 stars) - Offline speech recognition API for Android, iOS, Raspberry Pi and servers with Python, Java, C# and Node
 - [WhisperSpeech](https://github.com/WhisperSpeech/WhisperSpeech) (4661 stars) - An Open Source text-to-speech system built by inverting Whisper.
