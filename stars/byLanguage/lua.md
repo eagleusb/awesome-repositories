@@ -5,17 +5,17 @@
 - [awesome](https://github.com/awesomeWM/awesome) (7012 stars) - awesome window manager
 - [haproxy-lua-acme](https://github.com/haproxytech/haproxy-lua-acme) (104 stars) - Unknown
 - [haproxy-lua-oauth](https://github.com/haproxytech/haproxy-lua-oauth) (118 stars) - JWT Validation implementation for HAProxy Lua host
-- [kong](https://github.com/Kong/kong) (44477 stars) - 🦍 The API and AI Gateway
-- [LazyVim](https://github.com/LazyVim/LazyVim) (27980 stars) - Neovim config for the lazy
-- [lite](https://github.com/rxi/lite) (8250 stars) - A lightweight text editor written in Lua
+- [kong](https://github.com/Kong/kong) (44478 stars) - 🦍 The API and AI Gateway
+- [LazyVim](https://github.com/LazyVim/LazyVim) (27984 stars) - Neovim config for the lazy
+- [lite](https://github.com/rxi/lite) (8251 stars) - A lightweight text editor written in Lua
 - [lsyncd](https://github.com/lsyncd/lsyncd) (6078 stars) - Lsyncd (Live Syncing Daemon) synchronizes local directories with remote targets
 - [lua-resty-openidc](https://github.com/zmartzone/lua-resty-openidc) (1070 stars) - OpenID Connect Relying Party and OAuth 2.0 Resource Server implementation in Lua for NGINX / OpenResty
-- [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) (8212 stars) - A blazing fast and easy to configure neovim statusline plugin written in pure lua.
+- [lualine.nvim](https://github.com/nvim-lualine/lualine.nvim) (8214 stars) - A blazing fast and easy to configure neovim statusline plugin written in pure lua.
 - [mise-nix](https://github.com/jbadeau/mise-nix) (232 stars) - A backend plugin for Mise that allows you to install and manage packages using Nix
-- [ntopng](https://github.com/ntop/ntopng) (8404 stars) - Web-based Traffic and Cybersecurity Network Traffic Monitoring
+- [ntopng](https://github.com/ntop/ntopng) (8405 stars) - Web-based Traffic and Cybersecurity Network Traffic Monitoring
 - [nvim-hardline](https://github.com/ojroques/nvim-hardline) (212 stars) - A simple Neovim statusline
-- [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) (14729 stars) - Nvim Treesitter configurations and abstraction layer
-- [packer.nvim](https://github.com/wbthomason/packer.nvim) (8079 stars) - A use-package inspired plugin manager for Neovim. Uses native packages, supports Luarocks dependencies, written in Lua, allows for expressive config
+- [nvim-treesitter](https://github.com/nvim-treesitter/nvim-treesitter) (14734 stars) - Nvim Treesitter configurations and abstraction layer
+- [packer.nvim](https://github.com/wbthomason/packer.nvim) (8078 stars) - A use-package inspired plugin manager for Neovim. Uses native packages, supports Luarocks dependencies, written in Lua, allows for expressive config
 - [paq-nvim](https://github.com/savq/paq-nvim) (703 stars) - 🌚  Neovim package manager
 - [tarantool](https://github.com/tarantool/tarantool) (3690 stars) - Get your data in RAM. Get compute close to data. Enjoy the performance.
 - [tl](https://github.com/teal-language/tl) (3033 stars) - The compiler for Teal, a typed dialect of Lua

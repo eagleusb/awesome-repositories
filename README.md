@@ -1,10 +1,10 @@
 # awesome-repositories
 
 ## Top 5 Languages
-- [Go](stars/byLanguage/go.md) (2278 repositories, 34.81%)
+- [Go](stars/byLanguage/go.md) (2279 repositories, 34.82%)
 - [Python](stars/byLanguage/python.md) (905 repositories, 13.83%)
 - [TypeScript](stars/byLanguage/typescript.md) (580 repositories, 8.86%)
-- [Rust](stars/byLanguage/rust.md) (555 repositories, 8.48%)
+- [Rust](stars/byLanguage/rust.md) (556 repositories, 8.49%)
 - [JavaScript](stars/byLanguage/javascript.md) (430 repositories, 6.57%)
 
 ## All Languages
@@ -16,7 +16,7 @@
 - [BitBake](stars/byLanguage/bitbake.md) (1 repositories, 0.02%)
 - [C](stars/byLanguage/c.md) (360 repositories, 5.50%)
 - [C#](stars/byLanguage/c.md) (28 repositories, 0.43%)
-- [C++](stars/byLanguage/c.md) (232 repositories, 3.55%)
+- [C++](stars/byLanguage/c.md) (232 repositories, 3.54%)
 - [Clojure](stars/byLanguage/clojure.md) (8 repositories, 0.12%)
 - [CodeQL](stars/byLanguage/codeql.md) (1 repositories, 0.02%)
 - [CoffeeScript](stars/byLanguage/coffeescript.md) (2 repositories, 0.03%)
@@ -39,7 +39,7 @@
 - [G-code](stars/byLanguage/gcode.md) (1 repositories, 0.02%)
 - [GDScript](stars/byLanguage/gdscript.md) (1 repositories, 0.02%)
 - [GLSL](stars/byLanguage/glsl.md) (1 repositories, 0.02%)
-- [Go](stars/byLanguage/go.md) (2278 repositories, 34.81%)
+- [Go](stars/byLanguage/go.md) (2279 repositories, 34.82%)
 - [Go Template](stars/byLanguage/gotemplate.md) (4 repositories, 0.06%)
 - [Groovy](stars/byLanguage/groovy.md) (2 repositories, 0.03%)
 - [Hack](stars/byLanguage/hack.md) (1 repositories, 0.02%)
@@ -87,10 +87,10 @@
 - [RobotFramework](stars/byLanguage/robotframework.md) (1 repositories, 0.02%)
 - [Roff](stars/byLanguage/roff.md) (3 repositories, 0.05%)
 - [Ruby](stars/byLanguage/ruby.md) (80 repositories, 1.22%)
-- [Rust](stars/byLanguage/rust.md) (555 repositories, 8.48%)
+- [Rust](stars/byLanguage/rust.md) (556 repositories, 8.49%)
 - [Scala](stars/byLanguage/scala.md) (9 repositories, 0.14%)
 - [SCSS](stars/byLanguage/scss.md) (10 repositories, 0.15%)
-- [Shell](stars/byLanguage/shell.md) (143 repositories, 2.19%)
+- [Shell](stars/byLanguage/shell.md) (143 repositories, 2.18%)
 - [Smarty](stars/byLanguage/smarty.md) (1 repositories, 0.02%)
 - [Starlark](stars/byLanguage/starlark.md) (4 repositories, 0.06%)
 - [Svelte](stars/byLanguage/svelte.md) (9 repositories, 0.14%)
