@@ -1,11 +1,11 @@
 # awesome-repositories
 
 ## Top 5 Languages
-- [Go](stars/byLanguage/go.md) (2278 repositories, 34.80%)
-- [Python](stars/byLanguage/python.md) (905 repositories, 13.83%)
+- [Go](stars/byLanguage/go.md) (2280 repositories, 34.83%)
+- [Python](stars/byLanguage/python.md) (904 repositories, 13.81%)
 - [TypeScript](stars/byLanguage/typescript.md) (581 repositories, 8.88%)
 - [Rust](stars/byLanguage/rust.md) (558 repositories, 8.52%)
-- [JavaScript](stars/byLanguage/javascript.md) (430 repositories, 6.57%)
+- [JavaScript](stars/byLanguage/javascript.md) (429 repositories, 6.55%)
 
 ## All Languages
 - [Assembly](stars/byLanguage/assembly.md) (6 repositories, 0.09%)
@@ -39,7 +39,7 @@
 - [G-code](stars/byLanguage/gcode.md) (1 repositories, 0.02%)
 - [GDScript](stars/byLanguage/gdscript.md) (1 repositories, 0.02%)
 - [GLSL](stars/byLanguage/glsl.md) (1 repositories, 0.02%)
-- [Go](stars/byLanguage/go.md) (2278 repositories, 34.80%)
+- [Go](stars/byLanguage/go.md) (2280 repositories, 34.83%)
 - [Go Template](stars/byLanguage/gotemplate.md) (4 repositories, 0.06%)
 - [Groovy](stars/byLanguage/groovy.md) (2 repositories, 0.03%)
 - [Hack](stars/byLanguage/hack.md) (1 repositories, 0.02%)
@@ -50,7 +50,7 @@
 - [HolyC](stars/byLanguage/holyc.md) (1 repositories, 0.02%)
 - [HTML](stars/byLanguage/html.md) (66 repositories, 1.01%)
 - [Java](stars/byLanguage/java.md) (88 repositories, 1.34%)
-- [JavaScript](stars/byLanguage/javascript.md) (430 repositories, 6.57%)
+- [JavaScript](stars/byLanguage/javascript.md) (429 repositories, 6.55%)
 - [Jinja](stars/byLanguage/jinja.md) (11 repositories, 0.17%)
 - [Jsonnet](stars/byLanguage/jsonnet.md) (7 repositories, 0.11%)
 - [Jupyter Notebook](stars/byLanguage/jupyternotebook.md) (42 repositories, 0.64%)
@@ -80,7 +80,7 @@
 - [PostScript](stars/byLanguage/postscript.md) (1 repositories, 0.02%)
 - [PowerShell](stars/byLanguage/powershell.md) (7 repositories, 0.11%)
 - [Prolog](stars/byLanguage/prolog.md) (1 repositories, 0.02%)
-- [Python](stars/byLanguage/python.md) (905 repositories, 13.83%)
+- [Python](stars/byLanguage/python.md) (904 repositories, 13.81%)
 - [QML](stars/byLanguage/qml.md) (1 repositories, 0.02%)
 - [R](stars/byLanguage/r.md) (2 repositories, 0.03%)
 - [Reason](stars/byLanguage/reason.md) (2 repositories, 0.03%)
@@ -102,8 +102,8 @@
 - [Unknown](stars/byLanguage/unknown.md) (283 repositories, 4.32%)
 - [V](stars/byLanguage/v.md) (5 repositories, 0.08%)
 - [Vala](stars/byLanguage/vala.md) (1 repositories, 0.02%)
-- [Vim script](stars/byLanguage/vimscript.md) (1 repositories, 0.02%)
 - [Vim Script](stars/byLanguage/vimscript.md) (4 repositories, 0.06%)
+- [Vim script](stars/byLanguage/vimscript.md) (1 repositories, 0.02%)
 - [Visual Basic .NET](stars/byLanguage/visualbasicnet.md) (1 repositories, 0.02%)
 - [Vue](stars/byLanguage/vue.md) (14 repositories, 0.21%)
 - [WebAssembly](stars/byLanguage/webassembly.md) (1 repositories, 0.02%)
