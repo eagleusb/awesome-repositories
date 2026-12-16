@@ -2,9 +2,9 @@
 
 ## Top 5 Languages
 - [Go](stars/byLanguage/go.md) (2280 repositories, 34.83%)
-- [Python](stars/byLanguage/python.md) (904 repositories, 13.81%)
+- [Python](stars/byLanguage/python.md) (903 repositories, 13.79%)
 - [TypeScript](stars/byLanguage/typescript.md) (581 repositories, 8.88%)
-- [Rust](stars/byLanguage/rust.md) (558 repositories, 8.52%)
+- [Rust](stars/byLanguage/rust.md) (559 repositories, 8.54%)
 - [JavaScript](stars/byLanguage/javascript.md) (429 repositories, 6.55%)
 
 ## All Languages
@@ -80,14 +80,14 @@
 - [PostScript](stars/byLanguage/postscript.md) (1 repositories, 0.02%)
 - [PowerShell](stars/byLanguage/powershell.md) (7 repositories, 0.11%)
 - [Prolog](stars/byLanguage/prolog.md) (1 repositories, 0.02%)
-- [Python](stars/byLanguage/python.md) (904 repositories, 13.81%)
+- [Python](stars/byLanguage/python.md) (903 repositories, 13.79%)
 - [QML](stars/byLanguage/qml.md) (1 repositories, 0.02%)
 - [R](stars/byLanguage/r.md) (2 repositories, 0.03%)
 - [Reason](stars/byLanguage/reason.md) (2 repositories, 0.03%)
 - [RobotFramework](stars/byLanguage/robotframework.md) (1 repositories, 0.02%)
 - [Roff](stars/byLanguage/roff.md) (3 repositories, 0.05%)
 - [Ruby](stars/byLanguage/ruby.md) (80 repositories, 1.22%)
-- [Rust](stars/byLanguage/rust.md) (558 repositories, 8.52%)
+- [Rust](stars/byLanguage/rust.md) (559 repositories, 8.54%)
 - [Scala](stars/byLanguage/scala.md) (9 repositories, 0.14%)
 - [SCSS](stars/byLanguage/scss.md) (10 repositories, 0.15%)
 - [Shell](stars/byLanguage/shell.md) (143 repositories, 2.18%)

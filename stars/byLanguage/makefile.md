@@ -9,10 +9,10 @@
 - [keydb-operator](https://github.com/krestomatio/keydb-operator) (59 stars) - A KeyDB (Drop-In Alternative to Redis) Operator for Kubernetes, based on Ansible Operator SDK. 
 - [kubeadm-workshop](https://github.com/luxas/kubeadm-workshop) (676 stars) - Showcasing a bare-metal multi-platform kubeadm setup with persistent storage and monitoring
 - [LibreELEC.tv](https://github.com/LibreELEC/LibreELEC.tv) (2905 stars) - Just enough OS for KODI
-- [mindshub](https://github.com/mindsdb/mindshub) (39913 stars) - The unified workspace where open-source models get things done for you.
+- [mindshub](https://github.com/mindsdb/mindshub) (39915 stars) - The unified workspace where open-source models get things done for you.
 - [openhue-api](https://github.com/openhue/openhue-api) (214 stars) - OpenHue API is an open-source project that provides a comprehensive OpenAPI specification for the Philips Hue REST API
 - [pragmasevka](https://github.com/shytikov/pragmasevka) (544 stars) - Pragmata Pro doppelgänger made of Iosevka SS08
 - [sharp-heic-lambda-layer](https://github.com/zoellner/sharp-heic-lambda-layer) (99 stars) - Lambda Layer providing sharp with HEIC support
 - [smi-spec](https://github.com/servicemeshinterface/smi-spec) (1057 stars) - Service Mesh Interface
-- [spec](https://github.com/container-storage-interface/spec) (1502 stars) - Container Storage Interface (CSI) Specification.
-- [Tdarr](https://github.com/HaveAGitGat/Tdarr) (4441 stars) - Tdarr - Distributed transcode automation using FFmpeg/HandBrake + Audio/Video library analytics + video health checking (Windows, macOS, Linux & Docker)
+- [spec](https://github.com/container-storage-interface/spec) (1503 stars) - Container Storage Interface (CSI) Specification.
+- [Tdarr](https://github.com/HaveAGitGat/Tdarr) (4443 stars) - Tdarr - Distributed transcode automation using FFmpeg/HandBrake + Audio/Video library analytics + video health checking (Windows, macOS, Linux & Docker)
