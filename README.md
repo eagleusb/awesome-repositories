@@ -3,8 +3,8 @@
 ## Top 5 Languages
 - [Go](stars/byLanguage/go.md) (2280 repositories, 34.83%)
 - [Python](stars/byLanguage/python.md) (903 repositories, 13.79%)
-- [TypeScript](stars/byLanguage/typescript.md) (581 repositories, 8.88%)
-- [Rust](stars/byLanguage/rust.md) (559 repositories, 8.54%)
+- [TypeScript](stars/byLanguage/typescript.md) (582 repositories, 8.89%)
+- [Rust](stars/byLanguage/rust.md) (560 repositories, 8.55%)
 - [JavaScript](stars/byLanguage/javascript.md) (429 repositories, 6.55%)
 
 ## All Languages
@@ -74,7 +74,7 @@
 - [Open Policy Agent](stars/byLanguage/openpolicyagent.md) (3 repositories, 0.05%)
 - [OpenSCAD](stars/byLanguage/openscad.md) (2 repositories, 0.03%)
 - [Perl](stars/byLanguage/perl.md) (11 repositories, 0.17%)
-- [PHP](stars/byLanguage/php.md) (42 repositories, 0.64%)
+- [PHP](stars/byLanguage/php.md) (41 repositories, 0.63%)
 - [PLpgSQL](stars/byLanguage/plpgsql.md) (15 repositories, 0.23%)
 - [Pony](stars/byLanguage/pony.md) (1 repositories, 0.02%)
 - [PostScript](stars/byLanguage/postscript.md) (1 repositories, 0.02%)
@@ -87,7 +87,7 @@
 - [RobotFramework](stars/byLanguage/robotframework.md) (1 repositories, 0.02%)
 - [Roff](stars/byLanguage/roff.md) (3 repositories, 0.05%)
 - [Ruby](stars/byLanguage/ruby.md) (80 repositories, 1.22%)
-- [Rust](stars/byLanguage/rust.md) (559 repositories, 8.54%)
+- [Rust](stars/byLanguage/rust.md) (560 repositories, 8.55%)
 - [Scala](stars/byLanguage/scala.md) (9 repositories, 0.14%)
 - [SCSS](stars/byLanguage/scss.md) (10 repositories, 0.15%)
 - [Shell](stars/byLanguage/shell.md) (143 repositories, 2.18%)
@@ -98,7 +98,7 @@
 - [SystemVerilog](stars/byLanguage/systemverilog.md) (1 repositories, 0.02%)
 - [templ](stars/byLanguage/templ.md) (1 repositories, 0.02%)
 - [TeX](stars/byLanguage/tex.md) (5 repositories, 0.08%)
-- [TypeScript](stars/byLanguage/typescript.md) (581 repositories, 8.88%)
+- [TypeScript](stars/byLanguage/typescript.md) (582 repositories, 8.89%)
 - [Unknown](stars/byLanguage/unknown.md) (283 repositories, 4.32%)
 - [V](stars/byLanguage/v.md) (5 repositories, 0.08%)
 - [Vala](stars/byLanguage/vala.md) (1 repositories, 0.02%)

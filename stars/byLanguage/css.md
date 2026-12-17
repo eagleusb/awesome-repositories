@@ -1,20 +1,20 @@
 ## CSS (32 repositories) 
-- [98.css](https://github.com/jdan/98.css) (11670 stars) - A design system for building faithful recreations of old UIs
+- [98.css](https://github.com/jdan/98.css) (11669 stars) - A design system for building faithful recreations of old UIs
 - [arc-theme](https://github.com/horst3180/arc-theme) (8227 stars) - A flat theme with transparent elements
-- [architecture-decision-record](https://github.com/architecture-decision-record/architecture-decision-record) (17659 stars) - Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation
-- [awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) (9615 stars) - List of awesome CSS frameworks in 2026
+- [architecture-decision-record](https://github.com/architecture-decision-record/architecture-decision-record) (17661 stars) - Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation
+- [awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) (9616 stars) - List of awesome CSS frameworks in 2026
 - [awesome-programmers](https://github.com/rekihattori/awesome-programmers) (2577 stars) - A list of history's greatest software engineers and tech pioneers
 - [cli-guidelines](https://github.com/cli-guidelines/cli-guidelines) (3945 stars) - A guide to help you write better command-line programs, taking traditional UNIX principles and updating them for the modern day.
 - [cs16.css](https://github.com/ekmas/cs16.css) (2033 stars) - CSS library based on Counter Strike 1.6 UI.
 - [csstyle](https://github.com/csstyle-org/csstyle) (49 stars) - clean, simple styling for styling the web.
 - [curriculum](https://github.com/opsschool/curriculum) (1633 stars) - Ops School Curriculum
-- [dalai](https://github.com/cocktailpeanut/dalai) (12845 stars) - The simplest way to run LLaMA on your local machine
+- [dalai](https://github.com/cocktailpeanut/dalai) (12846 stars) - The simplest way to run LLaMA on your local machine
 - [deezer-linux](https://github.com/aunetx/deezer-linux) (649 stars) - An universal linux port of deezer, supporting Flatpak, Appimage, Snap, RPM, DEB...
 - [Fira](https://github.com/mozilla/Fira) (5125 stars) - DEPRECATED - Mozilla's new typeface, used in Firefox OS
 - [goflow](https://github.com/s8sg/goflow) (1379 stars) - A Golang based high performance, scalable and distributed workflow framework
 - [gtk](https://github.com/dracula/gtk) (1063 stars) - 🧛🏻‍♂️ Dark theme for GTK
-- [http2-explained](https://github.com/bagder/http2-explained) (2303 stars) - A detailed document explaining and documenting HTTP/2, the successor to the widely popular HTTP/1.1 protocol
-- [hugo-theme-terminal](https://github.com/panr/hugo-theme-terminal) (2838 stars) - A simple, retro theme for Hugo
+- [http2-explained](https://github.com/bagder/http2-explained) (2302 stars) - A detailed document explaining and documenting HTTP/2, the successor to the widely popular HTTP/1.1 protocol
+- [hugo-theme-terminal](https://github.com/panr/hugo-theme-terminal) (2839 stars) - A simple, retro theme for Hugo
 - [juliamono](https://github.com/cormullion/juliamono) (1720 stars) - JuliaMono is a monospaced font for scientific and technical users, with comprehensive Unicode support.
 - [LookingGlass](https://github.com/ramnode/LookingGlass) (95 stars) - A Python-backed Looking Glass in the spirit of https://github.com/telephone/LookingGlass
 - [mazanoke](https://github.com/civilblur/mazanoke) (2749 stars) - A self-hosted local image optimizer that runs in your browser.
@@ -25,9 +25,9 @@
 - [reshifter](https://github.com/mhausenblas/reshifter) (291 stars) - Kubernetes cluster state management
 - [rfs](https://github.com/twbs/rfs) (3365 stars) - ✩ Automates responsive resizing ✩
 - [robeaux](https://github.com/hybridgroup/robeaux) (126 stars) - Universal dashboard to robotic devices based on React
-- [source-code-pro](https://github.com/adobe-fonts/source-code-pro) (20472 stars) - Monospaced font family for user interface and coding environments
+- [source-code-pro](https://github.com/adobe-fonts/source-code-pro) (20471 stars) - Monospaced font family for user interface and coding environments
 - [source-sans](https://github.com/adobe-fonts/source-sans) (3786 stars) - Sans serif font family for user interface environments
 - [tabler-react](https://github.com/tabler/tabler-react) (2290 stars) - React components and demo for the Tabler UI theme.
-- [tachyons](https://github.com/tachyons-css/tachyons) (11732 stars) - Functional css for humans
+- [tachyons](https://github.com/tachyons-css/tachyons) (11731 stars) - Functional css for humans
 - [thejsway](https://github.com/thejsway/thejsway) (7878 stars) - The JavaScript Way book
 - [write-ups-2015](https://github.com/ctfs/write-ups-2015) (1999 stars) - Wiki-like CTF write-ups repository, maintained by the community. 2015
