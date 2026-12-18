@@ -1,5 +1,5 @@
 ## Makefile (17 repositories) 
-- [community.kubernetes](https://github.com/ansible-collections/community.kubernetes) (265 stars) - Kubernetes Collection for Ansible
+- [community.kubernetes](https://github.com/ansible-collections/community.kubernetes) (264 stars) - Kubernetes Collection for Ansible
 - [guide](https://github.com/uber-go/guide) (17824 stars) - The Uber Go Style Guide.
 - [hellogopher](https://github.com/vincentbernat/hellogopher) (309 stars) - Makefile to build a Go project
 - [hermit](https://github.com/pcaro90/hermit) (554 stars) - Hermit is a monospace font designed to be clear, pragmatic and very readable.
@@ -8,9 +8,9 @@
 - [kernel](https://github.com/gokrazy/kernel) (69 stars) - (Upstream) Linux kernel build for gokrazy
 - [keydb-operator](https://github.com/krestomatio/keydb-operator) (58 stars) - A KeyDB (Drop-In Alternative to Redis) Operator for Kubernetes, based on Ansible Operator SDK. 
 - [kubeadm-workshop](https://github.com/luxas/kubeadm-workshop) (676 stars) - Showcasing a bare-metal multi-platform kubeadm setup with persistent storage and monitoring
-- [LibreELEC.tv](https://github.com/LibreELEC/LibreELEC.tv) (2906 stars) - Just enough OS for KODI
-- [mindshub](https://github.com/mindsdb/mindshub) (39913 stars) - The unified workspace where open-source models get things done for you.
-- [openhue-api](https://github.com/openhue/openhue-api) (214 stars) - OpenHue API is an open-source project that provides a comprehensive OpenAPI specification for the Philips Hue REST API
+- [LibreELEC.tv](https://github.com/LibreELEC/LibreELEC.tv) (2907 stars) - Just enough OS for KODI
+- [mindshub](https://github.com/mindsdb/mindshub) (39919 stars) - The unified workspace where open-source models get things done for you.
+- [openhue-api](https://github.com/openhue/openhue-api) (215 stars) - OpenHue API is an open-source project that provides a comprehensive OpenAPI specification for the Philips Hue REST API
 - [pragmasevka](https://github.com/shytikov/pragmasevka) (544 stars) - Pragmata Pro doppelgänger made of Iosevka SS08
 - [sharp-heic-lambda-layer](https://github.com/zoellner/sharp-heic-lambda-layer) (99 stars) - Lambda Layer providing sharp with HEIC support
 - [smi-spec](https://github.com/servicemeshinterface/smi-spec) (1057 stars) - Service Mesh Interface

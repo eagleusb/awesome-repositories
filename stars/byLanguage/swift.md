@@ -1,15 +1,15 @@
 ## Swift (14 repositories) 
-- [agent-sessions](https://github.com/jazzyalex/agent-sessions) (973 stars) - Local-first macOS app to browse, search, analyze, and resume supported AI coding-agent session history across Codex, Claude Code, OpenCode, Cursor Agent, Antigravity, Hermes, OpenClaw, Copilot CLI, and more.
-- [Amethyst](https://github.com/ianyh/Amethyst) (16365 stars) - Automatic tiling window manager for macOS à la xmonad.
-- [bitchat](https://github.com/permissionlesstech/bitchat) (37369 stars) - bluetooth mesh chat, IRC vibes
-- [Cilicon](https://github.com/traderepublic/Cilicon) (1210 stars) - 🛠️ Self-Hosted ephemeral macOS CI on Apple Silicon
-- [container](https://github.com/apple/container) (52411 stars) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. 
-- [FluidAudio](https://github.com/FluidInference/FluidAudio) (3420 stars) - Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source. 
-- [FluidVoice](https://github.com/altic-dev/FluidVoice) (13631 stars) - Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more
+- [agent-sessions](https://github.com/jazzyalex/agent-sessions) (974 stars) - Local-first macOS app to browse, search, analyze, and resume supported AI coding-agent session history across Codex, Claude Code, OpenCode, Cursor Agent, Antigravity, Hermes, OpenClaw, Copilot CLI, and more.
+- [Amethyst](https://github.com/ianyh/Amethyst) (16366 stars) - Automatic tiling window manager for macOS à la xmonad.
+- [bitchat](https://github.com/permissionlesstech/bitchat) (37378 stars) - bluetooth mesh chat, IRC vibes
+- [Cilicon](https://github.com/traderepublic/Cilicon) (1211 stars) - 🛠️ Self-Hosted ephemeral macOS CI on Apple Silicon
+- [container](https://github.com/apple/container) (52425 stars) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. 
+- [FluidAudio](https://github.com/FluidInference/FluidAudio) (3426 stars) - Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source. 
+- [FluidVoice](https://github.com/altic-dev/FluidVoice) (13659 stars) - Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more
 - [iGlance](https://github.com/iglance/iGlance) (2490 stars) - Free system monitor for OSX and macOS. See all system information at a glance in the menu bar. 
 - [PairPods](https://github.com/wozniakpawel/PairPods) (876 stars) - Free and open source app to share audio on macOS
-- [stats](https://github.com/exelban/stats) (44073 stars) - macOS system monitor in your menu bar
-- [tart](https://github.com/openai/tart) (8330 stars) - macOS and Linux VMs on Apple Silicon to use in CI and other automations
+- [stats](https://github.com/exelban/stats) (44097 stars) - macOS system monitor in your menu bar
+- [tart](https://github.com/openai/tart) (8355 stars) - macOS and Linux VMs on Apple Silicon to use in CI and other automations
 - [till-dusk](https://github.com/mattBonfanti/till-dusk) (1 stars) - Menu-bar battery forecast for macOS, powered by Mistral's Timestral
 - [UnnaturalScrollWheels](https://github.com/ther0n/UnnaturalScrollWheels) (4250 stars) - Invert scroll direction for physical scroll wheels while maintaining "Natural" scrolling for trackpads on MacOS
-- [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) (39035 stars) - Free and open-source macOS menu bar toolkit.
+- [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) (39130 stars) - Free and open-source macOS menu bar toolkit.
