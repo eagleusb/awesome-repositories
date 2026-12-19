@@ -1,10 +1,10 @@
 ## OCaml (9 repositories) 
-- [fastpack](https://github.com/fastpack/fastpack) (2254 stars) - Pack JS code fast & easy
-- [liquidsoap](https://github.com/savonet/liquidsoap) (1779 stars) - Liquidsoap is a statically typed scripting general-purpose language with dedicated operators and backend for all thing media, streaming, file generation, automation, HTTP backend and more.
+- [fastpack](https://github.com/fastpack/fastpack) (2253 stars) - Pack JS code fast & easy
+- [liquidsoap](https://github.com/savonet/liquidsoap) (1780 stars) - Liquidsoap is a statically typed scripting general-purpose language with dedicated operators and backend for all thing media, streaming, file generation, automation, HTTP backend and more.
 - [mirage](https://github.com/mirage/mirage) (3053 stars) - MirageOS is a library operating system that constructs unikernels
 - [opengrep](https://github.com/opengrep/opengrep) (3530 stars) - 🔎 Static code analysis engine to find security issues in code.
 - [openinfraquote](https://github.com/terrateamio/openinfraquote) (318 stars) - Fast, open-source tool for estimating infrastructure costs from Terraform plans and state files
-- [pyre-check](https://github.com/meta/pyre-check) (7178 stars) - Performant type-checking for python.
+- [pyre-check](https://github.com/meta/pyre-check) (7179 stars) - Performant type-checking for python.
 - [reason](https://github.com/reasonml/reason) (10340 stars) - Simple, fast & type safe code that leverages the JavaScript & OCaml ecosystems
-- [stategraph](https://github.com/stategraph/stategraph) (1348 stars) - Open source Terraform and OpenTofu pull request automation
+- [stategraph](https://github.com/stategraph/stategraph) (1350 stars) - Open source Terraform and OpenTofu pull request automation
 - [unison](https://github.com/bcpierce00/unison) (5634 stars) - Unison file synchronizer
