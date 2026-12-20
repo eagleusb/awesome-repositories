@@ -5,7 +5,7 @@
 - [hugo-theme-hello-friend](https://github.com/panr/hugo-theme-hello-friend) (1077 stars) - Pretty basic theme for Hugo that covers all of the essentials. All you have to do is start typing!
 - [hugo-whisper-theme](https://github.com/zerostaticthemes/hugo-whisper-theme) (270 stars) - Whisper is a minimal documentation theme for Hugo.
 - [materia-theme](https://github.com/nana-4/materia-theme) (3520 stars) - A Material Design theme for GNOME/GTK based desktop environments
-- [mqtt.org](https://github.com/mqtt/mqtt.org) (5119 stars) - The mqtt.org website
+- [mqtt.org](https://github.com/mqtt/mqtt.org) (5120 stars) - The mqtt.org website
 - [numix-gtk-theme](https://github.com/numixproject/numix-gtk-theme) (1204 stars) - A modern flat theme with a combination of light and dark elements.
 - [workflow](https://github.com/teamhephy/workflow) (417 stars) - Hephy Workflow - An open source fork of Deis Workflow - The open source PaaS for Kubernetes.
 - [XP.css](https://github.com/botoxparty/XP.css) (3175 stars) - A CSS framework for building faithful recreations of operating system GUIs.
