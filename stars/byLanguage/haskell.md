@@ -6,9 +6,9 @@
 - [postgrest](https://github.com/PostgREST/postgrest) (27800 stars) - REST API for any Postgres database
 - [purescript](https://github.com/purescript/purescript) (8942 stars) - A strongly-typed language that compiles to JavaScript
 - [radicle-alpha](https://github.com/radicle-dev/radicle-alpha) (911 stars) - A peer-to-peer stack for code collaboration
-- [shellcheck](https://github.com/koalaman/shellcheck) (40500 stars) - ShellCheck, a static analysis tool for shell scripts
-- [simplex-chat](https://github.com/simplex-chat/simplex-chat) (19921 stars) - SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!
-- [simplexmq](https://github.com/simplex-chat/simplexmq) (882 stars) - ⚙️ SimpleXMQ - A reference implementation of the SimpleX Messaging Protocol for simplex queues over public networks.
+- [shellcheck](https://github.com/koalaman/shellcheck) (40512 stars) - ShellCheck, a static analysis tool for shell scripts
+- [simplex-chat](https://github.com/simplex-chat/simplex-chat) (19927 stars) - SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!
+- [simplexmq](https://github.com/simplex-chat/simplexmq) (881 stars) - ⚙️ SimpleXMQ - A reference implementation of the SimpleX Messaging Protocol for simplex queues over public networks.
 - [squee](https://github.com/KMahoney/squee) (105 stars) - A Typed, Composable Database Query Language
 - [taffybar](https://github.com/taffybar/taffybar) (712 stars) - A gtk based status bar for tiling window managers such as XMonad
 - [wire-server](https://github.com/wireapp/wire-server) (2787 stars) - 🇪🇺 Wire back-end services

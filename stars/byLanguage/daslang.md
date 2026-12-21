@@ -1,2 +1,2 @@
 ## Daslang (1 repositories) 
-- [daScript](https://github.com/GaijinEntertainment/daScript) (1226 stars) - daslang - high-performance statically strong typed scripting language
+- [daScript](https://github.com/GaijinEntertainment/daScript) (1227 stars) - daslang - high-performance statically strong typed scripting language

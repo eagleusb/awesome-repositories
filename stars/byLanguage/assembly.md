@@ -1,7 +1,7 @@
 ## Assembly (6 repositories) 
-- [Apollo-11](https://github.com/chrislgarry/Apollo-11) (77599 stars) - Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.
+- [Apollo-11](https://github.com/chrislgarry/Apollo-11) (77626 stars) - Original Apollo 11 Guidance Computer (AGC) source code for the command and lunar modules.
 - [blake3](https://github.com/lukechampine/blake3) (429 stars) - A SIMD-accelerated implementation of the BLAKE3 cryptographic hash function
 - [MalwareSourceCode](https://github.com/vxunderground/MalwareSourceCode) (19017 stars) - Collection of malware source code for a variety of platforms in an array of different programming languages.
-- [reedsolomon](https://github.com/klauspost/reedsolomon) (2099 stars) - Reed-Solomon Erasure Coding in Go
-- [virtualagc](https://github.com/virtualagc/virtualagc) (3417 stars) - Virtual Apollo Guidance Computer (AGC) software
+- [reedsolomon](https://github.com/klauspost/reedsolomon) (2098 stars) - Reed-Solomon Erasure Coding in Go
+- [virtualagc](https://github.com/virtualagc/virtualagc) (3420 stars) - Virtual Apollo Guidance Computer (AGC) software
 - [x265](https://github.com/videolan/x265) (816 stars) - https://bitbucket.org/multicoreware/x265/ git mirror
