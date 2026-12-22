@@ -1,16 +1,16 @@
 ## Dart (15 repositories) 
 - [alfred](https://github.com/rknell/alfred) (532 stars) - A performant, expressjs like server framework with a few gadgets that make life even easier.
-- [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) (80722 stars) - Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.
+- [AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) (80763 stars) - Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.
 - [blokada](https://github.com/blokadaorg/blokada) (3273 stars) - The official repo for Blokada apps.
-- [Cashew](https://github.com/jameskokoska/Cashew) (4912 stars) - 💸 An app created to help users manage a budget and purchases
+- [Cashew](https://github.com/jameskokoska/Cashew) (4915 stars) - 💸 An app created to help users manage a budget and purchases
 - [dart_frog](https://github.com/dart-frog-dev/dart_frog) (2273 stars) - A fast, minimalistic backend framework for Dart 🎯
 - [dcli](https://github.com/onepub-dev/dcli) (264 stars) - An extensive library and tooling for building console/cli applications and scripts using the Dart programming language.
-- [ente](https://github.com/ente/ente) (31211 stars) - 💚 End-to-end encrypted cloud for everything.
-- [Fladder](https://github.com/DonutWare/Fladder) (2796 stars) - Fladder - A cross-platform Jellyfin Frontend built on top of Flutter.
-- [flutter](https://github.com/flutter/flutter) (181742 stars) - Flutter makes it easy and fast to build beautiful apps for mobile and beyond
-- [functions-framework-dart](https://github.com/GoogleCloudPlatform/functions-framework-dart) (549 stars) - FaaS (Function as a service) framework for writing portable Dart functions
-- [kubenav](https://github.com/kubenav/kubenav) (2293 stars) - kubenav is the navigator for your Kubernetes clusters right in your pocket.
-- [localsend](https://github.com/localsend/localsend) (105218 stars) - An open-source cross-platform alternative to AirDrop
+- [ente](https://github.com/ente/ente) (31233 stars) - 💚 End-to-end encrypted cloud for everything.
+- [Fladder](https://github.com/DonutWare/Fladder) (2797 stars) - Fladder - A cross-platform Jellyfin Frontend built on top of Flutter.
+- [flutter](https://github.com/flutter/flutter) (181762 stars) - Flutter makes it easy and fast to build beautiful apps for mobile and beyond
+- [functions-framework-dart](https://github.com/GoogleCloudPlatform/functions-framework-dart) (548 stars) - FaaS (Function as a service) framework for writing portable Dart functions
+- [kubenav](https://github.com/kubenav/kubenav) (2294 stars) - kubenav is the navigator for your Kubernetes clusters right in your pocket.
+- [localsend](https://github.com/localsend/localsend) (105472 stars) - An open-source cross-platform alternative to AirDrop
 - [orchid](https://github.com/OrchidTechnologies/orchid) (707 stars) - Orchid: VPN, Personal Firewall
 - [pharaoh](https://github.com/codekeyz/pharaoh) (142 stars) - Minimalist web-server library for Dart
-- [sdk](https://github.com/dart-lang/sdk) (11381 stars) - The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more.
+- [sdk](https://github.com/dart-lang/sdk) (11383 stars) - The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more.
