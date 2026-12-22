@@ -6,7 +6,6 @@ workflows:
     '.github/workflows/main.yml':
         - 'actions/checkout@v6.1.0'
         - 'actions/setup-go@v7.1.0'
-        - 'planetscale/ghcommit-action@v0.2.20'
 dependencies:
     'actions/checkout@v6.1.0':
         ref: 'v6.1.0'
@@ -18,8 +17,3 @@ dependencies:
         commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
-    'planetscale/ghcommit-action@v0.2.20':
-        ref: 'v0.2.20'
-        commit: 'sha1-25309d8005ac7c3bcd61d3fe19b69e0fe47dbdde'
-        owner_id: 35612527
-        repo_id: 624461067

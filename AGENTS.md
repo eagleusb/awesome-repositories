@@ -11,7 +11,7 @@ Using GitHub Actions.
 - Keep workflows in `.github/workflows/`
 - Use `actions/checkout@v6` version >=6 for checking out code
 - Use `actions/setup-go@v7` version >=6 for setting up Go
-- Use `planetscale/ghcommit-action@v0.2.20` version >=0.2.20 for committing changes
+- Use Git to commit generated changes under `README.md` and `stars/byLanguage/` in the publish job
 
 ### Build
 ```bash

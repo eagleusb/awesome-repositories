@@ -53,13 +53,16 @@ jobs:
           done
           go run . --username eagleusb --limit 0
 
-      - name: Commit changes
-        uses: planetscale/ghcommit-action@v0.2.20
-        with:
-          commit_message: "chore(ci): update starred repositories"
-          repo: ${{ github.repository }}
-          branch: "master"
-          empty: false
-          file_pattern: 'README.md stars/byLanguage/'
+      - name: Commit and push generated pages
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A -- README.md stars/byLanguage/
+          if git diff --cached --quiet; then
+            echo "No generated changes to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(ci): update starred repositories"
+          git -c 'credential.https://github.com.helper=!gh auth git-credential' push origin HEAD:master
