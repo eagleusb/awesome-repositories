@@ -1,4 +1,4 @@
-## TeX (5 repositories) 
+## TeX (5 repositories)
 - [Applied-Crypto-Hardening](https://github.com/BetterCrypto/Applied-Crypto-Hardening) (700 stars) - Best Current Practices regarding secure online communication and configuration of services using cryptography.
 - [awesome-deep-learning-papers](https://github.com/terryum/awesome-deep-learning-papers) (26202 stars) - The most cited deep learning papers
 - [careers](https://github.com/gravitational/careers) (177 stars) - Apply at https://jobs.lever.co/teleport

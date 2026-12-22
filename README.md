@@ -2,11 +2,11 @@
 
 ## Last 5 Repositories
 
-- [neovim/neovim](https://github.com/neovim/neovim) (104540 stars) — updated 2026-12-22 14:08:30 UTC
-- [flutter/flutter](https://github.com/flutter/flutter) (181769 stars) — updated 2026-12-22 14:08:24 UTC
-- [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) (62965 stars) — updated 2026-12-22 14:08:24 UTC
-- [microsoft/playwright](https://github.com/microsoft/playwright) (103134 stars) — updated 2026-12-22 14:08:23 UTC
-- [outline/outline](https://github.com/outline/outline) (41656 stars) — updated 2026-12-22 14:08:21 UTC
+- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (348732 stars) — updated 2026-12-22 16:19:22 UTC
+- [sindresorhus/awesome](https://github.com/sindresorhus/awesome) (556775 stars) — updated 2026-12-22 16:19:20 UTC
+- [signalapp/Signal-Desktop](https://github.com/signalapp/Signal-Desktop) (16851 stars) — updated 2026-12-22 16:19:17 UTC
+- [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) (103731 stars) — updated 2026-12-22 16:19:15 UTC
+- [moonlight-stream/moonlight-qt](https://github.com/moonlight-stream/moonlight-qt) (20389 stars) — updated 2026-12-22 16:19:14 UTC
 
 ## Top 5 Languages
 - [Go](stars/byLanguage/go.md) (2277 repositories, 34.75%)

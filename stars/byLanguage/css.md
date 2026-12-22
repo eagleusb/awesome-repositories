@@ -1,6 +1,6 @@
-## CSS (32 repositories) 
+## CSS (32 repositories)
 - [98.css](https://github.com/jdan/98.css) (11681 stars) - A design system for building faithful recreations of old UIs
-- [arc-theme](https://github.com/horst3180/arc-theme) (8227 stars) - A flat theme with transparent elements
+- [arc-theme](https://github.com/horst3180/arc-theme) (8226 stars) - A flat theme with transparent elements
 - [architecture-decision-record](https://github.com/architecture-decision-record/architecture-decision-record) (17677 stars) - Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation
 - [awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) (9616 stars) - List of awesome CSS frameworks in 2027
 - [awesome-programmers](https://github.com/rekihattori/awesome-programmers) (2578 stars) - A list of history's greatest software engineers and tech pioneers
@@ -8,12 +8,12 @@
 - [cs16.css](https://github.com/ekmas/cs16.css) (2032 stars) - CSS library based on Counter Strike 1.6 UI.
 - [csstyle](https://github.com/csstyle-org/csstyle) (49 stars) - clean, simple styling for styling the web.
 - [curriculum](https://github.com/opsschool/curriculum) (1632 stars) - Ops School Curriculum
-- [dalai](https://github.com/cocktailpeanut/dalai) (12844 stars) - The simplest way to run LLaMA on your local machine
+- [dalai](https://github.com/cocktailpeanut/dalai) (12843 stars) - The simplest way to run LLaMA on your local machine
 - [deezer-linux](https://github.com/aunetx/deezer-linux) (649 stars) - An universal linux port of deezer, supporting Flatpak, Appimage, Snap, RPM, DEB...
 - [Fira](https://github.com/mozilla/Fira) (5124 stars) - DEPRECATED - Mozilla's new typeface, used in Firefox OS
 - [goflow](https://github.com/s8sg/goflow) (1379 stars) - A Golang based high performance, scalable and distributed workflow framework
 - [gtk](https://github.com/dracula/gtk) (1064 stars) - 🧛🏻‍♂️ Dark theme for GTK
-- [http2-explained](https://github.com/bagder/http2-explained) (2302 stars) - A detailed document explaining and documenting HTTP/2, the successor to the widely popular HTTP/1.1 protocol
+- [http2-explained](https://github.com/bagder/http2-explained) (2303 stars) - A detailed document explaining and documenting HTTP/2, the successor to the widely popular HTTP/1.1 protocol
 - [hugo-theme-terminal](https://github.com/panr/hugo-theme-terminal) (2845 stars) - A simple, retro theme for Hugo
 - [juliamono](https://github.com/cormullion/juliamono) (1721 stars) - JuliaMono is a monospaced font for scientific and technical users, with comprehensive Unicode support.
 - [LookingGlass](https://github.com/ramnode/LookingGlass) (95 stars) - A Python-backed Looking Glass in the spirit of https://github.com/telephone/LookingGlass

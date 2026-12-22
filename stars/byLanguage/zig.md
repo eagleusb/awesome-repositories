@@ -1,15 +1,15 @@
-## Zig (16 repositories) 
+## Zig (16 repositories)
 - [boo](https://github.com/coder/boo) (798 stars) - A GNU screen style terminal multiplexer built on libghostty.
-- [browser](https://github.com/lightpanda-io/browser) (43622 stars) - Lightpanda: the headless browser designed for AI and automation
+- [browser](https://github.com/lightpanda-io/browser) (43661 stars) - Lightpanda: the headless browser designed for AI and automation
 - [cyber](https://github.com/fubark/cyber) (1525 stars) - Fast and concurrent scripting.
-- [fx](https://github.com/vercel-labs/fx) (4402 stars) - Unix like coding agent
-- [ghostty](https://github.com/ghostty-org/ghostty) (65377 stars) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
+- [fx](https://github.com/vercel-labs/fx) (4405 stars) - Unix like coding agent
+- [ghostty](https://github.com/ghostty-org/ghostty) (65389 stars) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
 - [hys](https://github.com/paulilaaso/hys) (277 stars) - Terminal RSS Reader for Digital Minimalists — Tool for Escaping the Doomscroll
-- [ly](https://github.com/fairyglade/ly) (7722 stars) - A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of https://codeberg.org/fairyglade/ly).
+- [ly](https://github.com/fairyglade/ly) (7723 stars) - A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of https://codeberg.org/fairyglade/ly).
 - [meshguard](https://github.com/igorls/meshguard) (23 stars) - Decentralized, serverless, WireGuard®-compatible mesh VPN daemon.
 - [minipg](https://github.com/progrium/minipg) (375 stars) - SQLite and PostgreSQL had a baby
 - [native](https://github.com/vercel-labs/native) (7894 stars) - Toolkit for building native desktop apps
-- [zig](https://github.com/ziglang/zig) (43474 stars) - Moved to Codeberg
+- [zig](https://github.com/ziglang/zig) (43487 stars) - Moved to Codeberg
 - [zml](https://github.com/zml/zml) (4546 stars) - Any model. Any hardware. Zero compromise. Built with @ziglang / @openxla / MLIR / @bazelbuild
 - [zmx](https://github.com/neurosnap/zmx) (2349 stars) - Session attach/detach for the terminal
 - [zpdf](https://github.com/Lulzx/zpdf) (932 stars) - Zero-copy PDF text extraction library written in Zig. High-performance, memory-mapped parsing with SIMD acceleration.

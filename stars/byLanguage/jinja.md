@@ -1,4 +1,4 @@
-## Jinja (11 repositories) 
+## Jinja (11 repositories)
 - [ansible-apt](https://github.com/weareinteractive/ansible-apt) (32 stars) - Ansible role that configures apt & installs/updates packages.
 - [ansible-collection-hardening](https://github.com/dev-sec/ansible-collection-hardening) (5575 stars) - This Ansible collection provides battle tested hardening for Linux, SSH, nginx, MySQL
 - [ansible-consul](https://github.com/ansible-collections/ansible-consul) (474 stars) - :satellite: Ansible role for Hashicorp Consul clusters
@@ -7,6 +7,6 @@
 - [ansible-role-unattended-upgrades](https://github.com/jnv/ansible-role-unattended-upgrades) (270 stars) - [DEPRECATED] Setup unattended-upgrades on Debian-based systems
 - [autobase](https://github.com/autobase-tech/autobase) (4467 stars) - Automated database platform for PostgreSQL® - Your own DBaaS.
 - [build](https://github.com/nodejs/build) (543 stars) - Better build and test infra for Node.
-- [kubespray](https://github.com/kubernetes-sigs/kubespray) (18907 stars) - Deploy a Production Ready Kubernetes Cluster
-- [netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (12872 stars) - Your favorite operating systems in one place.  A network-based bootable operating system installer based on iPXE.
+- [kubespray](https://github.com/kubernetes-sigs/kubespray) (18908 stars) - Deploy a Production Ready Kubernetes Cluster
+- [netboot.xyz](https://github.com/netbootxyz/netboot.xyz) (12874 stars) - Your favorite operating systems in one place.  A network-based bootable operating system installer based on iPXE.
 - [openstack-ansible-ops](https://github.com/openstack/openstack-ansible-ops) (72 stars) - Operations-related content for OpenStack-Ansible. Mirror of code maintained at opendev.org.

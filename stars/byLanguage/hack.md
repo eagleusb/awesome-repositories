@@ -1,2 +1,2 @@
-## Hack (1 repositories) 
+## Hack (1 repositories)
 - [fbctf](https://github.com/facebookarchive/fbctf) (6531 stars) - Platform to host Capture the Flag competitions

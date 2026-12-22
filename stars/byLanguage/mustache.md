@@ -1,4 +1,4 @@
-## Mustache (4 repositories) 
+## Mustache (4 repositories)
 - [argo-helm](https://github.com/argoproj/argo-helm) (2408 stars) - ArgoProj Helm Charts
 - [eks-charts](https://github.com/aws/eks-charts) (1313 stars) - Amazon EKS Helm chart repository
 - [helm-charts](https://github.com/kiali/helm-charts) (74 stars) - Helm Charts used to install Kiali resources.

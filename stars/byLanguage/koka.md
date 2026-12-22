@@ -1,2 +1,2 @@
-## Koka (1 repositories) 
+## Koka (1 repositories)
 - [koka](https://github.com/koka-lang/koka) (4170 stars) - Koka language compiler and interpreter

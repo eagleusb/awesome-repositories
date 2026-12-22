@@ -1,17 +1,17 @@
-## Shell (143 repositories) 
-- [A2A](https://github.com/a2aproject/A2A) (27042 stars) - Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.
-- [alexa-remote-control](https://github.com/thorsten-gehrig/alexa-remote-control) (464 stars) - control Amazon Alexa from command Line (set volume, select station from tunein or pandora) 
+## Shell (143 repositories)
+- [A2A](https://github.com/a2aproject/A2A) (27048 stars) - Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.
+- [alexa-remote-control](https://github.com/thorsten-gehrig/alexa-remote-control) (464 stars) - control Amazon Alexa from command Line (set volume, select station from tunein or pandora)
 - [android-31](https://github.com/docker-android-sdk/android-31) (28 stars) - Docker for Android SDK 31 with preinstalled build tools and emulator image
 - [ansible-completion](https://github.com/dysosmus/ansible-completion) (158 stars) - Basic bash completion for Ansible
 - [attu](https://github.com/zilliztech/attu) (3264 stars) - The Best GUI for Milvus
 - [aviary.sh](https://github.com/frameable/aviary.sh) (1308 stars) - Minimal distributed configuration management in bash
-- [Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps) (5993 stars) - An awesome & curated list of best LLMOps tools for developers
-- [awesome-neovim](https://github.com/rockerBOO/awesome-neovim) (21676 stars) - Collections of awesome neovim plugins.
+- [Awesome-LLMOps](https://github.com/tensorchord/Awesome-LLMOps) (5992 stars) - An awesome & curated list of best LLMOps tools for developers
+- [awesome-neovim](https://github.com/rockerBOO/awesome-neovim) (21675 stars) - Collections of awesome neovim plugins.
 - [awesome-pion](https://github.com/pion/awesome-pion) (947 stars) - A curated list of awesome things related to Pion
 - [aws-for-fluent-bit](https://github.com/aws/aws-for-fluent-bit) (523 stars) - The source of the amazon/aws-for-fluent-bit container image
 - [bash-it](https://github.com/Bash-it/bash-it) (15324 stars) - A community Bash framework.
 - [bash-my-aws](https://github.com/mbailey/bash-my-aws) (978 stars) - Bash-my-AWS provides simple but powerful CLI commands for managing AWS resources
-- [Bash-Snippets](https://github.com/alexanderepstein/Bash-Snippets) (9954 stars) - A collection of small bash scripts for heavy terminal users
+- [Bash-Snippets](https://github.com/alexanderepstein/Bash-Snippets) (9953 stars) - A collection of small bash scripts for heavy terminal users
 - [bashify](https://github.com/zombieleet/bashify) (104 stars) - few helper functions in bash ( especially string manipulation functions )
 - [bats](https://github.com/sstephenson/bats) (7092 stars) - Bash Automated Testing System
 - [bluefin](https://github.com/ublue-os/bluefin) (2661 stars) - The next generation Linux workstation, designed for reliability, performance, and sustainability.
@@ -22,9 +22,9 @@
 - [chimeraos](https://github.com/ChimeraOS/chimeraos) (2015 stars) - A Steam Big Picture based couch gaming OS
 - [claude-desktop-debian](https://github.com/aaddrick/claude-desktop-debian) (5576 stars) - Claude Desktop for Linux
 - [Clear-NDR-ISO](https://github.com/StamusNetworks/Clear-NDR-ISO) (1589 stars) - A Suricata based NDR distribution
-- [cnab-spec](https://github.com/cnabio/cnab-spec) (973 stars) - Cloud Native Application Bundle Specification
+- [cnab-spec](https://github.com/cnabio/cnab-spec) (974 stars) - Cloud Native Application Bundle Specification
 - [Command-line-text-processing](https://github.com/learnbyexample/Command-line-text-processing) (10181 stars) - :zap: From finding text to search and replace, from sorting to beautifying text and more :art:
-- [containers-roadmap](https://github.com/aws/containers-roadmap) (5353 stars) - This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EKS). 
+- [containers-roadmap](https://github.com/aws/containers-roadmap) (5353 stars) - This is the public roadmap for AWS container services (ECS, ECR, Fargate, and EKS).
 - [continuous-deployment-on-kubernetes](https://github.com/GoogleCloudPlatform/continuous-deployment-on-kubernetes) (1596 stars) - Get up and running with Jenkins on Google Kubernetes Engine
 - [crunchy-containers](https://github.com/CrunchyData/crunchy-containers) (1029 stars) - Containers for Managing PostgreSQL on Kubernetes by Crunchy Data
 - [cs-nginx-bouncer](https://github.com/crowdsecurity/cs-nginx-bouncer) (75 stars) - CrowdSec bouncer for Nginx
@@ -33,9 +33,9 @@
 - [docker-alpine](https://github.com/gliderlabs/docker-alpine) (5683 stars) - Alpine Linux Docker image. Win at minimalism!
 - [docker-bench-security](https://github.com/docker/docker-bench-security) (9722 stars) - The Docker Bench for Security is a script that checks for dozens of common best-practices around deploying Docker containers in production.
 - [docker-k8s-lab](https://github.com/xiaopeng163/docker-k8s-lab) (211 stars) - docker and kubernetes lab
-- [docs](https://github.com/knative/docs) (5125 stars) - User documentation for Knative components.
 - [docs](https://github.com/docker-library/docs) (5292 stars) - Documentation for Docker Official Images in docker-library
-- [ebashlib](https://github.com/eBay/ebashlib) (31 stars) -  A bash script battery which gathers several generic helper scripts for other repositories.
+- [docs](https://github.com/knative/docs) (5125 stars) - User documentation for Knative components.
+- [ebashlib](https://github.com/eBay/ebashlib) (31 stars) - A bash script battery which gathers several generic helper scripts for other repositories.
 - [ebs-automatic-nvme-mapping](https://github.com/oogali/ebs-automatic-nvme-mapping) (156 stars) - Automatic mapping of EBS volumes via NVMe block devices to standard block device paths
 - [eks-distro](https://github.com/aws/eks-distro) (1461 stars) - Amazon EKS Distro (EKS-D) is a Kubernetes distribution based on and used by Amazon Elastic Kubernetes Service (EKS) to create reliable and secure Kubernetes clusters.
 - [envoy-timeouts](https://github.com/chemicL/envoy-timeouts) (80 stars) - Demonstrating Envoy timeouts and their impact on service to service communication
@@ -43,29 +43,29 @@
 - [fallout-grub-theme](https://github.com/shvchk/fallout-grub-theme) (1092 stars) - Fallout GRUB theme
 - [gaianet-node](https://github.com/GaiaNet-AI/gaianet-node) (5005 stars) - Install, run and deploy your own decentralized AI agent service
 - [ghostty-ubuntu](https://github.com/mkasberg/ghostty-ubuntu) (1299 stars) - Ubuntu/Debian (.deb) packages for Ghostty
-- [git-extras](https://github.com/tj/git-extras) (18132 stars) - GIT utilities -- repo summary, repl, changelog population, author commit percentages and more
+- [git-extras](https://github.com/tj/git-extras) (18130 stars) - GIT utilities -- repo summary, repl, changelog population, author commit percentages and more
 - [git-secret](https://github.com/sobolevn/git-secret) (4065 stars) - :busts_in_silhouette: A bash-tool to store your private data inside a git repository.
-- [git-secrets](https://github.com/awslabs/git-secrets) (13470 stars) - Prevents you from committing secrets and credentials into git repositories
+- [git-secrets](https://github.com/awslabs/git-secrets) (13471 stars) - Prevents you from committing secrets and credentials into git repositories
 - [git-sync](https://github.com/kubernetes/git-sync) (2754 stars) - A sidecar app which clones a git repo and keeps it in sync with the upstream.
 - [gitflow](https://github.com/nvie/gitflow) (26739 stars) - Git extensions to provide high-level repository operations for Vincent Driessen's branching model.
 - [gitops-with-kustomize](https://github.com/swade1987/gitops-with-kustomize) (130 stars) - An example repo structure for GitOps with Kustomize
 - [glftpd](https://github.com/signor-/glftpd) (8 stars) - glftpd scripts
 - [glftpd-scripts](https://github.com/glftpd-scripts/glftpd-scripts) (16 stars) - Unknown
-- [Gogh](https://github.com/Gogh-Co/Gogh) (10390 stars) - Gogh is a collection of color schemes for various terminal emulators, including Gnome Terminal, Pantheon Terminal, Tilix, and XFCE4 Terminal also compatible with iTerm on macOS. (https://gogh-co.github.io/Gogh/)
+- [Gogh](https://github.com/Gogh-Co/Gogh) (10391 stars) - Gogh is a collection of color schemes for various terminal emulators, including Gnome Terminal, Pantheon Terminal, Tilix, and XFCE4 Terminal also compatible with iTerm on macOS. (https://gogh-co.github.io/Gogh/)
 - [gogo-release](https://github.com/arp242/gogo-release) (32 stars) - Build cross-platform binaries for Go
-- [Hack](https://github.com/source-foundry/Hack) (17419 stars) - A typeface designed for source code
+- [Hack](https://github.com/source-foundry/Hack) (17418 stars) - A typeface designed for source code
 - [haproxy-aws](https://github.com/jvehent/haproxy-aws) (279 stars) - Documentation on building a HTTPS stack in AWS with HAProxy
 - [haproxy-consul](https://github.com/CiscoCloud/haproxy-consul) (167 stars) - Dynamic haproxy configuration using consul
 - [harbian-audit](https://github.com/hardenedlinux/harbian-audit) (472 stars) - Hardened Debian GNU/Linux distro auditing
 - [helm-kubeval](https://github.com/instrumenta/helm-kubeval) (108 stars) - A Helm plugin for validating Charts against the Kubernetes schemas
-- [helm-secrets](https://github.com/jkroepke/helm-secrets) (2047 stars) - A helm plugin that help manage secrets with Git workflow and store them anywhere
+- [helm-secrets](https://github.com/jkroepke/helm-secrets) (2048 stars) - A helm plugin that help manage secrets with Git workflow and store them anywhere
 - [helm-tiller](https://github.com/rimusz/helm-tiller) (250 stars) - Helm v2 Tiller plugin aka Tillerless Helm
 - [hf-agents](https://github.com/huggingface/hf-agents) (450 stars) - HF CLI extension to run local coding agent powered by llmfit and llama.cpp
 - [historian](https://github.com/jcsalterego/historian) (552 stars) - Command-line utility for managing shell history in a SQLite database.
 - [hypertrace](https://github.com/hypertrace/hypertrace) (516 stars) - An open source distributed tracing & observability platform
-- [imapsync](https://github.com/imapsync/imapsync) (4234 stars) - Imapsync is an IMAP transfers tool. The purpose of imapsync is to migrate IMAP accounts or to backup IMAP accounts. IMAP is one of the three current standard protocols to access mailboxes, the two others are POP3 and HTTP with webmails, webmails are often tied to an IMAP server. Upstream website is 
+- [imapsync](https://github.com/imapsync/imapsync) (4235 stars) - Imapsync is an IMAP transfers tool. The purpose of imapsync is to migrate IMAP accounts or to backup IMAP accounts. IMAP is one of the three current standard protocols to access mailboxes, the two others are POP3 and HTTP with webmails, webmails are often tied to an IMAP server. Upstream website is
 - [jboss-autopwn](https://github.com/SpiderLabs/jboss-autopwn) (178 stars) - A JBoss script for obtaining remote shell access
-- [JetBrainsMono](https://github.com/JetBrains/JetBrainsMono) (13287 stars) - JetBrains Mono – the free and open-source typeface for developers
+- [JetBrainsMono](https://github.com/JetBrains/JetBrainsMono) (13292 stars) - JetBrains Mono – the free and open-source typeface for developers
 - [jsawk](https://github.com/micha/jsawk) (1378 stars) - Like awk, but for JSON.
 - [kiali-operator](https://github.com/kiali/kiali-operator) (92 stars) - Kiali operator that is used to install, manage, and update Kiali deployments.
 - [krumiru](https://github.com/efrecon/krumiru) (31 stars) - Fully isolated microVM-based self-hosted GitHub runners
@@ -77,7 +77,7 @@
 - [kubetail](https://github.com/johanhaleby/kubetail) (3482 stars) - Bash script to tail Kubernetes logs from multiple pods at the same time
 - [lambci](https://github.com/lambci/lambci) (3956 stars) - A continuous integration system built on AWS Lambda
 - [library](https://github.com/copyconstruct/library) (576 stars) - A collection of the papers, conference talks, articles, blog posts, interesting Twitter threads, HN/reddit comments on systems engineering
-- [linux-cachyos](https://github.com/CachyOS/linux-cachyos) (5085 stars) - Archlinux Kernel based on different schedulers and some other performance improvements.
+- [linux-cachyos](https://github.com/CachyOS/linux-cachyos) (5089 stars) - Archlinux Kernel based on different schedulers and some other performance improvements.
 - [linux-luks-tpm-boot](https://github.com/morbitzer/linux-luks-tpm-boot) (159 stars) - A guide for setting up LUKS boot with a key from TPM in Linux
 - [longhorn](https://github.com/longhorn/longhorn) (8117 stars) - Cloud-Native distributed storage built on and for Kubernetes
 - [miuni32](https://github.com/bigtunaIO/miuni32) (13 stars) - Unknown
@@ -86,25 +86,25 @@
 - [mullvad-tailscale](https://github.com/r3nor/mullvad-tailscale) (207 stars) - Use Mullvad VPN along with Tailscale and/or Zerotier
 - [multibinder](https://github.com/github/multibinder) (242 stars) - multibinder is a tiny ruby server that makes writing zero-downtime-reload services simpler.
 - [nabla-base-build](https://github.com/nabla-containers/nabla-base-build) (26 stars) - Building of Nabla base Docker images
-- [nginx-admins-handbook](https://github.com/trimstray/nginx-admins-handbook) (14350 stars) - How to improve NGINX performance, security, and other important things.
+- [nginx-admins-handbook](https://github.com/trimstray/nginx-admins-handbook) (14348 stars) - How to improve NGINX performance, security, and other important things.
 - [nono-packs](https://github.com/always-further/nono-packs) (25 stars) - Repository for always further maintained nono packages
 - [notes](https://github.com/8483/notes) (3375 stars) - Full-stack web development notes
-- [og-aws](https://github.com/open-guides/og-aws) (36453 stars) - 📙 Amazon Web Services — a practical guide
+- [og-aws](https://github.com/open-guides/og-aws) (36452 stars) - 📙 Amazon Web Services — a practical guide
 - [oh-my-fish](https://github.com/oh-my-fish/oh-my-fish) (11432 stars) - The Fish Shell Framework
-- [open-balena](https://github.com/balena-io/open-balena) (1289 stars) - Open source software to manage connected IoT devices at scale
+- [open-balena](https://github.com/balena-io/open-balena) (1290 stars) - Open source software to manage connected IoT devices at scale
 - [openshift-on-openstack](https://github.com/redhat-openstack/openshift-on-openstack) (136 stars) - A place to write templates, docs etc. for deploying OpenShift on OpenStack.
 - [orbstack](https://github.com/orbstack/orbstack) (9698 stars) - Fast, light, simple Docker containers & Linux machines
 - [os](https://github.com/wolfi-dev/os) (1328 stars) - Main package repository for production Wolfi images
-- [oss-fuzz](https://github.com/google/oss-fuzz) (13046 stars) - OSS-Fuzz - continuous fuzzing for open source software.
+- [oss-fuzz](https://github.com/google/oss-fuzz) (13047 stars) - OSS-Fuzz - continuous fuzzing for open source software.
 - [pagerduty-monit](https://github.com/pinterest/pagerduty-monit) (60 stars) - Wrapper scripts to integrate monit and PagerDuty.
-- [papers-we-love](https://github.com/papers-we-love/papers-we-love) (112606 stars) - Papers from the computer science community to read and discuss.
+- [papers-we-love](https://github.com/papers-we-love/papers-we-love) (112617 stars) - Papers from the computer science community to read and discuss.
 - [papirus-icon-theme](https://github.com/PapirusDevelopmentTeam/papirus-icon-theme) (8288 stars) - Pixel perfect icon theme for Linux
-- [pds](https://github.com/bluesky-social/pds) (2686 stars) - Bluesky PDS (Personal Data Server) container image, compose file, and documentation
-- [pi-hole](https://github.com/pi-hole/pi-hole) (62962 stars) - A black hole for Internet advertisements
-- [pigsty](https://github.com/pgsty/pigsty) (6013 stars) - Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!
+- [pds](https://github.com/bluesky-social/pds) (2687 stars) - Bluesky PDS (Personal Data Server) container image, compose file, and documentation
+- [pi-hole](https://github.com/pi-hole/pi-hole) (62966 stars) - A black hole for Internet advertisements
+- [pigsty](https://github.com/pgsty/pigsty) (6014 stars) - Enterprise-Grade OSS PostgreSQL Distribution with HA, PITR, IaC, Monitor, 13 kernel forks and 632 PG extensions. Best-of-breed products integrated as a platform. Self-host Postgres like a Pro!
 - [pre-commit-terraform](https://github.com/antonbabenko/pre-commit-terraform) (3799 stars) - pre-commit git hooks to take care of Terraform configurations 🇺🇦
 - [prom-aggregation-gateway](https://github.com/weaveworks/prom-aggregation-gateway) (329 stars) - An aggregating push gateway for Prometheus
-- [pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) (41696 stars) - 📖 A collection of pure bash alternatives to external processes.
+- [pure-bash-bible](https://github.com/dylanaraps/pure-bash-bible) (41694 stars) - 📖 A collection of pure bash alternatives to external processes.
 - [pussh](https://github.com/bearstech/pussh) (267 stars) - Parallel SSH, batch and command line oriented
 - [raspotify](https://github.com/dtcooper/raspotify) (5243 stars) - A Spotify Connect client that mostly Just Works™
 - [rolespec](https://github.com/nickjj/rolespec) (230 stars) - A test library for testing Ansible roles
@@ -115,16 +115,16 @@
 - [sierra-wireless-modems](https://github.com/danielewood/sierra-wireless-modems) (552 stars) - EM7565/EM7455/MC7455 - Modem Configuration
 - [sig-release](https://github.com/kubernetes/sig-release) (644 stars) - Repo for SIG release
 - [siji](https://github.com/stark/siji) (822 stars) - An iconic bitmap font based on Stlarch with additional glyphs.
-- [skills](https://github.com/cloudflare/skills) (3755 stars) - Skills for teaching agents how to build on Cloudflare.
-- [skills](https://github.com/mattpocock/skills) (354889 stars) - Skills for Real Engineers. Straight from my .agents directory.
+- [skills](https://github.com/cloudflare/skills) (3758 stars) - Skills for teaching agents how to build on Cloudflare.
+- [skills](https://github.com/mattpocock/skills) (355254 stars) - Skills for Real Engineers. Straight from my .agents directory.
 - [slacktee](https://github.com/coursehero/slacktee) (825 stars) - slacktee is a bash script that works like tee command. Instead of writing the standard input to files, slacktee posts it to Slack.
 - [spectre-meltdown-checker](https://github.com/speed47/spectre-meltdown-checker) (3957 stars) - Reptar, Downfall, Zenbleed, ZombieLoad, RIDL, Fallout, Foreshadow, Spectre, Meltdown vulnerability/mitigation checker for Linux & BSD
 - [squashible](https://github.com/antonym/squashible) (21 stars) - Cross-Platform Linux Live Image Builder
 - [steam-runtime](https://github.com/ValveSoftware/steam-runtime) (1491 stars) - A runtime environment for Steam applications
 - [super-linter](https://github.com/super-linter/super-linter) (10705 stars) - Combination of multiple linters to run as a GitHub Action or standalone
-- [superpowers](https://github.com/obra/superpowers) (341988 stars) - An agentic skills framework & software development methodology that works.
+- [superpowers](https://github.com/obra/superpowers) (342212 stars) - An agentic skills framework & software development methodology that works.
 - [suru-plus](https://github.com/suru-plus/suru-plus) (397 stars) - Suru++ 25 — A cyberpunk, elegant, futuristic and Papirus-like third-party icons theme
-- [sysbox](https://github.com/nestybox/sysbox) (4025 stars) - An open-source, next-generation "runc" that empowers rootless containers to run workloads such as Systemd, Docker, Kubernetes, just like VMs.
+- [sysbox](https://github.com/nestybox/sysbox) (4024 stars) - An open-source, next-generation "runc" that empowers rootless containers to run workloads such as Systemd, Docker, Kubernetes, just like VMs.
 - [TALA](https://github.com/terrastruct/TALA) (303 stars) - A diagram layout engine designed specifically for software architecture diagrams
 - [tar-multibackup](https://github.com/frdmn/tar-multibackup) (47 stars) - :floppy_disk: Bash script to backup and cycle tar archives
 - [terminals-are-sexy](https://github.com/k4m4/terminals-are-sexy) (13172 stars) - 💥 A curated list of Terminal frameworks, plugins & resources for CLI lovers.
@@ -132,13 +132,13 @@
 - [tobs](https://github.com/timescale/tobs) (575 stars) - tobs - The Observability Stack for Kubernetes. Easy install of a full observability stack into a k8s cluster with Helm charts.
 - [tpm2-luks](https://github.com/vchatterji/tpm2-luks) (43 stars) - This describes a method of transparent encryption using TPM2.0 and LUKS
 - [transcrypt](https://github.com/elasticdog/transcrypt) (1718 stars) - transparently encrypt files within a git repository
-- [try](https://github.com/binpash/try) (5519 stars) - Inspect, control, and manipulate a command's effects before modifying your live system.
+- [try](https://github.com/binpash/try) (5520 stars) - Inspect, control, and manipulate a command's effects before modifying your live system.
 - [update-systemd-resolved](https://github.com/jonathanio/update-systemd-resolved) (808 stars) - Helper script for OpenVPN to directly update the DNS settings of a link through systemd-resolved via DBus.
 - [usernetes](https://github.com/rootless-containers/usernetes) (998 stars) - Kubernetes without the root privileges
 - [uusec-waf](https://github.com/Safe3/uusec-waf) (1726 stars) - Industry-leading free, high-performance, AI and semantic technology Web Application Firewall and API Security Gateway (WAAP) - UUSEC WAF.
 - [vagrant-bash-completion](https://github.com/brbsix/vagrant-bash-completion) (43 stars) - Bash autocomplete for Vagrant
 - [vault-helm](https://github.com/hashicorp/vault-helm) (1264 stars) - Helm chart to install Vault and other associated components.
 - [voyager](https://github.com/voyagermesh/voyager) (1351 stars) - 🚀 Secure L7/L4 (HAProxy) Ingress Controller for Kubernetes
-- [vscodium](https://github.com/VSCodium/vscodium) (34585 stars) - binary releases of VS Code without MS branding/telemetry/licensing
+- [vscodium](https://github.com/VSCodium/vscodium) (34589 stars) - binary releases of VS Code without MS branding/telemetry/licensing
 - [weffe](https://github.com/intermezzio/weffe) (132 stars) - Add effects to a webcam in Linux for Zoom, Webex, or other calls, or stream a video to a webcam, including blurred background
 - [wks-quickstart-firekube](https://github.com/weaveworks/wks-quickstart-firekube) (341 stars) - Example configuration to create Kubernetes clusters powered by ignite and gitops
