@@ -10,8 +10,8 @@ Using GitHub Actions.
 - Use GitHub Actions for CI/CD
 - Keep workflows in `.github/workflows/`
 - Use `actions/checkout@v6` version >=6 for checking out code
-- Use `actions/setup-go@v6` version >=6 for setting up Go
-- Use `planetscale/ghcommit-action@v0.2.20` version >=0.2.20 for committing changes
+- Use `actions/setup-go@v7` version >=6 for setting up Go
+- Use Git to commit generated changes under `README.md` and `stars/byLanguage/` in the publish job
 
 ### Build
 ```bash
@@ -37,7 +37,7 @@ go run main.go -username <github-username> -page-size 100 -limit 1000
 
 ### Test
 ```bash
-# Run all tests (no tests exist yet, but add tests as needed)
+# Run all tests
 go test ./...
 
 # Run tests with coverage
@@ -47,7 +47,7 @@ go test -cover ./...
 go test -race ./...
 
 # Run a single test file
-go test -v ./github -run TestFunctionName
+go test -v ./internal/github -run TestList
 
 # Run a specific test
 go test -v ./... -run ^TestSpecificFunction$
@@ -62,7 +62,7 @@ go fmt ./...
 go vet ./...
 
 # Install and run golangci-lint if desired
-go install github.com/golangci/golangci-lint/cmd/golangci-lint@latest
+go install github.com/golangci/golangci-lint/v2/cmd/golangci-lint@latest
 golangci-lint run
 ```
 
@@ -83,7 +83,7 @@ go mod verify
 ### Imports
 - Use standard library imports first, then third-party packages
 - Group imports into three blocks with blank lines between them
-- Use short package aliases where appropriate (e.g., `u "github.com/eagleusb/awesome-repositories/utils"`)
+- Use short package aliases where appropriate
 - Keep imports sorted alphabetically within each group
 
 Example:
@@ -96,11 +96,11 @@ import (
     "path/filepath"
     "time"
 
-    "github.com/google/go-github/v83/github"
+    "github.com/google/go-github/v93/github"
 )
 
 import (
-    u "github.com/eagleusb/awesome-repositories/utils"
+    "github.com/eagleusb/awesome-repositories/internal/stars"
 )
 ```
 
@@ -219,7 +219,7 @@ defer writer.Flush()
 
 ### Slices and Maps
 - Use `make()` for slices and maps when size is known
-- Use `slices.SortFunc` for custom sorting (Go 1.25+)
+- Use `slices.SortFunc` for custom sorting
 - Initialize maps in constructors
 - Check for nil before dereferencing
 
@@ -239,8 +239,9 @@ slices.SortFunc(sortedRepos, func(a, b *githubRepo) int {
 
 ### Package Structure
 - `main.go`: Application entry point and CLI flags
-- `github/`: GitHub API client and data handling
-- `utils/`: Utility functions (string sanitization, directory operations)
+- `internal/github/`: API client, cache and pagination
+- `internal/stars/`: repository model, grouping and ranking
+- `internal/markdown/`: README, language pages and file names
 - Keep packages focused and cohesive
 
 ### Environment Variables
@@ -286,5 +287,5 @@ var (
 - Keep comments concise and accurate
 
 ## Notes for AI Agents
-- This is a Go 1.25+ project
+- This is a Go 1.27.5+ project
 - The application fetches starred repositories and classifies them by language

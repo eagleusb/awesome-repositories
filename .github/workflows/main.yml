@@ -10,34 +10,59 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build-starred:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     steps:
-    - name: Checkout repository
-      uses: actions/checkout@v6
-      with:
-        token: ${{ secrets.GITHUB_TOKEN }}
+      - &checkout
+        uses: actions/checkout@v6.1.0
+        with:
+          persist-credentials: false
 
-    - name: Set up Go
-      uses: actions/setup-go@v6
-      with:
-        go-version: '1.25'
+      - &setup-go
+        uses: actions/setup-go@v7.1.0
+        with:
+          go-version-file: go.mod
 
-    - name: Fetch starred repositories
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      run: go run . --username eagleusb --limit 8000
+      - name: Check Go code
+        run: |
+          go vet ./...
+          go test -race ./...
 
-    - name: Commit changes
-      uses: planetscale/ghcommit-action@v0.2.20
-      with:
-        commit_message: "chore(ci): update starred repositories"
-        repo: ${{ github.repository }}
-        branch: "master"
-        empty: false
-        file_pattern: 'README.md stars/'
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  publish:
+    needs: build-starred
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-slim
+    permissions:
+      contents: write
+    steps:
+      - *checkout
+      - *setup-go
+
+      - name: Regenerate starred repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # Retire obsolete generated pages in the disposable checkout only.
+          for page in stars/byLanguage/*.md; do
+            if [[ -f "$page" ]] && head -n 1 "$page" | grep -Eq '^## .+ [(][0-9]+ repositories[)] *$'; then
+              mv "$page" "$RUNNER_TEMP/"
+            fi
+          done
+          go run . --username eagleusb --limit 0
+
+      - name: Commit and push generated pages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A -- README.md stars/byLanguage/
+          if git diff --cached --quiet; then
+            echo "No generated changes to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(ci): update starred repositories"
+          git -c 'credential.https://github.com.helper=!gh auth git-credential' push origin HEAD:master
