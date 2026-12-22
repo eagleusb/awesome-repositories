@@ -65,3 +65,43 @@ func TestListRejectsPartialResults(t *testing.T) {
 		t.Fatalf("expected fetch failure, got %v, %v", repos, err)
 	}
 }
+
+func TestListFollowsNextWithoutLast(t *testing.T) {
+	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		switch r.URL.Query().Get("page") {
+		case "1":
+			w.Header().Set("Link", `<https://api.github.com/users/demo/starred?page=2>; rel="next"`)
+			fmt.Fprint(w, `[{"repo":{"private":true}},{"repo":{"visibility":"internal"}}]`)
+		case "2":
+			fmt.Fprint(w, `[{"repo":{"name":"public","visibility":"public"}}]`)
+		default:
+			http.Error(w, "bad page", 400)
+		}
+	}))
+	defer server.Close()
+	client, err := github.NewClient(github.WithURLs(&server.URL, nil))
+	if err != nil {
+		t.Fatal(err)
+	}
+	repos, err := list(t.Context(), client, Options{Username: "demo", PageSize: 2, Workers: 1})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(repos) != 1 || repos[0].Name != "public" {
+		t.Fatalf("unexpected public repositories: %v", repos)
+	}
+}
+
+func TestListRejectsMissingRepository(t *testing.T) {
+	server := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		fmt.Fprint(w, `[{"repo":null}]`)
+	}))
+	defer server.Close()
+	client, err := github.NewClient(github.WithURLs(&server.URL, nil))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if _, err := list(t.Context(), client, Options{Username: "demo", PageSize: 1, Workers: 1}); err == nil {
+		t.Fatal("accepted a missing repository")
+	}
+}

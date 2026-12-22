@@ -30,3 +30,12 @@ func TestClassify(t *testing.T) {
 		t.Fatal("missing timestamp included")
 	}
 }
+
+func TestOverlappingPagesAndLanguageAliases(t *testing.T) {
+	first := Repository{Language: "Vim Script", URL: "https://github.com/a/editor", UpdatedAt: time.Unix(1, 0)}
+	second := Repository{Language: "Vim script", URL: "https://github.com/b/editor", UpdatedAt: time.Unix(2, 0)}
+	c := Classify([]Repository{first, first, second})
+	if c.Total != 2 || len(c.ByLanguage["Vim Script"]) != 2 || len(c.Recent) != 2 {
+		t.Fatalf("unexpected catalog: %+v", c)
+	}
+}

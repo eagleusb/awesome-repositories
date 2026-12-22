@@ -28,8 +28,20 @@ type Catalog struct {
 
 // Classify groups repositories and selects the five most recently updated.
 func Classify(repos []Repository) Catalog {
-	c := Catalog{ByLanguage: make(map[string][]Repository), Total: len(repos)}
+	c := Catalog{ByLanguage: make(map[string][]Repository)}
+	// New stars can shift page boundaries while requests are in flight.
+	seen := make(map[string]bool, len(repos))
 	for _, r := range repos {
+		if r.URL != "" {
+			if seen[r.URL] {
+				continue
+			}
+			seen[r.URL] = true
+		}
+		c.Total++
+		if strings.EqualFold(r.Language, "Vim Script") {
+			r.Language = "Vim Script"
+		}
 		r.Language = cmp.Or(r.Language, "Unknown")
 		r.Description = cmp.Or(r.Description, "Unknown")
 		r.FullName = cmp.Or(r.FullName, r.Name)

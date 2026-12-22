@@ -2,11 +2,11 @@
 
 ## Recently Updated Repositories
 
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) (201100 stars) — updated 2026-12-22 11:39:32 UTC
-- [alam00000/bentopdf](https://github.com/alam00000/bentopdf) (16790 stars) — updated 2026-12-22 11:39:24 UTC
-- [stablyai/orca](https://github.com/stablyai/orca) (203810 stars) — updated 2026-12-22 11:39:22 UTC
-- [earendil-works/pi](https://github.com/earendil-works/pi) (128277 stars) — updated 2026-12-22 11:39:20 UTC
-- [obra/superpowers](https://github.com/obra/superpowers) (342095 stars) — updated 2026-12-22 11:39:19 UTC
+- [neovim/neovim](https://github.com/neovim/neovim) (104540 stars) — updated 2026-12-22 14:08:30 UTC
+- [flutter/flutter](https://github.com/flutter/flutter) (181769 stars) — updated 2026-12-22 14:08:24 UTC
+- [pi-hole/pi-hole](https://github.com/pi-hole/pi-hole) (62965 stars) — updated 2026-12-22 14:08:24 UTC
+- [microsoft/playwright](https://github.com/microsoft/playwright) (103134 stars) — updated 2026-12-22 14:08:23 UTC
+- [outline/outline](https://github.com/outline/outline) (41656 stars) — updated 2026-12-22 14:08:21 UTC
 
 ## Top 5 Languages
 - [Go](stars/byLanguage/go.md) (2277 repositories, 34.75%)
@@ -110,8 +110,7 @@
 - [Unknown](stars/byLanguage/unknown.md) (283 repositories, 4.32%)
 - [V](stars/byLanguage/v.md) (5 repositories, 0.08%)
 - [Vala](stars/byLanguage/vala.md) (1 repositories, 0.02%)
-- [Vim Script](stars/byLanguage/vimscript.md) (4 repositories, 0.06%)
-- [Vim script](stars/byLanguage/vimscript-2.md) (1 repositories, 0.02%)
+- [Vim Script](stars/byLanguage/vimscript.md) (5 repositories, 0.08%)
 - [Visual Basic .NET](stars/byLanguage/visualbasicnet.md) (1 repositories, 0.02%)
 - [Vue](stars/byLanguage/vue.md) (14 repositories, 0.21%)
 - [WebAssembly](stars/byLanguage/webassembly.md) (1 repositories, 0.02%)

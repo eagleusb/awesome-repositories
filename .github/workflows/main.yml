@@ -10,40 +10,62 @@ on:
   workflow_dispatch: {}
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   build-starred:
     runs-on: ubuntu-latest
     steps:
-    - name: Checkout repository
-      uses: actions/checkout@v6
-      with:
-        token: ${{ secrets.GITHUB_TOKEN }}
+      - &checkout
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
 
-    - name: Set up Go
-      uses: actions/setup-go@v7
-      with:
-        go-version-file: go.mod
+      - &setup-go
+        uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
 
-    - name: Check Go code
-      run: |
-        go vet ./...
-        go test -race ./...
+      - name: Check Go code
+        run: |
+          go vet ./...
+          go test -race ./...
 
-    - name: Fetch starred repositories
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      run: go run . --username eagleusb --limit 8000
+      - name: Preview starred repositories
+        if: github.event_name == 'pull_request' || github.ref != 'refs/heads/master'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: &render |
+          # Retire obsolete generated pages in the disposable checkout only.
+          for page in stars/byLanguage/*.md; do
+            if [[ -f "$page" ]] && head -n 1 "$page" | grep -Eq '^## .+ [(][0-9]+ repositories[)] *$'; then
+              mv "$page" "$RUNNER_TEMP/"
+            fi
+          done
+          go run . --username eagleusb --limit 0
 
-    - name: Commit changes
-      if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
-      uses: planetscale/ghcommit-action@v0.2.20
-      with:
-        commit_message: "chore(ci): update starred repositories"
-        repo: ${{ github.repository }}
-        branch: "master"
-        empty: false
-        file_pattern: 'README.md stars/'
-      env:
-        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+  publish:
+    needs: build-starred
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - *checkout
+      - *setup-go
+
+      - name: Regenerate starred repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: *render
+
+      - name: Commit changes
+        uses: planetscale/ghcommit-action@v0.2.20
+        with:
+          commit_message: "chore(ci): update starred repositories"
+          repo: ${{ github.repository }}
+          branch: "master"
+          empty: false
+          file_pattern: 'README.md stars/byLanguage/'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

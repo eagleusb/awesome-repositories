@@ -15,7 +15,7 @@ func TestWrite(t *testing.T) {
 	repos := []stars.Repository{
 		{Name: "example", FullName: "org/example", URL: "https://github.com/org/example", Language: "C++", Stars: 7, UpdatedAt: time.Date(2026, 1, 1, 1, 0, 0, 0, time.FixedZone("east", 7200))},
 		{Name: "one", Language: "C"}, {Name: "two", Language: "C#"},
-		{Name: "three", Language: "Vim Script"}, {Name: "four", Language: "Vim script"},
+		{Name: "three", Language: "Foo Bar"}, {Name: "four", Language: "Foo-Bar"},
 	}
 	if err := Write(root, stars.Classify(repos)); err != nil {
 		t.Fatal(err)
@@ -33,7 +33,7 @@ func TestWrite(t *testing.T) {
 			t.Errorf("missing %q in %s", want, index)
 		}
 	}
-	for i, file := range []string{"cplusplus", "c", "csharp", "vimscript", "vimscript-2"} {
+	for i, file := range []string{"cplusplus", "c", "csharp", "foobar", "foobar-2"} {
 		path := directory + "/" + file + ".md"
 		if !strings.Contains(index, "["+repos[i].Language+"]("+path+")") || !strings.Contains(read(path), "["+repos[i].Name+"]") {
 			t.Errorf("incorrect page %s", path)
