@@ -31,19 +31,6 @@ jobs:
           go vet ./...
           go test -race ./...
 
-      - name: Preview starred repositories
-        if: github.event_name == 'pull_request' || github.ref != 'refs/heads/master'
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: &render |
-          # Retire obsolete generated pages in the disposable checkout only.
-          for page in stars/byLanguage/*.md; do
-            if [[ -f "$page" ]] && head -n 1 "$page" | grep -Eq '^## .+ [(][0-9]+ repositories[)] *$'; then
-              mv "$page" "$RUNNER_TEMP/"
-            fi
-          done
-          go run . --username eagleusb --limit 0
-
   publish:
     needs: build-starred
     if: github.event_name != 'pull_request' && github.ref == 'refs/heads/master'
@@ -57,7 +44,14 @@ jobs:
       - name: Regenerate starred repositories
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: *render
+        run: |
+          # Retire obsolete generated pages in the disposable checkout only.
+          for page in stars/byLanguage/*.md; do
+            if [[ -f "$page" ]] && head -n 1 "$page" | grep -Eq '^## .+ [(][0-9]+ repositories[)] *$'; then
+              mv "$page" "$RUNNER_TEMP/"
+            fi
+          done
+          go run . --username eagleusb --limit 0
 
       - name: Commit changes
         uses: planetscale/ghcommit-action@v0.2.20

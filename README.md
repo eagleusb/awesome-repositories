@@ -1,6 +1,6 @@
 # awesome-repositories
 
-## Recently Updated Repositories
+## Last 5 Repositories
 
 - [neovim/neovim](https://github.com/neovim/neovim) (104540 stars) — updated 2026-12-22 14:08:30 UTC
 - [flutter/flutter](https://github.com/flutter/flutter) (181769 stars) — updated 2026-12-22 14:08:24 UTC

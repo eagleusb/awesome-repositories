@@ -28,7 +28,7 @@ func TestWrite(t *testing.T) {
 		return string(data)
 	}
 	index := read("README.md")
-	for _, want := range []string{"## Recently Updated Repositories", "[org/example](https://github.com/org/example) (7 stars) — updated 2025-12-31 23:00:00 UTC", "## Top 5 Languages", "## All Languages", "20.00%"} {
+	for _, want := range []string{"## Last 5 Repositories", "[org/example](https://github.com/org/example) (7 stars) — updated 2025-12-31 23:00:00 UTC", "## Top 5 Languages", "## All Languages", "20.00%"} {
 		if !strings.Contains(index, want) {
 			t.Errorf("missing %q in %s", want, index)
 		}

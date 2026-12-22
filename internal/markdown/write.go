@@ -39,7 +39,7 @@ func index(c stars.Catalog, langs []language) []byte {
 	var out bytes.Buffer
 	out.WriteString("# awesome-repositories\n")
 	if len(c.Recent) > 0 {
-		out.WriteString("\n## Recently Updated Repositories\n\n")
+		out.WriteString("\n## Last 5 Repositories\n\n")
 		for _, r := range c.Recent {
 			fmt.Fprintf(&out, "- [%s](%s) (%d stars) — updated %s UTC\n", r.FullName, r.URL, r.Stars, r.UpdatedAt.UTC().Format(time.DateTime))
 		}
