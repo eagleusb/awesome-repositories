@@ -1,5 +1,13 @@
 # awesome-repositories
 
+## Recently Updated Repositories
+
+- [avelino/awesome-go](https://github.com/avelino/awesome-go) (201100 stars) — updated 2026-12-22 11:39:32 UTC
+- [alam00000/bentopdf](https://github.com/alam00000/bentopdf) (16790 stars) — updated 2026-12-22 11:39:24 UTC
+- [stablyai/orca](https://github.com/stablyai/orca) (203810 stars) — updated 2026-12-22 11:39:22 UTC
+- [earendil-works/pi](https://github.com/earendil-works/pi) (128277 stars) — updated 2026-12-22 11:39:20 UTC
+- [obra/superpowers](https://github.com/obra/superpowers) (342095 stars) — updated 2026-12-22 11:39:19 UTC
+
 ## Top 5 Languages
 - [Go](stars/byLanguage/go.md) (2277 repositories, 34.75%)
 - [Python](stars/byLanguage/python.md) (902 repositories, 13.77%)
@@ -15,8 +23,8 @@
 - [Bikeshed](stars/byLanguage/bikeshed.md) (1 repositories, 0.02%)
 - [BitBake](stars/byLanguage/bitbake.md) (1 repositories, 0.02%)
 - [C](stars/byLanguage/c.md) (359 repositories, 5.48%)
-- [C#](stars/byLanguage/c.md) (28 repositories, 0.43%)
-- [C++](stars/byLanguage/c.md) (234 repositories, 3.57%)
+- [C#](stars/byLanguage/csharp.md) (28 repositories, 0.43%)
+- [C++](stars/byLanguage/cplusplus.md) (234 repositories, 3.57%)
 - [Clojure](stars/byLanguage/clojure.md) (8 repositories, 0.12%)
 - [CodeQL](stars/byLanguage/codeql.md) (1 repositories, 0.02%)
 - [CoffeeScript](stars/byLanguage/coffeescript.md) (2 repositories, 0.03%)
@@ -102,8 +110,8 @@
 - [Unknown](stars/byLanguage/unknown.md) (283 repositories, 4.32%)
 - [V](stars/byLanguage/v.md) (5 repositories, 0.08%)
 - [Vala](stars/byLanguage/vala.md) (1 repositories, 0.02%)
-- [Vim script](stars/byLanguage/vimscript.md) (1 repositories, 0.02%)
 - [Vim Script](stars/byLanguage/vimscript.md) (4 repositories, 0.06%)
+- [Vim script](stars/byLanguage/vimscript-2.md) (1 repositories, 0.02%)
 - [Visual Basic .NET](stars/byLanguage/visualbasicnet.md) (1 repositories, 0.02%)
 - [Vue](stars/byLanguage/vue.md) (14 repositories, 0.21%)
 - [WebAssembly](stars/byLanguage/webassembly.md) (1 repositories, 0.02%)

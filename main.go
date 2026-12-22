@@ -1,52 +1,41 @@
 package main
 
 import (
+	"context"
 	"flag"
 	"fmt"
+	"log"
+	"os"
+	"time"
 
-	"github.com/eagleusb/awesome-repositories/github"
+	"github.com/eagleusb/awesome-repositories/internal/github"
+	"github.com/eagleusb/awesome-repositories/internal/markdown"
+	"github.com/eagleusb/awesome-repositories/internal/stars"
 )
-
-var (
-	version  = "dev"
-	help     = flag.Bool("help", false, "show help")
-	username = flag.String("username", "", "GitHub username")
-	page     = flag.Int("page-size", 100, "number of repositories to fetch per page")
-	limit    = flag.Int("limit", 1000, "maximum number of repositories to fetch")
-	workers  = flag.Int("workers", 15, "number of concurrent workers for fetching repositories")
-)
-
-func init() {}
 
 func main() {
+	var opts github.Options
+	flag.StringVar(&opts.Username, "username", "", "GitHub username")
+	flag.IntVar(&opts.PageSize, "page-size", 100, "repositories per page (1-100)")
+	flag.IntVar(&opts.Limit, "limit", 1000, "maximum repositories to fetch (0 for all)")
+	flag.IntVar(&opts.Workers, "workers", 15, "concurrent page requests")
 	flag.Parse()
-
-	if *help || *username == "" {
+	if opts.Username == "" || opts.PageSize < 1 || opts.PageSize > 100 || opts.Workers < 1 || opts.Limit < 0 {
 		flag.Usage()
-		return
+		os.Exit(2)
 	}
+	if err := run(opts); err != nil {
+		log.Fatal(err)
+	}
+}
 
-	fmt.Printf("Connecting to github as %s\n", *username)
-	githubClient, err := github.NewGitHubClient()
+func run(opts github.Options) error {
+	ctx, cancel := context.WithTimeout(context.Background(), 5*time.Minute)
+	defer cancel()
+	repos, err := github.Fetch(ctx, os.Getenv("GITHUB_TOKEN"), opts)
 	if err != nil {
-		fmt.Printf("Error creating gh client: %v\n", err)
-		return
+		return fmt.Errorf("fetch starred repositories: %w", err)
 	}
-
-	repos, err := githubClient.GetStarredRepos(*username, *limit, *page, *workers)
-	if err != nil {
-		fmt.Printf("Error fetching starred repositories with %v\n", err)
-	}
-
-	err = repos.ClassifyRepos().WriteIndex()
-	if err != nil {
-		fmt.Printf("Error writing index: %v\n", err)
-		return
-	}
-
-	err = repos.WriteRepos()
-	if err != nil {
-		fmt.Printf("Error writing repositories: %v\n", err)
-		return
-	}
+	fmt.Printf("Fetched %d repositories\n", len(repos))
+	return markdown.Write(".", stars.Classify(repos))
 }

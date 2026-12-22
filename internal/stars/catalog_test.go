@@ -1,0 +1,32 @@
+package stars
+
+import (
+	"slices"
+	"testing"
+	"time"
+)
+
+func TestClassify(t *testing.T) {
+	var repos []Repository
+	for i, name := range []string{"old", "b", "a", "third", "second", "first", "missing"} {
+		r := Repository{Name: name}
+		if i != 6 {
+			r.UpdatedAt = time.Unix([]int64{1, 2, 2, 3, 4, 5}[i], 0)
+		}
+		repos = append(repos, r)
+	}
+	c := Classify(repos)
+	var got []string
+	for _, r := range c.Recent {
+		got = append(got, r.Name)
+	}
+	if !slices.Equal(got, []string{"first", "second", "third", "a", "b"}) {
+		t.Fatalf("recent = %v", got)
+	}
+	if len(c.ByLanguage["Unknown"]) != 7 || repos[0].Name != "old" {
+		t.Fatal("classification lost or reordered input")
+	}
+	if len(Classify(repos[5:]).Recent) != 1 {
+		t.Fatal("missing timestamp included")
+	}
+}
