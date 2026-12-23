@@ -1,9 +1,9 @@
 ## Zig (16 repositories)
 - [boo](https://github.com/coder/boo) (798 stars) - A GNU screen style terminal multiplexer built on libghostty.
-- [browser](https://github.com/lightpanda-io/browser) (43661 stars) - Lightpanda: the headless browser designed for AI and automation
+- [browser](https://github.com/lightpanda-io/browser) (43727 stars) - Lightpanda: the headless browser designed for AI and automation
 - [cyber](https://github.com/fubark/cyber) (1525 stars) - Fast and concurrent scripting.
-- [fx](https://github.com/vercel-labs/fx) (4405 stars) - Unix like coding agent
-- [ghostty](https://github.com/ghostty-org/ghostty) (65389 stars) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
+- [fx](https://github.com/vercel-labs/fx) (4406 stars) - Unix like coding agent
+- [ghostty](https://github.com/ghostty-org/ghostty) (65407 stars) - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
 - [hys](https://github.com/paulilaaso/hys) (277 stars) - Terminal RSS Reader for Digital Minimalists — Tool for Escaping the Doomscroll
 - [ly](https://github.com/fairyglade/ly) (7723 stars) - A lightweight TUI (ncurses-like) display manager for Linux and BSD (mirror of https://codeberg.org/fairyglade/ly).
 - [meshguard](https://github.com/igorls/meshguard) (23 stars) - Decentralized, serverless, WireGuard®-compatible mesh VPN daemon.

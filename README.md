@@ -2,17 +2,17 @@
 
 ## Last 5 Repositories
 
-- [awesome-selfhosted/awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (348732 stars) — updated 2026-12-22 16:19:22 UTC
-- [sindresorhus/awesome](https://github.com/sindresorhus/awesome) (556775 stars) — updated 2026-12-22 16:19:20 UTC
-- [signalapp/Signal-Desktop](https://github.com/signalapp/Signal-Desktop) (16851 stars) — updated 2026-12-22 16:19:17 UTC
-- [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) (103731 stars) — updated 2026-12-22 16:19:15 UTC
-- [moonlight-stream/moonlight-qt](https://github.com/moonlight-stream/moonlight-qt) (20389 stars) — updated 2026-12-22 16:19:14 UTC
+- [anthropics/rattle](https://github.com/anthropics/rattle) (31785 stars) — updated 2026-12-23 06:42:00 UTC
+- [jellyfin/jellyfin](https://github.com/jellyfin/jellyfin) (60816 stars) — updated 2026-12-23 06:42:00 UTC
+- [morluto/rea](https://github.com/morluto/rea) (508179 stars) — updated 2026-12-23 06:41:59 UTC
+- [microsoft/AI-For-Beginners](https://github.com/microsoft/AI-For-Beginners) (72159 stars) — updated 2026-12-23 06:41:58 UTC
+- [nilbuild/developer-roadmap](https://github.com/nilbuild/developer-roadmap) (374409 stars) — updated 2026-12-23 06:41:58 UTC
 
 ## Top 5 Languages
-- [Go](stars/byLanguage/go.md) (2277 repositories, 34.75%)
-- [Python](stars/byLanguage/python.md) (902 repositories, 13.77%)
-- [TypeScript](stars/byLanguage/typescript.md) (587 repositories, 8.96%)
-- [Rust](stars/byLanguage/rust.md) (563 repositories, 8.59%)
+- [Go](stars/byLanguage/go.md) (2277 repositories, 34.74%)
+- [Python](stars/byLanguage/python.md) (902 repositories, 13.76%)
+- [TypeScript](stars/byLanguage/typescript.md) (588 repositories, 8.97%)
+- [Rust](stars/byLanguage/rust.md) (565 repositories, 8.62%)
 - [JavaScript](stars/byLanguage/javascript.md) (428 repositories, 6.53%)
 
 ## All Languages
@@ -22,7 +22,7 @@
 - [Batchfile](stars/byLanguage/batchfile.md) (2 repositories, 0.03%)
 - [Bikeshed](stars/byLanguage/bikeshed.md) (1 repositories, 0.02%)
 - [BitBake](stars/byLanguage/bitbake.md) (1 repositories, 0.02%)
-- [C](stars/byLanguage/c.md) (359 repositories, 5.48%)
+- [C](stars/byLanguage/c.md) (361 repositories, 5.51%)
 - [C#](stars/byLanguage/csharp.md) (28 repositories, 0.43%)
 - [C++](stars/byLanguage/cplusplus.md) (234 repositories, 3.57%)
 - [Clojure](stars/byLanguage/clojure.md) (8 repositories, 0.12%)
@@ -47,7 +47,7 @@
 - [G-code](stars/byLanguage/gcode.md) (1 repositories, 0.02%)
 - [GDScript](stars/byLanguage/gdscript.md) (1 repositories, 0.02%)
 - [GLSL](stars/byLanguage/glsl.md) (1 repositories, 0.02%)
-- [Go](stars/byLanguage/go.md) (2277 repositories, 34.75%)
+- [Go](stars/byLanguage/go.md) (2277 repositories, 34.74%)
 - [Go Template](stars/byLanguage/gotemplate.md) (4 repositories, 0.06%)
 - [Groovy](stars/byLanguage/groovy.md) (2 repositories, 0.03%)
 - [Hack](stars/byLanguage/hack.md) (1 repositories, 0.02%)
@@ -57,7 +57,7 @@
 - [HLSL](stars/byLanguage/hlsl.md) (3 repositories, 0.05%)
 - [HolyC](stars/byLanguage/holyc.md) (1 repositories, 0.02%)
 - [HTML](stars/byLanguage/html.md) (66 repositories, 1.01%)
-- [Java](stars/byLanguage/java.md) (88 repositories, 1.34%)
+- [Java](stars/byLanguage/java.md) (87 repositories, 1.33%)
 - [JavaScript](stars/byLanguage/javascript.md) (428 repositories, 6.53%)
 - [Jinja](stars/byLanguage/jinja.md) (11 repositories, 0.17%)
 - [Jsonnet](stars/byLanguage/jsonnet.md) (7 repositories, 0.11%)
@@ -76,7 +76,7 @@
 - [Nim](stars/byLanguage/nim.md) (2 repositories, 0.03%)
 - [Nix](stars/byLanguage/nix.md) (8 repositories, 0.12%)
 - [Nushell](stars/byLanguage/nushell.md) (2 repositories, 0.03%)
-- [Objective-C](stars/byLanguage/objectivec.md) (5 repositories, 0.08%)
+- [Objective-C](stars/byLanguage/objectivec.md) (4 repositories, 0.06%)
 - [OCaml](stars/byLanguage/ocaml.md) (9 repositories, 0.14%)
 - [Odin](stars/byLanguage/odin.md) (1 repositories, 0.02%)
 - [Open Policy Agent](stars/byLanguage/openpolicyagent.md) (3 repositories, 0.05%)
@@ -88,14 +88,14 @@
 - [PostScript](stars/byLanguage/postscript.md) (1 repositories, 0.02%)
 - [PowerShell](stars/byLanguage/powershell.md) (7 repositories, 0.11%)
 - [Prolog](stars/byLanguage/prolog.md) (1 repositories, 0.02%)
-- [Python](stars/byLanguage/python.md) (902 repositories, 13.77%)
+- [Python](stars/byLanguage/python.md) (902 repositories, 13.76%)
 - [QML](stars/byLanguage/qml.md) (1 repositories, 0.02%)
 - [R](stars/byLanguage/r.md) (2 repositories, 0.03%)
 - [Reason](stars/byLanguage/reason.md) (2 repositories, 0.03%)
 - [RobotFramework](stars/byLanguage/robotframework.md) (1 repositories, 0.02%)
 - [Roff](stars/byLanguage/roff.md) (3 repositories, 0.05%)
 - [Ruby](stars/byLanguage/ruby.md) (80 repositories, 1.22%)
-- [Rust](stars/byLanguage/rust.md) (563 repositories, 8.59%)
+- [Rust](stars/byLanguage/rust.md) (565 repositories, 8.62%)
 - [Scala](stars/byLanguage/scala.md) (9 repositories, 0.14%)
 - [SCSS](stars/byLanguage/scss.md) (10 repositories, 0.15%)
 - [Shell](stars/byLanguage/shell.md) (143 repositories, 2.18%)
@@ -106,7 +106,7 @@
 - [SystemVerilog](stars/byLanguage/systemverilog.md) (1 repositories, 0.02%)
 - [templ](stars/byLanguage/templ.md) (1 repositories, 0.02%)
 - [TeX](stars/byLanguage/tex.md) (5 repositories, 0.08%)
-- [TypeScript](stars/byLanguage/typescript.md) (587 repositories, 8.96%)
+- [TypeScript](stars/byLanguage/typescript.md) (588 repositories, 8.97%)
 - [Unknown](stars/byLanguage/unknown.md) (283 repositories, 4.32%)
 - [V](stars/byLanguage/v.md) (5 repositories, 0.08%)
 - [Vala](stars/byLanguage/vala.md) (1 repositories, 0.02%)

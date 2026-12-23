@@ -1,4 +1,4 @@
 ## Astro (3 repositories)
-- [awesome-mechanical-keyboard](https://github.com/Keycapsss/awesome-mechanical-keyboard) (3348 stars) - ⌨️ A curated list of Open Source Mechanical Keyboard resources.
-- [awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) (8290 stars) - 🚨 Collection of Prometheus alerting rules
+- [awesome-mechanical-keyboard](https://github.com/Keycapsss/awesome-mechanical-keyboard) (3349 stars) - ⌨️ A curated list of Open Source Mechanical Keyboard resources.
+- [awesome-prometheus-alerts](https://github.com/samber/awesome-prometheus-alerts) (8291 stars) - 🚨 Collection of Prometheus alerting rules
 - [chaque-euro](https://github.com/ArthurVerrez/chaque-euro) (15 stars) - L'argent public français, expliqué : chaque chiffre avec sa source et son calcul.
