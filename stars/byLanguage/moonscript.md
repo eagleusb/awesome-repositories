@@ -1,2 +1,2 @@
 ## MoonScript (1 repositories)
-- [lapis](https://github.com/leafo/lapis) (3363 stars) - A web framework for Lua and OpenResty written in MoonScript
+- [lapis](https://github.com/leafo/lapis) (3364 stars) - A web framework for Lua and OpenResty written in MoonScript

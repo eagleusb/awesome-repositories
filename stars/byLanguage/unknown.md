@@ -2,110 +2,110 @@
 - [50k-addons](https://github.com/50k-Customs/50k-addons) (31 stars) - Legendary mod pack with most useful truck hookup addons for Euro Truck Simulator 2.
 - [AgileLite](https://github.com/davebs/AgileLite) (2062 stars) - Agile software development without all the burnout.
 - [Akamai-ASN-and-IPs-List](https://github.com/SecOps-Institute/Akamai-ASN-and-IPs-List) (101 stars) - Hourly checked and updated IP Lists of Akamai Servers using the ASN Numbers from RADB Lookups
-- [android](https://github.com/LineageOS/android) (4821 stars) - Unknown
+- [android](https://github.com/LineageOS/android) (4822 stars) - Unknown
 - [ansible-lockdown](https://github.com/ansible/ansible-lockdown) (459 stars) - Archived, new content in https://github.com/ansible-lockdown
 - [ansible-maas](https://github.com/mrlesmithjr/ansible-maas) (22 stars) - An Ansible role to install/configure MAAS
 - [anvil](https://github.com/openstack-archive/anvil) (66 stars) - MOVED: now at https://opendev.org/x/anvil
-- [api-guidelines](https://github.com/microsoft/api-guidelines) (23366 stars) - Microsoft REST API Guidelines
-- [AppImageKit](https://github.com/AppImage/AppImageKit) (9496 stars) - Package desktop applications as AppImages that run on common Linux-based operating systems, such as RHEL, CentOS, openSUSE, SLED, Ubuntu, Fedora, debian and derivatives. Join #AppImage on irc.libera.chat
+- [api-guidelines](https://github.com/microsoft/api-guidelines) (23367 stars) - Microsoft REST API Guidelines
+- [AppImageKit](https://github.com/AppImage/AppImageKit) (9498 stars) - Package desktop applications as AppImages that run on common Linux-based operating systems, such as RHEL, CentOS, openSUSE, SLED, Ubuntu, Fedora, debian and derivatives. Join #AppImage on irc.libera.chat
 - [aptakube](https://github.com/aptakube/aptakube) (894 stars) - Modern, lightweight and multi-cluster Kubernetes GUI. Available on Windows, macOS and Linux.
 - [Auth-Boss](https://github.com/teesloane/Auth-Boss) (2865 stars) - 🔒 Become an Auth Boss. Learn about different authentication methodologies on the web.
-- [awesome](https://github.com/sindresorhus/awesome) (557065 stars) - 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
-- [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) (31454 stars) - A list of AI autonomous agents
+- [awesome](https://github.com/sindresorhus/awesome) (557595 stars) - 😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]
+- [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) (31470 stars) - A list of AI autonomous agents
 - [awesome-amazon-alexa](https://github.com/miguelmota/awesome-amazon-alexa) (627 stars) - 🗣Curated list of awesome resources for the Amazon Alexa platform.
 - [awesome-analytics](https://github.com/oxnr/awesome-analytics) (4344 stars) - A curated list of analytics frameworks, software and other tools.
 - [awesome-api-devtools](https://github.com/yosriady/awesome-api-devtools) (4008 stars) - :books: A collection of useful resources for building RESTful HTTP+JSON APIs.
-- [awesome-authentication](https://github.com/gitcommitshow/awesome-authentication) (140 stars) - Resources to learn and implement authentication in your application
+- [awesome-authentication](https://github.com/gitcommitshow/awesome-authentication) (139 stars) - Resources to learn and implement authentication in your application
 - [awesome-computer-vision](https://github.com/jbhuang0604/awesome-computer-vision) (23685 stars) - A curated list of awesome computer vision resources
 - [awesome-consensus](https://github.com/dgryski/awesome-consensus) (2152 stars) - Awesome list for Paxos and friends
-- [awesome-console-services](https://github.com/chubin/awesome-console-services) (6632 stars) - A curated list of awesome console services (reachable via HTTP, HTTPS and other network protocols)
+- [awesome-console-services](https://github.com/chubin/awesome-console-services) (6635 stars) - A curated list of awesome console services (reachable via HTTP, HTTPS and other network protocols)
 - [awesome-consul](https://github.com/josegonzalez/awesome-consul) (275 stars) - A list of awesome consul projects, libraries
-- [awesome-courses](https://github.com/prakhar1989/awesome-courses) (73848 stars) - :books: List of awesome university courses for learning Computer Science!
-- [awesome-crawler](https://github.com/BruceDone/awesome-crawler) (7387 stars) - A collection of awesome web crawler,spider in different languages
-- [awesome-crypto-trading-bots](https://github.com/botcrypto-io/awesome-crypto-trading-bots) (2578 stars) - Awesome crypto trading bots
-- [awesome-datascience](https://github.com/academic/awesome-datascience) (30425 stars) - :memo: An awesome Data Science repository to learn and apply for real world problems.
-- [awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) (50222 stars) - A curated list of software and architecture related design patterns.
-- [awesome-docker](https://github.com/veggiemonk/awesome-docker) (37408 stars) - :whale: A curated list of Docker resources and projects
+- [awesome-courses](https://github.com/prakhar1989/awesome-courses) (73871 stars) - :books: List of awesome university courses for learning Computer Science!
+- [awesome-crawler](https://github.com/BruceDone/awesome-crawler) (7388 stars) - A collection of awesome web crawler,spider in different languages
+- [awesome-crypto-trading-bots](https://github.com/botcrypto-io/awesome-crypto-trading-bots) (2580 stars) - Awesome crypto trading bots
+- [awesome-datascience](https://github.com/academic/awesome-datascience) (30427 stars) - :memo: An awesome Data Science repository to learn and apply for real world problems.
+- [awesome-design-patterns](https://github.com/DovAmir/awesome-design-patterns) (50243 stars) - A curated list of software and architecture related design patterns.
+- [awesome-docker](https://github.com/veggiemonk/awesome-docker) (37418 stars) - :whale: A curated list of Docker resources and projects
 - [awesome-dotfiles](https://github.com/webpro/awesome-dotfiles) (10987 stars) - A curated list of dotfiles resources.
 - [awesome-duckdb](https://github.com/davidgasquez/awesome-duckdb) (2573 stars) - 🦆 A curated list of awesome DuckDB resources
-- [awesome-etl](https://github.com/pawl/awesome-etl) (3609 stars) - A curated list of awesome ETL frameworks, libraries, and software.
-- [awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) (27976 stars) - 😱 Falsehoods Programmers Believe in
+- [awesome-etl](https://github.com/pawl/awesome-etl) (3610 stars) - A curated list of awesome ETL frameworks, libraries, and software.
+- [awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) (27979 stars) - 😱 Falsehoods Programmers Believe in
 - [awesome-feathersjs](https://github.com/feathersjs/awesome-feathersjs) (948 stars) - A list of awesome things related to FeathersJS
-- [awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero) (24976 stars) - 🐬 A collection of awesome resources for the Flipper Zero device.
+- [awesome-flipperzero](https://github.com/djsime1/awesome-flipperzero) (24982 stars) - 🐬 A collection of awesome resources for the Flipper Zero device.
 - [awesome-functional-python](https://github.com/sfermigier/awesome-functional-python) (2565 stars) - A curated list of awesome things related to functional programming in Python.
 - [awesome-gemini](https://github.com/kr1sp1n/awesome-gemini) (1588 stars) - A collection of awesome things regarding the gemini protocol ecosystem.
-- [awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) (12918 stars) - A curated list of modern Generative Artificial Intelligence projects and services
-- [awesome-git-addons](https://github.com/stevemao/awesome-git-addons) (2221 stars) - :sunglasses: A curated list of add-ons that extend/enhance the git CLI.
+- [awesome-generative-ai](https://github.com/steven2358/awesome-generative-ai) (12920 stars) - A curated list of modern Generative Artificial Intelligence projects and services
+- [awesome-git-addons](https://github.com/stevemao/awesome-git-addons) (2220 stars) - :sunglasses: A curated list of add-ons that extend/enhance the git CLI.
 - [awesome-gitops](https://github.com/weaveworks/awesome-gitops) (1735 stars) - A curated list for awesome GitOps resources
-- [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) (128912 stars) - A collection of various awesome lists for hackers, pentesters and security researchers
-- [awesome-hacking](https://github.com/carpedm20/awesome-hacking) (17738 stars) - A curated list of awesome Hacking tutorials, tools and resources
+- [Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) (128995 stars) - A collection of various awesome lists for hackers, pentesters and security researchers
+- [awesome-hacking](https://github.com/carpedm20/awesome-hacking) (17744 stars) - A curated list of awesome Hacking tutorials, tools and resources
 - [awesome-hadoop](https://github.com/youngwookim/awesome-hadoop) (1118 stars) - A curated list of amazingly awesome Hadoop and Hadoop ecosystem resources
-- [awesome-he](https://github.com/jonaschn/awesome-he) (1269 stars) - ✨ Awesome - A curated list of amazing Homomorphic Encryption libraries, software and resources
-- [awesome-incident-response](https://github.com/meirwah/awesome-incident-response) (9695 stars) - A curated list of tools for incident response
+- [awesome-he](https://github.com/jonaschn/awesome-he) (1270 stars) - ✨ Awesome - A curated list of amazing Homomorphic Encryption libraries, software and resources
+- [awesome-incident-response](https://github.com/meirwah/awesome-incident-response) (9703 stars) - A curated list of tools for incident response
 - [awesome-influxdb](https://github.com/mark-rushakoff/awesome-influxdb) (819 stars) - A curated list of awesome projects, libraries, tools, etc. related to InfluxDB
-- [awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions) (86146 stars) - :octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board:
-- [awesome-iroh](https://github.com/n0-computer/awesome-iroh) (623 stars) - Curated list of awesome stuff built on & with iroh
-- [awesome-javascript](https://github.com/sorrycc/awesome-javascript) (35034 stars) - 🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.
+- [awesome-interview-questions](https://github.com/DopplerHQ/awesome-interview-questions) (86159 stars) - :octocat: A curated awesome list of lists of interview questions. Feel free to contribute! :mortar_board:
+- [awesome-iroh](https://github.com/n0-computer/awesome-iroh) (625 stars) - Curated list of awesome stuff built on & with iroh
+- [awesome-javascript](https://github.com/sorrycc/awesome-javascript) (35032 stars) - 🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.
 - [awesome-k8s-resources](https://github.com/tomhuang12/awesome-k8s-resources) (4256 stars) - A curated list of awesome Kubernetes tools and resources.
 - [awesome-knowledge-management](https://github.com/brettkromkamp/awesome-knowledge-management) (906 stars) - A curated list of amazingly awesome articles, people, applications, software libraries and projects related to the knowledge management space
 - [awesome-kubectl-plugins](https://github.com/ishantanu/awesome-kubectl-plugins) (1011 stars) - Curated list of kubectl plugins
 - [awesome-ld-preload](https://github.com/gaul/awesome-ld-preload) (921 stars) - List of resources related to LD_PRELOAD, a mechanism for changing application behavior at run-time
 - [awesome-lua](https://github.com/LewisJEllis/awesome-lua) (4603 stars) - A curated list of quality Lua packages and resources.
-- [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) (19621 stars) -  A curated list of awesome applications, softwares, tools and shiny things for macOS.
+- [awesome-macOS](https://github.com/iCHAIT/awesome-macOS) (19627 stars) -  A curated list of awesome applications, softwares, tools and shiny things for macOS.
 - [awesome-macos-command-line](https://github.com/herrbischoff/awesome-macos-command-line) (31200 stars) - Use your macOS terminal shell to do awesome things.
-- [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (99504 stars) - A collection of MCP servers.
+- [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) (99537 stars) - A collection of MCP servers.
 - [awesome-microvm](https://github.com/myugan/awesome-microvm) (89 stars) - 📚 A curated list of awesome microVM resources
-- [awesome-mlops](https://github.com/visenger/awesome-mlops) (14314 stars) - A curated list of references for MLOps
+- [awesome-mlops](https://github.com/visenger/awesome-mlops) (14312 stars) - A curated list of references for MLOps
 - [awesome-nginx-security](https://github.com/wallarm/awesome-nginx-security) (779 stars) - 🔥 A curated list of awesome links related to application security related to the environments with NGINX or Kubernetes Ingres Controller (based on NGINX)
-- [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) (67906 stars) - :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]
+- [awesome-nodejs](https://github.com/sindresorhus/awesome-nodejs) (67920 stars) - :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]
 - [awesome-open](https://github.com/paulhendricks/awesome-open) (102 stars) - A curated list of awesome Open Organizations and Communities!
-- [awesome-operators](https://github.com/operator-framework/awesome-operators) (3498 stars) - A resource tracking a number of Operators out in the wild.
-- [awesome-pcaptools](https://github.com/caesar0301/awesome-pcaptools) (3458 stars) - A collection of tools developed by other researchers in the Computer Science area to process network traces. All the right reserved for the original authors.
-- [awesome-pentest](https://github.com/enaqx/awesome-pentest) (28060 stars) - A collection of awesome penetration testing resources and tools
+- [awesome-operators](https://github.com/operator-framework/awesome-operators) (3499 stars) - A resource tracking a number of Operators out in the wild.
+- [awesome-pcaptools](https://github.com/caesar0301/awesome-pcaptools) (3459 stars) - A collection of tools developed by other researchers in the Computer Science area to process network traces. All the right reserved for the original authors.
+- [awesome-pentest](https://github.com/enaqx/awesome-pentest) (28066 stars) - A collection of awesome penetration testing resources and tools
 - [awesome-pipeline](https://github.com/pditommaso/awesome-pipeline) (6640 stars) - A curated list of awesome pipeline toolkits inspired by Awesome Sysadmin
-- [awesome-podcasts](https://github.com/rShetty/awesome-podcasts) (13178 stars) - Collection of awesome podcasts
+- [awesome-podcasts](https://github.com/rShetty/awesome-podcasts) (13179 stars) - Collection of awesome podcasts
 - [awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) (12206 stars) - A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql
-- [awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) (21177 stars) - A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning
-- [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) (81146 stars) - A topic-centric list of HQ open datasets.
-- [awesome-quantum-computing](https://github.com/desireevl/awesome-quantum-computing) (3326 stars) - A curated list of awesome quantum computing learning and developing resources.
-- [awesome-reMarkable](https://github.com/reHackable/awesome-reMarkable) (7866 stars) - A curated list of projects related to the reMarkable tablet
-- [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) (56546 stars) - A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python
+- [awesome-production-machine-learning](https://github.com/EthicalML/awesome-production-machine-learning) (21183 stars) - A curated list of awesome open source libraries to deploy, monitor, version and scale your machine learning
+- [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) (81164 stars) - A topic-centric list of HQ open datasets.
+- [awesome-quantum-computing](https://github.com/desireevl/awesome-quantum-computing) (3328 stars) - A curated list of awesome quantum computing learning and developing resources.
+- [awesome-reMarkable](https://github.com/reHackable/awesome-reMarkable) (7868 stars) - A curated list of projects related to the reMarkable tablet
+- [awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) (56588 stars) - A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python
 - [awesome-resty](https://github.com/bungle/awesome-resty) (2477 stars) - A List of Quality OpenResty Libraries, and Resources.
-- [awesome-ruby](https://github.com/markets/awesome-ruby) (14204 stars) - 💎 A collection of awesome Ruby libraries, tools, frameworks and software
-- [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) (76723 stars) - The Patterns of Scalable, Reliable, and Performant Large-Scale Systems
-- [awesome-security](https://github.com/sbilly/awesome-security) (15279 stars) - A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.
-- [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (348929 stars) - A list of Free Software network services and web applications which can be hosted on your own servers
+- [awesome-ruby](https://github.com/markets/awesome-ruby) (14203 stars) - 💎 A collection of awesome Ruby libraries, tools, frameworks and software
+- [awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) (76752 stars) - The Patterns of Scalable, Reliable, and Performant Large-Scale Systems
+- [awesome-security](https://github.com/sbilly/awesome-security) (15284 stars) - A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.
+- [awesome-selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted) (349260 stars) - A list of Free Software network services and web applications which can be hosted on your own servers
 - [awesome-serverless](https://github.com/anaibol/awesome-serverless) (7585 stars) - :cloud: A curated list of awesome services, solutions and resources for serverless / nobackend applications.
-- [awesome-shell](https://github.com/alebcay/awesome-shell) (38127 stars) - A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.
+- [awesome-shell](https://github.com/alebcay/awesome-shell) (38136 stars) - A curated list of awesome command-line frameworks, toolkits, guides and gizmos. Inspired by awesome-php.
 - [awesome-split-keyboards](https://github.com/diimdeep/awesome-split-keyboards) (5913 stars) - A collection of ergonomic split keyboards ⌨
-- [awesome-sre](https://github.com/dastergon/awesome-sre) (13836 stars) - A curated list of Site Reliability and Production Engineering resources.
-- [awesome-startup-credits](https://github.com/dakshshah96/awesome-startup-credits) (2990 stars) - ✨ A collection of awesome companies offering free/discounted plans for eligible startups
-- [awesome-status-pages](https://github.com/ivbeg/awesome-status-pages) (3865 stars) - Awesome list of status page open source software, services and public status pages of major internet companies
-- [awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin) (36006 stars) - A curated list of amazingly awesome open-source sysadmin resources.
-- [awesome-tf](https://github.com/shuaibiyy/awesome-tf) (6694 stars) - Curated list of resources on HashiCorp's Terraform and OpenTofu
-- [awesome-tmux](https://github.com/rothgar/awesome-tmux) (10516 stars) - A list of awesome resources for tmux
-- [awesome-tuis](https://github.com/rothgar/awesome-tuis) (21298 stars) - List of projects that provide terminal user interfaces
+- [awesome-sre](https://github.com/dastergon/awesome-sre) (13835 stars) - A curated list of Site Reliability and Production Engineering resources.
+- [awesome-startup-credits](https://github.com/dakshshah96/awesome-startup-credits) (2991 stars) - ✨ A collection of awesome companies offering free/discounted plans for eligible startups
+- [awesome-status-pages](https://github.com/ivbeg/awesome-status-pages) (3867 stars) - Awesome list of status page open source software, services and public status pages of major internet companies
+- [awesome-sysadmin](https://github.com/awesome-foss/awesome-sysadmin) (36011 stars) - A curated list of amazingly awesome open-source sysadmin resources.
+- [awesome-tf](https://github.com/shuaibiyy/awesome-tf) (6695 stars) - Curated list of resources on HashiCorp's Terraform and OpenTofu
+- [awesome-tmux](https://github.com/rothgar/awesome-tmux) (10517 stars) - A list of awesome resources for tmux
+- [awesome-tuis](https://github.com/rothgar/awesome-tuis) (21308 stars) - List of projects that provide terminal user interfaces
 - [awesome-unix](https://github.com/sirredbeard/awesome-unix) (1796 stars) - All the UNIX and UNIX-Like: Linux, BSD, macOS, Illumos, 9front, and more.
-- [awesome-v](https://github.com/vlang/awesome-v) (2135 stars) - A curated list of awesome V frameworks, libraries, software and resources.
-- [awesome-vue](https://github.com/vuejs/awesome-vue) (73415 stars) - 🎉 A curated list of awesome things related to Vue.js
-- [awesome-wasm](https://github.com/mbasso/awesome-wasm) (9710 stars) - 😎 Curated list of awesome things regarding the WebAssembly (wasm) ecosystem.
+- [awesome-v](https://github.com/vlang/awesome-v) (2137 stars) - A curated list of awesome V frameworks, libraries, software and resources.
+- [awesome-vue](https://github.com/vuejs/awesome-vue) (73410 stars) - 🎉 A curated list of awesome things related to Vue.js
+- [awesome-wasm](https://github.com/mbasso/awesome-wasm) (9713 stars) - 😎 Curated list of awesome things regarding the WebAssembly (wasm) ecosystem.
 - [awesome-wasm-langs](https://github.com/appcypher/awesome-wasm-langs) (4454 stars) - 😎 A curated list of languages that compile directly to or have their VMs in WebAssembly
 - [awesome-workflow-engines](https://github.com/meirwah/awesome-workflow-engines) (7977 stars) - A curated list of awesome open source workflow engines
 - [AWS-IAM-Privilege-Escalation](https://github.com/RhinoSecurityLabs/AWS-IAM-Privilege-Escalation) (938 stars) - A centralized source of all AWS IAM privilege escalation methods released by Rhino Security Labs.
-- [Back-End-Developer-Interview-Questions](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions) (16994 stars) - A list of back-end related questions you can be inspired from to interview potential candidates, test yourself or completely ignore
-- [bash-guide](https://github.com/Idnan/bash-guide) (12471 stars) - A guide to learn bash
+- [Back-End-Developer-Interview-Questions](https://github.com/arialdomartini/Back-End-Developer-Interview-Questions) (16991 stars) - A list of back-end related questions you can be inspired from to interview potential candidates, test yourself or completely ignore
+- [bash-guide](https://github.com/Idnan/bash-guide) (12470 stars) - A guide to learn bash
 - [BoilingFrogs](https://github.com/gchq/BoilingFrogs) (631 stars) - GCHQ's internal Boiling Frogs research paper on software development and organisational change in the face of disruption #boilingfrogs
 - [boo-grub](https://github.com/PROxZIMA/boo-grub) (20 stars) - A dark GRUB bootloader theme based on Dracula grub
 - [branca-spec](https://github.com/tuupola/branca-spec) (236 stars) - Authenticated and encrypted API tokens using modern crypto
 - [carbondoomsday](https://github.com/giving-a-fuck-about-climate-change/carbondoomsday) (377 stars) - A RESTish web API for climate change related data :earth_africa:
 - [careers](https://github.com/edgee-ai/careers) (5 stars) - Check out our current job openings on the issues page.
 - [case](https://github.com/kiibohd/case) (225 stars) - Cad files for cases plates and related mechanicals.
-- [celld](https://github.com/denoland/celld) (6433 stars) - self-hosted, distributed Durable Objects
+- [celld](https://github.com/denoland/celld) (6435 stars) - self-hosted, distributed Durable Objects
 - [cernvm-kernel](https://github.com/cernvm/cernvm-kernel) (2 stars) - Build configuration for µCernVM Linux kernel and busybox
 - [Cloud-Product-Mapping](https://github.com/milanm/Cloud-Product-Mapping) (934 stars) - All major services between AWS, Azure, and GCP are mapped with links pointing to product home pages.
 - [cn-ref](https://github.com/mhausenblas/cn-ref) (78 stars) - A collection of tools and references around container networking
-- [coding-interview-university](https://github.com/jwasham/coding-interview-university) (366042 stars) - A complete computer science study plan to become a software engineer.
-- [community](https://github.com/aws-controllers-k8s/community) (2640 stars) - AWS Controllers for Kubernetes (ACK) is a project enabling you to manage AWS services from Kubernetes
+- [coding-interview-university](https://github.com/jwasham/coding-interview-university) (366091 stars) - A complete computer science study plan to become a software engineer.
+- [community](https://github.com/aws-controllers-k8s/community) (2641 stars) - AWS Controllers for Kubernetes (ACK) is a project enabling you to manage AWS services from Kubernetes
 - [Computer-Science-Resources](https://github.com/the-akira/Computer-Science-Resources) (2850 stars) - Collection of resources spanning key areas of Computer Science
 - [Condensation](https://github.com/CondensationDS/Condensation) (443 stars) - Condensation is an open-source data system for building cloud applications while keeping the ownership of data.
 - [ContainerApplicationGenericLabels](https://github.com/projectatomic/ContainerApplicationGenericLabels) (66 stars) - Default Containerized Application Labels used to document the application and/or image
@@ -117,16 +117,16 @@
 - [cozy](https://github.com/cozy/cozy) (445 stars) - Simple, Versatile, Yours
 - [cryfs-gui](https://github.com/mhogomchungu/cryfs-gui) (20 stars) - A Qt/C++ GUI front end to cryfs,gocryptfs and encfs
 - [CryptoList](https://github.com/coinpride/CryptoList) (4497 stars) - Curated collection of blockchain & cryptocurrency resources.
-- [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) (85241 stars) - List of Computer Science courses with video lectures.
-- [curriculum](https://github.com/cncf/curriculum) (6914 stars) - 📚 Exam curricula for CNCF certifications: the domains, weightings and competencies each exam covers
+- [cs-video-courses](https://github.com/Developer-Y/cs-video-courses) (85250 stars) - List of Computer Science courses with video lectures.
+- [curriculum](https://github.com/cncf/curriculum) (6915 stars) - 📚 Exam curricula for CNCF certifications: the domains, weightings and competencies each exam covers
 - [cursor](https://github.com/cursor/cursor) (33425 stars) - Unknown
 - [Data-Engineering-HowTo](https://github.com/adilkhash/Data-Engineering-HowTo) (4057 stars) - A list of useful resources to learn Data Engineering from scratch
-- [data-science](https://github.com/ossu/data-science) (22568 stars) - 📊 Path to a free self-taught education in Data Science!
-- [daytona](https://github.com/daytonaio/daytona) (71074 stars) - Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code
-- [DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1) (92109 stars) - Unknown
+- [data-science](https://github.com/ossu/data-science) (22573 stars) - 📊 Path to a free self-taught education in Data Science!
+- [daytona](https://github.com/daytonaio/daytona) (71066 stars) - Daytona is a Secure and Elastic Infrastructure for Running AI-Generated Code
+- [DeepSeek-R1](https://github.com/deepseek-ai/DeepSeek-R1) (92110 stars) - Unknown
 - [discipline](https://github.com/coseyfannitutti/discipline) (1009 stars) - 65% keyboard assembled with only through hole components, including usb type-c
 - [dmls-book](https://github.com/chiphuyen/dmls-book) (5519 stars) - Summaries and resources for Designing Machine Learning Systems book (Chip Huyen, O'Reilly 2022)
-- [dnsguide](https://github.com/EmilHernvall/dnsguide) (4715 stars) - A guide to writing a DNS Server from scratch in Rust
+- [dnsguide](https://github.com/EmilHernvall/dnsguide) (4713 stars) - A guide to writing a DNS Server from scratch in Rust
 - [ebiose](https://github.com/ebiose-ai/ebiose) (110 stars) - The self-evolving AI factory: an open-source framework that builds, evaluates and evolves AI agents for your task. An Inria spin-off.
 - [EightBit-Atari-Fonts](https://github.com/a8bit/EightBit-Atari-Fonts) (522 stars) - Fonts generated from original bitmaps from Atari 8bit computers
 - [eng-practices](https://github.com/google/eng-practices) (23267 stars) - Google's Engineering Practices documentation
@@ -140,40 +140,40 @@
 - [fluent-bit-kubernetes-logging](https://github.com/fluent/fluent-bit-kubernetes-logging) (466 stars) - Fluent Bit Kubernetes Daemonset
 - [formation-postgresql-18](https://github.com/NDXDeveloper/formation-postgresql-18) (325 stars) - Formation PostgreSQL 18 | De débutant à avancé | 21 chapitres + 7 annexes | Architecture, SQL avancé, Performance, HA, Production | Français
 - [france.code-civil](https://github.com/steeve/france.code-civil) (2692 stars) - Le code civil français sous git
-- [frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) (48139 stars) - Manually curated collection of resources for frontend web developers.
+- [frontend-dev-bookmarks](https://github.com/dypsilon/frontend-dev-bookmarks) (48150 stars) - Manually curated collection of resources for frontend web developers.
 - [fwupdate](https://github.com/rhboot/fwupdate) (100 stars) - System firmware update support for UEFI machines
-- [geckodriver](https://github.com/mozilla/geckodriver) (7479 stars) - WebDriver Classic proxy for automating Firefox through Marionette
-- [getting-started](https://github.com/operator-framework/getting-started) (527 stars) - An end-to-end scenario showing how to use the Operator Framework.
-- [gh60](https://github.com/komar007/gh60) (878 stars) - GH60 - an open-source mechanical keyboard PCB designed for the community at geekhack.org
-- [git-cheat-sheet](https://github.com/arslanbilal/git-cheat-sheet) (7504 stars) - :octocat: git and git flow cheat sheet
-- [git-flight-rules](https://github.com/k88hudson/git-flight-rules) (42566 stars) - Flight rules for git
-- [gitignore](https://github.com/github/gitignore) (176659 stars) - A collection of useful .gitignore templates
-- [go-perfbook](https://github.com/dgryski/go-perfbook) (10893 stars) - Thoughts on Go performance optimization
+- [geckodriver](https://github.com/mozilla/geckodriver) (7474 stars) - WebDriver Classic proxy for automating Firefox through Marionette
+- [getting-started](https://github.com/operator-framework/getting-started) (528 stars) - An end-to-end scenario showing how to use the Operator Framework.
+- [gh60](https://github.com/komar007/gh60) (879 stars) - GH60 - an open-source mechanical keyboard PCB designed for the community at geekhack.org
+- [git-cheat-sheet](https://github.com/arslanbilal/git-cheat-sheet) (7502 stars) - :octocat: git and git flow cheat sheet
+- [git-flight-rules](https://github.com/k88hudson/git-flight-rules) (42567 stars) - Flight rules for git
+- [gitignore](https://github.com/github/gitignore) (176673 stars) - A collection of useful .gitignore templates
+- [go-perfbook](https://github.com/dgryski/go-perfbook) (10892 stars) - Thoughts on Go performance optimization
 - [gopher-reading-list](https://github.com/enocom/gopher-reading-list) (8024 stars) - A curated selection of blog posts on Go
 - [gostart](https://github.com/alco/gostart) (1806 stars) - A getting started guide for Go newcomers
-- [guide](https://github.com/hobby-kube/guide) (5651 stars) - Kubernetes clusters for the hobbyist.
+- [guide](https://github.com/hobby-kube/guide) (5650 stars) - Kubernetes clusters for the hobbyist.
 - [hamlet](https://github.com/vmware-archive/hamlet) (86 stars) - Multi-Vendor Service Mesh Interoperation
 - [HeadlessBrowsers](https://github.com/dhamaniasad/HeadlessBrowsers) (6711 stars) - A list of (almost) all headless web browsers in existence
 - [http3-explained](https://github.com/bagder/http3-explained) (2229 stars) - A document describing the HTTP/3 and QUIC protocols
-- [ipfs](https://github.com/ipfs/ipfs) (23059 stars) - Peer-to-peer hypermedia protocol
-- [itpol](https://github.com/lfit/itpol) (4878 stars) - Useful IT policies
+- [ipfs](https://github.com/ipfs/ipfs) (23058 stars) - Peer-to-peer hypermedia protocol
+- [itpol](https://github.com/lfit/itpol) (4877 stars) - Useful IT policies
 - [k0rdent](https://github.com/k0rdent/k0rdent) (648 stars) - Unknown
 - [k8s-ldap](https://github.com/ObjectifLibre/k8s-ldap) (60 stars) - Kubernetes - LDAP authentication with Dex
 - [Keyboard-Design-Files](https://github.com/SouthPawEngineer/Keyboard-Design-Files) (11 stars) - Design files for various hardware projects.
 - [Keyboard-files](https://github.com/RGBKB/Keyboard-files) (113 stars) - Public files for keyboards and more
 - [keyboard-pcb-guide](https://github.com/ruiqimao/keyboard-pcb-guide) (5010 stars) - Guide on how to design keyboard PCBs with KiCad
 - [keyboard_pcb](https://github.com/ahtn/keyboard_pcb) (96 stars) - Unknown
-- [Keychron-Keyboards-Hardware-Design](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design) (3881 stars) - Industrial design files for Keychron keyboards and mice. 100+ models with CAD assets in STEP, DXF, DWG, and PDF. Source-available, with commercial use allowed for original compatible accessories within the license terms.
+- [Keychron-Keyboards-Hardware-Design](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design) (3882 stars) - Industrial design files for Keychron keyboards and mice. 100+ models with CAD assets in STEP, DXF, DWG, and PDF. Source-available, with commercial use allowed for original compatible accessories within the license terms.
 - [krew-index](https://github.com/kubernetes-sigs/krew-index) (706 stars) - Plugin index for https://github.com/kubernetes-sigs/krew. This repo is for plugin maintainers.
 - [kubernetes-internals](https://github.com/shubheksha/kubernetes-internals) (742 stars) - This is a collection of resources that shed light on the inner workings of Kubernetes
 - [kubernetes-network-policy-recipes](https://github.com/ahmetb/kubernetes-network-policy-recipes) (6192 stars) - Example recipes for Kubernetes Network Policies that you can just copy paste
-- [kubernetes-the-hard-way](https://github.com/kelseyhightower/kubernetes-the-hard-way) (51031 stars) - Bootstrap Kubernetes the hard way. No scripts.
+- [kubernetes-the-hard-way](https://github.com/kelseyhightower/kubernetes-the-hard-way) (51049 stars) - Bootstrap Kubernetes the hard way. No scripts.
 - [learn-istio](https://github.com/meganokeefe/learn-istio) (1334 stars) - ⛵️ Istio resources 🕸
 - [learn-programming-languages](https://github.com/jeanqasaur/learn-programming-languages) (336 stars) - Resources for the working programmer to learn more about the fundamentals and theory of programming languages.
-- [lectures](https://github.com/oxford-cs-deepnlp-2017/lectures) (15844 stars) - Oxford Deep NLP 2017 course
-- [lens](https://github.com/lensapp/lens) (23238 stars) - Lens - The way the world runs Kubernetes
-- [letta](https://github.com/letta-ai/letta) (25803 stars) - Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.
-- [libp2p](https://github.com/libp2p/libp2p) (3192 stars) - A modular and extensible networking stack which solves many challenges of peer-to-peer applications.
+- [lectures](https://github.com/oxford-cs-deepnlp-2017/lectures) (15837 stars) - Oxford Deep NLP 2017 course
+- [lens](https://github.com/lensapp/lens) (23237 stars) - Lens - The way the world runs Kubernetes
+- [letta](https://github.com/letta-ai/letta) (25812 stars) - Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.
+- [libp2p](https://github.com/libp2p/libp2p) (3193 stars) - A modular and extensible networking stack which solves many challenges of peer-to-peer applications.
 - [Lily58](https://github.com/kata0510/Lily58) (2330 stars) - 6×4+4keys column-staggered split keyboard.
 - [Liminal_P3D_Assembly](https://github.com/The-Royal/Liminal_P3D_Assembly) (2 stars) - Basic Assembly Set-Up for the P3D 3D Printed Liminal Case
 - [linux-hardening-checklist](https://github.com/trimstray/linux-hardening-checklist) (1653 stars) - Simple checklist to help you deploying the most important areas of the GNU/Linux production systems - work in progress.
@@ -181,10 +181,10 @@
 - [linux-re-101](https://github.com/michalmalik/linux-re-101) (2087 stars) - A collection of resources for linux reverse engineering
 - [linux-sysadmin-interview-questions](https://github.com/chassing/linux-sysadmin-interview-questions) (5356 stars) - Collection of Linux Sysadmin/DevOps interview questions
 - [llm-app-stack](https://github.com/a16z-infra/llm-app-stack) (1318 stars) - Unknown
-- [llm-course](https://github.com/mlabonne/llm-course) (85923 stars) - Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
-- [lowlevelprogramming-university](https://github.com/gurugio/lowlevelprogramming-university) (12762 stars) - How to be low-level programmer
+- [llm-course](https://github.com/mlabonne/llm-course) (85933 stars) - Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
+- [lowlevelprogramming-university](https://github.com/gurugio/lowlevelprogramming-university) (12761 stars) - How to be low-level programmer
 - [Lubrigante](https://github.com/Zambumon/Lubrigante) (225 stars) - Acrylic TGR Alice revision by Zambumon
-- [mcp](https://github.com/google/mcp) (4798 stars) - Google 💚 MCP
+- [mcp](https://github.com/google/mcp) (4801 stars) - Google 💚 MCP
 - [mcp-toolbox-plugin](https://github.com/GoogleCloudPlatform/mcp-toolbox-plugin) (108 stars) - Unknown
 - [mechanical-keyboard](https://github.com/help-14/mechanical-keyboard) (3444 stars) - DIY mechanical keyboard and where to find them
 - [Medias_francais](https://github.com/mdiplo/Medias_francais) (536 stars) - Qui possède quoi ?
@@ -193,24 +193,24 @@
 - [MeshT2](https://github.com/Prokuon/MeshT2) (27 stars) - Enclosure for Heltec Wireless Tracker V2
 - [Mini-LoRa](https://github.com/hallard/Mini-LoRa) (179 stars) - Arduino Mini Lora Battery/Sensors Board
 - [misbrands](https://github.com/mkrl/misbrands) (9036 stars) - The world's most hated IT stickers
-- [ML-Papers-Explained](https://github.com/dair-ai/ML-Papers-Explained) (8939 stars) - Explanation to key concepts in ML
-- [modern-unix](https://github.com/ibraheemdev/modern-unix) (33038 stars) - A collection of modern/faster/saner alternatives to common unix commands.
-- [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (31429 stars) - Keep your coding agent up to date with the latest web best practices
+- [ML-Papers-Explained](https://github.com/dair-ai/ML-Papers-Explained) (8940 stars) - Explanation to key concepts in ML
+- [modern-unix](https://github.com/ibraheemdev/modern-unix) (33039 stars) - A collection of modern/faster/saner alternatives to common unix commands.
+- [modern-web-guidance](https://github.com/GoogleChrome/modern-web-guidance) (31477 stars) - Keep your coding agent up to date with the latest web best practices
 - [msgpack](https://github.com/msgpack/msgpack) (7517 stars) - MessagePack is an extremely efficient object serialization library. It's like JSON, but very fast and small.
 - [mysos](https://github.com/twitter-archive/mysos) (582 stars) - Cotton (formerly known as Mysos)
-- [nostr](https://github.com/nostr-protocol/nostr) (12190 stars) - a truly censorship-resistant alternative to Twitter that has a chance of working
+- [nostr](https://github.com/nostr-protocol/nostr) (12193 stars) - a truly censorship-resistant alternative to Twitter that has a chance of working
 - [notable](https://github.com/notable/notable) (23474 stars) - The Markdown-based note-taking app that doesn't suck.
-- [nvidia-docker](https://github.com/NVIDIA/nvidia-docker) (17656 stars) - Build and run Docker containers leveraging NVIDIA GPUs
+- [nvidia-docker](https://github.com/NVIDIA/nvidia-docker) (17655 stars) - Build and run Docker containers leveraging NVIDIA GPUs
 - [olkb_parts](https://github.com/olkb/olkb_parts) (420 stars) - 3D CAD files for OLKB boards
-- [open-infra-index](https://github.com/deepseek-ai/open-infra-index) (8147 stars) - Production-tested AI infrastructure tools for efficient AGI development and community-driven innovation
-- [open-source-cs](https://github.com/ForrestKnight/open-source-cs) (23849 stars) - Video discussing this curriculum:
+- [open-infra-index](https://github.com/deepseek-ai/open-infra-index) (8148 stars) - Production-tested AI infrastructure tools for efficient AGI development and community-driven innovation
+- [open-source-cs](https://github.com/ForrestKnight/open-source-cs) (23847 stars) - Video discussing this curriculum:
 - [openebs](https://github.com/openebs/openebs) (9866 stars) - A popular & widely deployed Open Source Container Native Storage platform for Stateful Persistent Applications on Kubernetes.
 - [osops-tools-contrib](https://github.com/openstack-archive/osops-tools-contrib) (55 stars) - MOVED: now at https://opendev.org/x/osops-tools-contrib
 - [osops-tools-generic](https://github.com/openstack-archive/osops-tools-generic) (48 stars) - MOVED: now at https://opendev.org/x/osops-tools-generic
 - [packethunting](https://github.com/packetrat/packethunting) (80 stars) - Resources and materials for DEF CON 2018 Packet Hunting Workshop
 - [pantagrule](https://github.com/rarecoil/pantagrule) (403 stars) - large hashcat rulesets generated from real-world compromised passwords
 - [passport-api-docs](https://github.com/jwalton/passport-api-docs) (1766 stars) - Documentation for Passport.js.
-- [pcb](https://github.com/kiibohd/pcb) (417 stars) - PCB and PCB related bits
+- [pcb](https://github.com/kiibohd/pcb) (418 stars) - PCB and PCB related bits
 - [perspectiveapi](https://github.com/conversationai/perspectiveapi) (921 stars) - Perspective is an API that uses machine learning models to score the perceived impact a comment might have on a conversation. See https://developers.perspectiveapi.com for more information.
 - [picasso](https://github.com/openstack-archive/picasso) (27 stars) - MOVED: now at https://opendev.org/x/picasso
 - [plaid](https://github.com/hsgw/plaid) (778 stars) - 12x4 ortholinear usb keyboard made by Through Hole components ONLY.
@@ -220,55 +220,55 @@
 - [prism](https://github.com/lone-cloud/prism) (34 stars) - Self-hosted notification gateway
 - [prism-android](https://github.com/lone-cloud/prism-android) (43 stars) - A UnifiedPush distributor with optional self-hosted Prism server integration.
 - [project](https://github.com/open-gitops/project) (1228 stars) - Repository for top-level information about the OpenGitOps project
-- [Public-APIs](https://github.com/n0shake/Public-APIs) (24208 stars) - 📚 A public list of APIs from round the web.
+- [Public-APIs](https://github.com/n0shake/Public-APIs) (24206 stars) - 📚 A public list of APIs from round the web.
 - [puppet-rally](https://github.com/openstack-archive/puppet-rally) (15 stars) - OpenStack Rally Puppet Module. Mirror of code maintained at opendev.org.
-- [pwc](https://github.com/zziz/pwc) (15289 stars) - This repository is no longer maintained.
+- [pwc](https://github.com/zziz/pwc) (15287 stars) - This repository is no longer maintained.
 - [rdo-release](https://github.com/rdo-infra/rdo-release) (12 stars) - RDO release repository
 - [reactor](https://github.com/transatomic/reactor) (684 stars) - Transatomic reactor design documentation
 - [releases](https://github.com/the-via/releases) (2363 stars) - Unknown
 - [resilience-engineering](https://github.com/lorin/resilience-engineering) (3131 stars) - Resilience engineering papers
 - [riff](https://github.com/projectriff/riff) (786 stars) - riff is for functions
 - [rock-pi-4b](https://github.com/radxa-build/rock-pi-4b) (51 stars) - ROCK Pi 4B
-- [sbx-releases](https://github.com/docker/sbx-releases) (598 stars) - Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure
-- [scrapoxy](https://github.com/scrapoxy/scrapoxy) (2396 stars) - Scrapoxy has been discontinued.
+- [sbx-releases](https://github.com/docker/sbx-releases) (600 stars) - Docker Sandboxes run AI coding agents in isolated environments on your machine or on Docker-managed cloud infrastructure
+- [scrapoxy](https://github.com/scrapoxy/scrapoxy) (2397 stars) - Scrapoxy has been discontinued.
 - [security-guide-for-developers](https://github.com/FallibleInc/security-guide-for-developers) (21111 stars) - Security Guide for Developers
-- [send-instances](https://github.com/timvisee/send-instances) (1152 stars) - 🌍 A list of public Send instances. Mirror.
-- [services-engineering](https://github.com/mmcgrana/services-engineering) (3699 stars) - A reading list for services engineering, with a focus on cloud infrastructure services
+- [send-instances](https://github.com/timvisee/send-instances) (1153 stars) - 🌍 A list of public Send instances. Mirror.
+- [services-engineering](https://github.com/mmcgrana/services-engineering) (3698 stars) - A reading list for services engineering, with a focus on cloud infrastructure services
 - [shade](https://github.com/openstack-archive/shade) (78 stars) - Client library for OpenStack containing Infra business logic. Mirror of code maintained at opendev.org.
 - [SharkPCB](https://github.com/AcheronProject/SharkPCB) (145 stars) - SharkPCB
 - [shipyard](https://github.com/ehazlett/shipyard) (6301 stars) - Composable Docker Management
-- [sites-using-cloudflare](https://github.com/pirate/sites-using-cloudflare) (1920 stars) - :broken_heart: Archived list of domains using Cloudflare DNS at the time of the CloudBleed announcement.
+- [sites-using-cloudflare](https://github.com/pirate/sites-using-cloudflare) (1919 stars) - :broken_heart: Archived list of domains using Cloudflare DNS at the time of the CloudBleed announcement.
 - [SL-060-PCB](https://github.com/0xCB-dev/SL-060-PCB) (9 stars) - Synth Labs 060 PCB Hardware Files
-- [slate](https://github.com/slatedocs/slate) (35954 stars) - Beautiful static documentation for your API
+- [slate](https://github.com/slatedocs/slate) (35953 stars) - Beautiful static documentation for your API
 - [Smokeless_UMAF](https://github.com/DavidS95/Smokeless_UMAF) (2509 stars) - Unknown
 - [SnowRunner](https://github.com/vsTerminus/SnowRunner) (17 stars) - Modifications to initial.pak for general improvements
-- [software-architecture-books](https://github.com/mhadidg/software-architecture-books) (11465 stars) - A comprehensive list of books on Software Architecture.
+- [software-architecture-books](https://github.com/mhadidg/software-architecture-books) (11467 stars) - A comprehensive list of books on Software Architecture.
 - [spec](https://github.com/app-registry/spec) (18 stars) - the working specification for a standard application registry
 - [st40](https://github.com/coarse/st40) (19 stars) - Open source 40% ortholinear keyboard PCB powered by STM32F072
 - [stacktach](https://github.com/openstack-archive/stacktach) (83 stars) - MOVED: now at https://opendev.org/x/stacktach
 - [stackube](https://github.com/openstack-archive/stackube) (134 stars) - MOVED: now at https://opendev.org/x/stackube
-- [stanford-cs-221-artificial-intelligence](https://github.com/afshinea/stanford-cs-221-artificial-intelligence) (3020 stars) - VIP cheatsheets for Stanford's CS 221 Artificial Intelligence
-- [structured-text-tools](https://github.com/dbohdan/structured-text-tools) (7156 stars) - A list of command-line tools for manipulating structured text data
+- [stanford-cs-221-artificial-intelligence](https://github.com/afshinea/stanford-cs-221-artificial-intelligence) (3021 stars) - VIP cheatsheets for Stanford's CS 221 Artificial Intelligence
+- [structured-text-tools](https://github.com/dbohdan/structured-text-tools) (7157 stars) - A list of command-line tools for manipulating structured text data
 - [switch-scores](https://github.com/ThereminGoat/switch-scores) (1221 stars) - PDF Repository of switch score sheets.
-- [system-design-101](https://github.com/ByteByteGoHq/system-design-101) (91865 stars) - Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.
-- [system-design-academy](https://github.com/systemdesign42/system-design-academy) (30086 stars) - If you want to become good at AI engineering & system design, join this newsletter 👇
+- [system-design-101](https://github.com/ByteByteGoHq/system-design-101) (91884 stars) - Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.
+- [system-design-academy](https://github.com/systemdesign42/system-design-academy) (30088 stars) - If you want to become good at AI engineering & system design, join this newsletter 👇
 - [system-design-interview](https://github.com/checkcheckzz/system-design-interview) (23933 stars) - System design interview for IT companies
-- [system-design-resources](https://github.com/InterviewReady/system-design-resources) (18585 stars) - These are the best resources for System Design on the Internet
-- [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) (145265 stars) - FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models
+- [system-design-resources](https://github.com/InterviewReady/system-design-resources) (18584 stars) - These are the best resources for System Design on the Internet
+- [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) (145269 stars) - FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models
 - [systems-reading](https://github.com/lorin/systems-reading) (205 stars) - Systems and failure reading list
-- [tembo](https://github.com/tembo/tembo) (1265 stars) - Unknown
+- [tembo](https://github.com/tembo/tembo) (1266 stars) - Unknown
 - [terracotta](https://github.com/openstack-archive/terracotta) (22 stars) - MOVED: now at https://opendev.org/x/terracotta
 - [terraform-examples](https://github.com/bgauduch/terraform-examples) (2 stars) - Library of Terraform examples, covering various topics, first-class citizen for demos !
-- [terraform-skill](https://github.com/antonbabenko/terraform-skill) (2544 stars) - Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns
-- [test-your-sysadmin-skills](https://github.com/trimstray/test-your-sysadmin-skills) (11920 stars) - A collection of Linux Sysadmin Test Questions and Answers. Test your knowledge and skills in different fields with these Q/A.
-- [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) (162959 stars) - Master the command line, in one page
+- [terraform-skill](https://github.com/antonbabenko/terraform-skill) (2545 stars) - Terraform & OpenTofu Skill for AI Agents - testing, modules, CI/CD, and production patterns
+- [test-your-sysadmin-skills](https://github.com/trimstray/test-your-sysadmin-skills) (11919 stars) - A collection of Linux Sysadmin Test Questions and Answers. Test your knowledge and skills in different fields with these Q/A.
+- [the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) (162970 stars) - Master the command line, in one page
 - [The_RoMac_rev2.1](https://github.com/The-Royal/The_RoMac_rev2.1) (84 stars) - A "Plaid" Inspired 12-Key Macro Pad
 - [TLS-Padding-Oracles](https://github.com/tls-attacker/TLS-Padding-Oracles) (125 stars) - New TLS Padding Oracles
 - [tokyo60ispflashing](https://github.com/davidfriar/tokyo60ispflashing) (11 stars) - Getting QMK programming up and running for the Tokyo 60 v3 - a quick guide for the reckless and impatient
-- [trackawesomelist](https://github.com/trackawesomelist/trackawesomelist) (720 stars) - Track 500+ Awesome List Updates, Track it - not just star it!
-- [trackerslist](https://github.com/ngosang/trackerslist) (56085 stars) - Updated list of public BitTorrent trackers
-- [tunnelto](https://github.com/agrinman/tunnelto) (7173 stars) - Expose your local web server to the internet with a public URL.
-- [UserLAnd](https://github.com/CypherpunkArmory/UserLAnd) (4362 stars) - Main UserLAnd Repository
+- [trackawesomelist](https://github.com/trackawesomelist/trackawesomelist) (721 stars) - Track 500+ Awesome List Updates, Track it - not just star it!
+- [trackerslist](https://github.com/ngosang/trackerslist) (56095 stars) - Updated list of public BitTorrent trackers
+- [tunnelto](https://github.com/agrinman/tunnelto) (7176 stars) - Expose your local web server to the internet with a public URL.
+- [UserLAnd](https://github.com/CypherpunkArmory/UserLAnd) (4363 stars) - Main UserLAnd Repository
 - [UT47.2](https://github.com/ai03-2725/UT47.2) (53 stars) - Hotswappable 40% keyboard based on Gnap
 - [ut47.2_keyboard_cases](https://github.com/elasticrash/ut47.2_keyboard_cases) (9 stars) - Unknown
 - [UT47.3](https://github.com/coarse/UT47.3) (7 stars) - STM32 40% keyboard based on Gnap
@@ -278,7 +278,7 @@
 - [wg-serverless](https://github.com/cncf/wg-serverless) (1527 stars) - CNCF Serverless WG
 - [what-happens-when-k8s](https://github.com/jamiehannaford/what-happens-when-k8s) (5106 stars) - 🤔  What happens when I type kubectl run?
 - [Wheels-Pack](https://github.com/50k-Customs/Wheels-Pack) (20 stars) - ETS2 mod presenting wheels pack by 50keda
-- [wifi-cracking](https://github.com/brannondorsey/wifi-cracking) (12836 stars) - Crack WPA/WPA2 Wi-Fi Routers with Airodump-ng and Aircrack-ng/Hashcat
-- [Win32-OpenSSH](https://github.com/PowerShell/Win32-OpenSSH) (8458 stars) - Win32 port of OpenSSH
-- [You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) (184847 stars) - A book series (2 published editions) on the JS language.
+- [wifi-cracking](https://github.com/brannondorsey/wifi-cracking) (12840 stars) - Crack WPA/WPA2 Wi-Fi Routers with Airodump-ng and Aircrack-ng/Hashcat
+- [Win32-OpenSSH](https://github.com/PowerShell/Win32-OpenSSH) (8459 stars) - Win32 port of OpenSSH
+- [You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) (184850 stars) - A book series (2 published editions) on the JS language.
 - [ziglings](https://github.com/ratfactor/ziglings) (4672 stars) - Learn the Zig programming language by fixing tiny broken programs.

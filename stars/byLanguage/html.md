@@ -1,28 +1,28 @@
 ## HTML (66 repositories)
-- [agenda](https://github.com/agenda/agenda) (9715 stars) - Lightweight job scheduling for Node.js
+- [agenda](https://github.com/agenda/agenda) (9716 stars) - Lightweight job scheduling for Node.js
 - [allure2](https://github.com/allure-framework/allure2) (5605 stars) - Allure Report is a flexible, lightweight multi-language test reporting tool. It provides clear graphical reports and allows everyone involved in the development process to extract the maximum of information from the everyday testing process
-- [alpine](https://github.com/alpinejs/alpine) (32104 stars) - A rugged, minimal framework for composing JavaScript behavior in your markup.
-- [awesome-ai-web-search](https://github.com/felladrin/awesome-ai-web-search) (1560 stars) - List of software that allows searching the web with the assistance of AI: https://hf.co/spaces/felladrin/awesome-ai-web-search
-- [awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) (30711 stars) - A one stop repository for generative AI research updates, interview resources, notebooks and much more!
+- [alpine](https://github.com/alpinejs/alpine) (32108 stars) - A rugged, minimal framework for composing JavaScript behavior in your markup.
+- [awesome-ai-web-search](https://github.com/felladrin/awesome-ai-web-search) (1561 stars) - List of software that allows searching the web with the assistance of AI: https://hf.co/spaces/felladrin/awesome-ai-web-search
+- [awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) (30723 stars) - A one stop repository for generative AI research updates, interview resources, notebooks and much more!
 - [awesome-hugo](https://github.com/theNewDynamic/awesome-hugo) (1082 stars) - A curated list of awesome things related to Hugo, The world's fastest framework for building websites.
 - [Awesome-Polybar](https://github.com/TiagoDanin/Awesome-Polybar) (500 stars) - Curated list of Polybar
-- [b612](https://github.com/polarsys/b612) (1551 stars) - Eclipse B612
-- [computer-science](https://github.com/ossu/computer-science) (213921 stars) - 🎓 Path to a free self-taught education in Computer Science!
+- [b612](https://github.com/polarsys/b612) (1553 stars) - Eclipse B612
+- [computer-science](https://github.com/ossu/computer-science) (213963 stars) - 🎓 Path to a free self-taught education in Computer Science!
 - [contour](https://github.com/projectcontour/contour) (3976 stars) - Contour is a Kubernetes ingress controller using Envoy proxy.
 - [cosr-back](https://github.com/commonsearch/cosr-back) (121 stars) - Backend of Common Search. Analyses webpages and sends them to the index.
 - [Danet](https://github.com/Savory/Danet) (531 stars) - The most mature backend framework for Deno. Create awesome HTTP and WebSocket server as well as KVQueue workers !
 - [doks](https://github.com/thuliteio/doks) (2368 stars) - Everything you need to build a stellar documentation website. Fast, accessible, and easy to use.
-- [easyeffects](https://github.com/wwmm/easyeffects) (10641 stars) - Limiter, compressor, convolver, equalizer and auto volume and many other plugins for PipeWire applications
+- [easyeffects](https://github.com/wwmm/easyeffects) (10646 stars) - Limiter, compressor, convolver, equalizer and auto volume and many other plugins for PipeWire applications
 - [eng-hiring](https://github.com/18F/eng-hiring) (46 stars) - 18F Engineering's guide to candidate selection, from resume screen to offer.
 - [fingerprinting-guidance](https://github.com/w3c/fingerprinting-guidance) (67 stars) - What is browser fingerprinting and how should specification authors address it.
-- [free-for-dev](https://github.com/ripienaar/free-for-dev) (146345 stars) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
+- [free-for-dev](https://github.com/ripienaar/free-for-dev) (146400 stars) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
 - [front-end-handbook](https://github.com/FrontendMasters/front-end-handbook) (1822 stars) - The resources and tools for learning about the practice of front-end development.
 - [front-end-handbook-2017](https://github.com/FrontendMasters/front-end-handbook-2017) (3769 stars) - 2017 edition of our front-end development guide
 - [front-end-handbook-2018](https://github.com/FrontendMasters/front-end-handbook-2018) (4170 stars) - 2018 edition of our front-end development handbook
 - [git-flow-cheatsheet](https://github.com/danielkummer/git-flow-cheatsheet) (2513 stars) - A cheatsheet on the usage of git flow
-- [git-stats](https://github.com/IonicaBizau/git-stats) (6597 stars) - 🍀 Local git statistics with GitHub-like calendars.
-- [go101](https://github.com/go101/go101) (6063 stars) - An up-to-date (unofficial) knowledge base for Go programming self learning
-- [hacker-laws](https://github.com/dwmkerr/hacker-laws) (27987 stars) - 🧠 Laws, Theories, Principles and Patterns for developers and technologists.
+- [git-stats](https://github.com/IonicaBizau/git-stats) (6595 stars) - 🍀 Local git statistics with GitHub-like calendars.
+- [go101](https://github.com/go101/go101) (6061 stars) - An up-to-date (unofficial) knowledge base for Go programming self learning
+- [hacker-laws](https://github.com/dwmkerr/hacker-laws) (27990 stars) - 🧠 Laws, Theories, Principles and Patterns for developers and technologists.
 - [helm-operator-get-started](https://github.com/fluxcd/helm-operator-get-started) (445 stars) - Managing Helm releases with Flux Helm Operator
 - [hermit](https://github.com/Track3/hermit) (1150 stars) - A minimal & fast Hugo theme for bloggers
 - [hugo-cloak-email](https://github.com/martignoni/hugo-cloak-email) (143 stars) - A Hugo theme component to cloak email adresses
@@ -35,7 +35,7 @@
 - [kubernetes-goat](https://github.com/madhuakula/kubernetes-goat) (5979 stars) - Kubernetes Goat is a "Vulnerable by Design" cluster environment to learn and practice Kubernetes security using an interactive hands-on playground 🚀
 - [languagemodels](https://github.com/jncraton/languagemodels) (1185 stars) - Explore large language models in 512MB of RAM
 - [LetoReader](https://github.com/DavideWiest/LetoReader) (321 stars) - A free self-hostable speed reader. Highly customizable. Implements chunking (RSVP), pacing and highlighting. Modern UI and local-storage only.
-- [lever](https://github.com/github/lever) (311 stars) - Copilot skills for building feedback loops, delegating safely, and moving repeatable work into automations.
+- [lever](https://github.com/github/lever) (312 stars) - Copilot skills for building feedback loops, delegating safely, and moving repeatable work into automations.
 - [libsodium.js](https://github.com/jedisct1/libsodium.js) (1167 stars) - libsodium compiled to Webassembly and pure JavaScript, with convenient wrappers.
 - [llm-prices](https://github.com/simonw/llm-prices) (202 stars) - Prices of various LLMs
 - [material-design-lite](https://github.com/google/material-design-lite) (32194 stars) - Material Design Components in HTML/CSS/JS
@@ -44,24 +44,24 @@
 - [open-source-rover](https://github.com/nasa-jpl/open-source-rover) (9864 stars) - A build-it-yourself, 6-wheel rover based on the rovers on Mars!
 - [openfaas-flux](https://github.com/stefanprodan/openfaas-flux) (79 stars) - OpenFaaS Kubernetes cluster state management with FluxCD
 - [openstack-manuals](https://github.com/openstack/openstack-manuals) (427 stars) - OpenStack Manuals. Mirror of code maintained at opendev.org.
-- [pdfs](https://github.com/tpn/pdfs) (10293 stars) - Technically-oriented PDF Collection (Papers, Specs, Decks, Manuals, etc) — browse & search it at tpn.github.io/pdfs
+- [pdfs](https://github.com/tpn/pdfs) (10295 stars) - Technically-oriented PDF Collection (Papers, Specs, Decks, Manuals, etc) — browse & search it at tpn.github.io/pdfs
 - [plural](https://github.com/pluralsh/plural) (1511 stars) - Enterprise Kubernetes management, accelerated. 🚀
 - [public-pentesting-reports](https://github.com/juliocesarfort/public-pentesting-reports) (9880 stars) - A list of public penetration test reports published by several consulting firms and academic security groups.
 - [python-anti-patterns](https://github.com/quantifiedcode/python-anti-patterns) (1732 stars) - An open collection of Python anti-patterns and worst practices.
-- [recipes](https://github.com/TandoorRecipes/recipes) (8788 stars) - Application for managing recipes, planning meals, building shopping lists and much much more!
+- [recipes](https://github.com/TandoorRecipes/recipes) (8787 stars) - Application for managing recipes, planning meals, building shopping lists and much much more!
 - [SCS](https://github.com/innoq/SCS) (348 stars) - Self-Contained Systems
 - [security-txt](https://github.com/securitytxt/security-txt) (1892 stars) - A proposed standard that allows websites to define security policies.
 - [selfoss](https://github.com/fossar/selfoss) (2482 stars) - multipurpose rss reader, live stream, mashup, aggregation web application
-- [slsa](https://github.com/slsa-framework/slsa) (1985 stars) - Supply-chain Levels for Software Artifacts
-- [SONiC](https://github.com/sonic-net/SONiC) (2998 stars) - Landing page for Software for Open Networking in the Cloud (SONiC) - https://sonic-net.github.io/SONiC/
+- [slsa](https://github.com/slsa-framework/slsa) (1986 stars) - Supply-chain Levels for Software Artifacts
+- [SONiC](https://github.com/sonic-net/SONiC) (2999 stars) - Landing page for Software for Open Networking in the Cloud (SONiC) - https://sonic-net.github.io/SONiC/
 - [spinnaker-deploymentmanager](https://github.com/GoogleCloudPlatform/spinnaker-deploymentmanager) (56 stars) - Unknown
 - [subspace](https://github.com/subspacecommunity/subspace) (1801 stars) - A fork of the simple WireGuard VPN server GUI community maintained
 - [systematically-improving-rag](https://github.com/jxnl/systematically-improving-rag) (257 stars) - Unknown
-- [tag-security](https://github.com/cncf/tag-security) (2266 stars) - 🔐CNCF Security Technical Advisory Group -- secure access, policy control, privacy, auditing, explainability and more!
+- [tag-security](https://github.com/cncf/tag-security) (2265 stars) - 🔐CNCF Security Technical Advisory Group -- secure access, policy control, privacy, auditing, explainability and more!
 - [testing-distributed-systems](https://github.com/asatarin/testing-distributed-systems) (2656 stars) - Curated list of resources on testing distributed systems
 - [the-zen-of-go](https://github.com/davecheney/the-zen-of-go) (246 stars) - https://the-zen-of-go.netlify.com
 - [tianocore.github.io](https://github.com/tianocore/tianocore.github.io) (1421 stars) - Tianocore website
-- [tools](https://github.com/standardebooks/tools) (1702 stars) - The Standard Ebooks toolset for producing our ebook files.
-- [web-starter-kit](https://github.com/google/web-starter-kit) (18255 stars) - Web Starter Kit - a workflow for multi-device websites
+- [tools](https://github.com/standardebooks/tools) (1703 stars) - The Standard Ebooks toolset for producing our ebook files.
+- [web-starter-kit](https://github.com/google/web-starter-kit) (18253 stars) - Web Starter Kit - a workflow for multi-device websites
 - [website](https://github.com/kubernetes/website) (5464 stars) - Kubernetes website and documentation repo:
-- [zoraxy](https://github.com/tobychui/zoraxy) (5627 stars) - A general purpose HTTP reverse proxy and forwarding tool. Now written in Go!
+- [zoraxy](https://github.com/tobychui/zoraxy) (5631 stars) - A general purpose HTTP reverse proxy and forwarding tool. Now written in Go!
