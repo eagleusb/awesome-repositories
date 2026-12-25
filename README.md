@@ -2,17 +2,17 @@
 
 ## Last 5 Repositories
 
-- [avelino/awesome-go](https://github.com/avelino/awesome-go) (201457 stars) — updated 2026-12-24 06:52:45 UTC
-- [markbates/goth](https://github.com/markbates/goth) (6631 stars) — updated 2026-12-24 06:52:45 UTC
-- [Stirling-Tools/Stirling-PDF](https://github.com/Stirling-Tools/Stirling-PDF) (99670 stars) — updated 2026-12-24 06:52:40 UTC
-- [gohugoio/hugo](https://github.com/gohugoio/hugo) (90978 stars) — updated 2026-12-24 06:52:40 UTC
-- [karpathy/autoresearch](https://github.com/karpathy/autoresearch) (102836 stars) — updated 2026-12-24 06:52:39 UTC
+- [sindresorhus/awesome](https://github.com/sindresorhus/awesome) (558149 stars) — updated 2026-12-25 07:10:02 UTC
+- [directus/directus](https://github.com/directus/directus) (39447 stars) — updated 2026-12-25 07:10:00 UTC
+- [open-telemetry/opentelemetry-operator](https://github.com/open-telemetry/opentelemetry-operator) (1800 stars) — updated 2026-12-25 07:09:57 UTC
+- [etcd-io/etcd](https://github.com/etcd-io/etcd) (52853 stars) — updated 2026-12-25 07:09:56 UTC
+- [yetone/magpie](https://github.com/yetone/magpie) (52084 stars) — updated 2026-12-25 07:09:48 UTC
 
 ## Top 5 Languages
 - [Go](stars/byLanguage/go.md) (2279 repositories, 34.76%)
 - [Python](stars/byLanguage/python.md) (902 repositories, 13.76%)
-- [TypeScript](stars/byLanguage/typescript.md) (588 repositories, 8.97%)
-- [Rust](stars/byLanguage/rust.md) (564 repositories, 8.60%)
+- [TypeScript](stars/byLanguage/typescript.md) (586 repositories, 8.94%)
+- [Rust](stars/byLanguage/rust.md) (566 repositories, 8.63%)
 - [JavaScript](stars/byLanguage/javascript.md) (429 repositories, 6.54%)
 
 ## All Languages
@@ -95,7 +95,7 @@
 - [RobotFramework](stars/byLanguage/robotframework.md) (1 repositories, 0.02%)
 - [Roff](stars/byLanguage/roff.md) (3 repositories, 0.05%)
 - [Ruby](stars/byLanguage/ruby.md) (80 repositories, 1.22%)
-- [Rust](stars/byLanguage/rust.md) (564 repositories, 8.60%)
+- [Rust](stars/byLanguage/rust.md) (566 repositories, 8.63%)
 - [Scala](stars/byLanguage/scala.md) (9 repositories, 0.14%)
 - [SCSS](stars/byLanguage/scss.md) (10 repositories, 0.15%)
 - [Shell](stars/byLanguage/shell.md) (142 repositories, 2.17%)
@@ -106,7 +106,7 @@
 - [SystemVerilog](stars/byLanguage/systemverilog.md) (1 repositories, 0.02%)
 - [templ](stars/byLanguage/templ.md) (1 repositories, 0.02%)
 - [TeX](stars/byLanguage/tex.md) (5 repositories, 0.08%)
-- [TypeScript](stars/byLanguage/typescript.md) (588 repositories, 8.97%)
+- [TypeScript](stars/byLanguage/typescript.md) (586 repositories, 8.94%)
 - [Unknown](stars/byLanguage/unknown.md) (283 repositories, 4.32%)
 - [V](stars/byLanguage/v.md) (5 repositories, 0.08%)
 - [Vala](stars/byLanguage/vala.md) (1 repositories, 0.02%)
