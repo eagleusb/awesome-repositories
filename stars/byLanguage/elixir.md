@@ -1,9 +1,9 @@
 ## Elixir (8 repositories)
-- [analytics](https://github.com/plausible/analytics) (30222 stars) - Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.
+- [analytics](https://github.com/plausible/analytics) (30227 stars) - Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.
 - [cog](https://github.com/operable/cog) (916 stars) - Bringing the power of the command line to chat
-- [firezone](https://github.com/firezone/firezone) (9229 stars) - Blazing-fast remote access
+- [firezone](https://github.com/firezone/firezone) (9230 stars) - Blazing-fast remote access
 - [Lynx](https://github.com/Clivern/Lynx) (368 stars) - 🐺 A Fast, Secure and Reliable Terraform Backend, Set up in Minutes.
-- [phoenix](https://github.com/phoenixframework/phoenix) (23244 stars) - Peace of mind from prototype to production
-- [phoenix_live_view](https://github.com/phoenixframework/phoenix_live_view) (6845 stars) - Rich, real-time user experiences with server-rendered HTML
+- [phoenix](https://github.com/phoenixframework/phoenix) (23245 stars) - Peace of mind from prototype to production
+- [phoenix_live_view](https://github.com/phoenixframework/phoenix_live_view) (6844 stars) - Rich, real-time user experiences with server-rendered HTML
 - [serviceradar](https://github.com/carverauto/serviceradar) (944 stars) - Open-Source Network Management, Monitoring, ITOM, Observability, and Security Analytics
 - [supavisor](https://github.com/supabase/supavisor) (2304 stars) - A cloud-native, multi-tenant Postgres connection pooler.

@@ -1,6 +1,6 @@
 ## Objective-C (5 repositories)
 - [AnyBar](https://github.com/tonsky/AnyBar) (6032 stars) - OS X menubar status indicator
 - [chrome-cli](https://github.com/prasmussen/chrome-cli) (2817 stars) - Control Google Chrome from the command line
-- [darling](https://github.com/darlinghq/darling) (14101 stars) - Darwin/macOS emulation layer for Linux
+- [darling](https://github.com/darlinghq/darling) (14107 stars) - Darwin/macOS emulation layer for Linux
 - [phoenix](https://github.com/kasper/phoenix) (4539 stars) - A lightweight macOS window and app manager scriptable with JavaScript
 - [routerkeygenPC](https://github.com/routerkeygen/routerkeygenPC) (314 stars) - Qt Port for Linux, Mac OSX and Windows
