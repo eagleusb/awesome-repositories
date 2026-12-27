@@ -1,16 +1,16 @@
 ## CSS (32 repositories)
 - [98.css](https://github.com/jdan/98.css) (11688 stars) - A design system for building faithful recreations of old UIs
-- [arc-theme](https://github.com/horst3180/arc-theme) (8226 stars) - A flat theme with transparent elements
-- [architecture-decision-record](https://github.com/architecture-decision-record/architecture-decision-record) (17695 stars) - Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation
-- [awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) (9623 stars) - List of awesome CSS frameworks in 2027
-- [awesome-programmers](https://github.com/rekihattori/awesome-programmers) (2578 stars) - A list of history's greatest software engineers and tech pioneers
+- [arc-theme](https://github.com/horst3180/arc-theme) (8225 stars) - A flat theme with transparent elements
+- [architecture-decision-record](https://github.com/architecture-decision-record/architecture-decision-record) (17699 stars) - Architecture decision record (ADR) examples for software planning, IT leadership, and template documentation
+- [awesome-css-frameworks](https://github.com/troxler/awesome-css-frameworks) (9624 stars) - List of awesome CSS frameworks in 2027
+- [awesome-programmers](https://github.com/rekihattori/awesome-programmers) (2577 stars) - A list of history's greatest software engineers and tech pioneers
 - [cli-guidelines](https://github.com/cli-guidelines/cli-guidelines) (3954 stars) - A guide to help you write better command-line programs, taking traditional UNIX principles and updating them for the modern day.
-- [cs16.css](https://github.com/ekmas/cs16.css) (2032 stars) - CSS library based on Counter Strike 1.6 UI.
+- [cs16.css](https://github.com/ekmas/cs16.css) (2033 stars) - CSS library based on Counter Strike 1.6 UI.
 - [csstyle](https://github.com/csstyle-org/csstyle) (49 stars) - clean, simple styling for styling the web.
 - [curriculum](https://github.com/opsschool/curriculum) (1632 stars) - Ops School Curriculum
 - [dalai](https://github.com/cocktailpeanut/dalai) (12842 stars) - The simplest way to run LLaMA on your local machine
 - [deezer-linux](https://github.com/aunetx/deezer-linux) (651 stars) - An universal linux port of deezer, supporting Flatpak, Appimage, Snap, RPM, DEB...
-- [Fira](https://github.com/mozilla/Fira) (5124 stars) - DEPRECATED - Mozilla's new typeface, used in Firefox OS
+- [Fira](https://github.com/mozilla/Fira) (5123 stars) - DEPRECATED - Mozilla's new typeface, used in Firefox OS
 - [goflow](https://github.com/s8sg/goflow) (1379 stars) - A Golang based high performance, scalable and distributed workflow framework
 - [gtk](https://github.com/dracula/gtk) (1065 stars) - 🧛🏻‍♂️ Dark theme for GTK
 - [http2-explained](https://github.com/bagder/http2-explained) (2303 stars) - A detailed document explaining and documenting HTTP/2, the successor to the widely popular HTTP/1.1 protocol
@@ -18,7 +18,7 @@
 - [juliamono](https://github.com/cormullion/juliamono) (1722 stars) - JuliaMono is a monospaced font for scientific and technical users, with comprehensive Unicode support.
 - [LookingGlass](https://github.com/ramnode/LookingGlass) (95 stars) - A Python-backed Looking Glass in the spirit of https://github.com/telephone/LookingGlass
 - [mazanoke](https://github.com/civilblur/mazanoke) (2760 stars) - A self-hosted local image optimizer that runs in your browser.
-- [Nordic](https://github.com/EliverLara/Nordic) (2756 stars) - :snowflake: Dark Gtk3.20+ theme created using the awesome Nord color pallete.
+- [Nordic](https://github.com/EliverLara/Nordic) (2758 stars) - :snowflake: Dark Gtk3.20+ theme created using the awesome Nord color pallete.
 - [onestlatech.github.io](https://github.com/onestlatech/onestlatech.github.io) (173 stars) - ✊ Manifeste des travailleuses et travailleurs du numérique pour une autre réforme des retraites
 - [Practical-Cryptography-for-Developers-Book](https://github.com/nakov/Practical-Cryptography-for-Developers-Book) (3868 stars) - Practical Cryptography for Developers: Hashes, MAC, Key Derivation, DHKE, Symmetric and Asymmetric Ciphers, Public Key Cryptosystems, RSA, Elliptic Curves, ECC, secp256k1, ECDH, ECIES, Digital Signatures, ECDSA, EdDSA
 - [pyets2_telemetry_server](https://github.com/thomasa88/pyets2_telemetry_server) (20 stars) - pyets2_telemetry_server provides a web dashboard for Euro Truck Simulator 2 in Linux, allowing the dashboard to be shown on a separate screen or phone/tablet.
@@ -29,5 +29,5 @@
 - [source-sans](https://github.com/adobe-fonts/source-sans) (3785 stars) - Sans serif font family for user interface environments
 - [tabler-react](https://github.com/tabler/tabler-react) (2289 stars) - React components and demo for the Tabler UI theme.
 - [tachyons](https://github.com/tachyons-css/tachyons) (11733 stars) - Functional css for humans
-- [thejsway](https://github.com/thejsway/thejsway) (7878 stars) - The JavaScript Way book
+- [thejsway](https://github.com/thejsway/thejsway) (7877 stars) - The JavaScript Way book
 - [write-ups-2015](https://github.com/ctfs/write-ups-2015) (1998 stars) - Wiki-like CTF write-ups repository, maintained by the community. 2015
