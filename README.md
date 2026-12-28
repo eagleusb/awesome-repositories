@@ -2,18 +2,18 @@
 
 ## Last 5 Repositories
 
-- [Hack-with-Github/Awesome-Hacking](https://github.com/Hack-with-Github/Awesome-Hacking) (129301 stars) — updated 2026-12-27 06:41:59 UTC
-- [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) (75994 stars) — updated 2026-12-27 06:41:52 UTC
-- [benbjohnson/litestream](https://github.com/benbjohnson/litestream) (14877 stars) — updated 2026-12-27 06:41:51 UTC
-- [ActivityWatch/activitywatch](https://github.com/ActivityWatch/activitywatch) (20224 stars) — updated 2026-12-27 06:41:49 UTC
-- [oven-sh/bun](https://github.com/oven-sh/bun) (97575 stars) — updated 2026-12-27 06:41:45 UTC
+- [jdx/mise](https://github.com/jdx/mise) (37502 stars) — updated 2026-12-28 07:34:09 UTC
+- [AppFlowy-IO/AppFlowy](https://github.com/AppFlowy-IO/AppFlowy) (81006 stars) — updated 2026-12-28 07:34:07 UTC
+- [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) (141009 stars) — updated 2026-12-28 07:34:07 UTC
+- [openai/whisper](https://github.com/openai/whisper) (116531 stars) — updated 2026-12-28 07:34:07 UTC
+- [EasyTier/EasyTier](https://github.com/EasyTier/EasyTier) (16047 stars) — updated 2026-12-28 07:34:04 UTC
 
 ## Top 5 Languages
 - [Go](stars/byLanguage/go.md) (2279 repositories, 34.74%)
 - [Python](stars/byLanguage/python.md) (904 repositories, 13.78%)
 - [TypeScript](stars/byLanguage/typescript.md) (588 repositories, 8.96%)
 - [Rust](stars/byLanguage/rust.md) (567 repositories, 8.64%)
-- [JavaScript](stars/byLanguage/javascript.md) (429 repositories, 6.54%)
+- [JavaScript](stars/byLanguage/javascript.md) (430 repositories, 6.55%)
 
 ## All Languages
 - [Assembly](stars/byLanguage/assembly.md) (6 repositories, 0.09%)
@@ -58,7 +58,7 @@
 - [HolyC](stars/byLanguage/holyc.md) (1 repositories, 0.02%)
 - [HTML](stars/byLanguage/html.md) (66 repositories, 1.01%)
 - [Java](stars/byLanguage/java.md) (87 repositories, 1.33%)
-- [JavaScript](stars/byLanguage/javascript.md) (429 repositories, 6.54%)
+- [JavaScript](stars/byLanguage/javascript.md) (430 repositories, 6.55%)
 - [Jinja](stars/byLanguage/jinja.md) (11 repositories, 0.17%)
 - [Jsonnet](stars/byLanguage/jsonnet.md) (7 repositories, 0.11%)
 - [Jupyter Notebook](stars/byLanguage/jupyternotebook.md) (42 repositories, 0.64%)
@@ -84,7 +84,6 @@
 - [Perl](stars/byLanguage/perl.md) (11 repositories, 0.17%)
 - [PHP](stars/byLanguage/php.md) (41 repositories, 0.62%)
 - [PLpgSQL](stars/byLanguage/plpgsql.md) (14 repositories, 0.21%)
-- [Pony](stars/byLanguage/pony.md) (1 repositories, 0.02%)
 - [PostScript](stars/byLanguage/postscript.md) (1 repositories, 0.02%)
 - [PowerShell](stars/byLanguage/powershell.md) (7 repositories, 0.11%)
 - [Prolog](stars/byLanguage/prolog.md) (1 repositories, 0.02%)
