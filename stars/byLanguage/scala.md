@@ -1,6 +1,6 @@
 ## Scala (9 repositories)
-- [chronon](https://github.com/airbnb/chronon) (1090 stars) - Chronon is a data platform for serving for AI/ML applications.
-- [chronos](https://github.com/mesos/chronos) (4367 stars) - Fault tolerant job scheduler for Mesos which handles dependencies and ISO8601 based schedules
+- [chronon](https://github.com/airbnb/chronon) (1091 stars) - Chronon is a data platform for serving for AI/ML applications.
+- [chronos](https://github.com/mesos/chronos) (4368 stars) - Fault tolerant job scheduler for Mesos which handles dependencies and ISO8601 based schedules
 - [collins](https://github.com/tumblr/collins) (574 stars) - groovy kind of love
 - [finagle](https://github.com/twitter/finagle) (8867 stars) - A fault tolerant, protocol-agnostic RPC system
 - [gatling](https://github.com/gatling/gatling) (6980 stars) - Modern Load Testing as Code
