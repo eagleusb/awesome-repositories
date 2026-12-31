@@ -1,35 +1,35 @@
 ## PHP (41 repositories)
-- [ampache](https://github.com/ampache/ampache) (3854 stars) - A web based audio/video streaming application and file manager allowing you to access your music & videos from anywhere, using almost any internet enabled device.
-- [awesome-appsec](https://github.com/paragonie/awesome-appsec) (7177 stars) - A curated list of resources for learning about application security
+- [ampache](https://github.com/ampache/ampache) (3855 stars) - A web based audio/video streaming application and file manager allowing you to access your music & videos from anywhere, using almost any internet enabled device.
+- [awesome-appsec](https://github.com/paragonie/awesome-appsec) (7178 stars) - A curated list of resources for learning about application security
 - [Baikal](https://github.com/sabre-io/Baikal) (3418 stars) - Baïkal is a Calendar+Contacts server
 - [cachet](https://github.com/cachethq/cachet) (15276 stars) - 🚦 Cachet, the open source, self-hosted status page system.
-- [cacti](https://github.com/Cacti/cacti) (1911 stars) - Cacti ™
+- [cacti](https://github.com/Cacti/cacti) (1912 stars) - Cacti ™
 - [crater](https://github.com/crater-invoice-inc/crater) (8366 stars) - Open Source Invoicing Solution for Individuals & Businesses
 - [cypht](https://github.com/cypht-org/cypht) (1855 stars) - Cypht: Lightweight Open Source webmail aggregator [PHP, JS].  Supports IMAP/SMTP, JMAP and EWS (Exchange Web Services)
-- [Erugo](https://github.com/ErugoOSS/Erugo) (1231 stars) - A powerful, self-hosted file-sharing platform built with PHP and Laravel with a Vue.js frontend. It offers secure, customizable file-transfer capabilities through an elegant user interface, giving you complete control over your data while providing a seamless experience for both senders and recipients.
+- [Erugo](https://github.com/ErugoOSS/Erugo) (1233 stars) - A powerful, self-hosted file-sharing platform built with PHP and Laravel with a Vue.js frontend. It offers secure, customizable file-transfer capabilities through an elegant user interface, giving you complete control over your data while providing a seamless experience for both senders and recipients.
 - [framework](https://github.com/flarum/framework) (6776 stars) - Simple forum software for building great communities.
-- [grav](https://github.com/getgrav/grav) (15755 stars) - Modern, Crazy Fast, Ridiculously Easy and Amazingly Powerful Flat-File CMS powered by PHP, Markdown, Twig, and Symfony
+- [grav](https://github.com/getgrav/grav) (15754 stars) - Modern, Crazy Fast, Ridiculously Easy and Amazingly Powerful Flat-File CMS powered by PHP, Markdown, Twig, and Symfony
 - [investbrain](https://github.com/investbrainapp/investbrain) (944 stars) - Smart LLM-enabled investment tracker that consolidates and monitors market performance across your different brokerages
-- [invoiceninja](https://github.com/invoiceninja/invoiceninja) (10832 stars) - A source-available invoice, quote, project and time-tracking app built with Laravel
-- [InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) (3343 stars) - A self-hosted open source application for managing your invoices, clients and payments.
-- [kanboard](https://github.com/kanboard/kanboard) (10028 stars) - Kanban project management software
+- [invoiceninja](https://github.com/invoiceninja/invoiceninja) (10834 stars) - A source-available invoice, quote, project and time-tracking app built with Laravel
+- [InvoicePlane](https://github.com/InvoicePlane/InvoicePlane) (3344 stars) - A self-hosted open source application for managing your invoices, clients and payments.
+- [kanboard](https://github.com/kanboard/kanboard) (10029 stars) - Kanban project management software
 - [kloxo](https://github.com/mustafaramadhan/kloxo) (334 stars) - This is special edition (fork) of Kloxo with many features not existing on Kloxo official release (6.1.12+).  This fork named as Kloxo-MR (meaning 'Kloxo fork by Mustafa Ramadhan')
 - [librenms](https://github.com/librenms/librenms) (5104 stars) - Community-based GPL-licensed network monitoring system
-- [matomo](https://github.com/matomo-org/matomo) (22142 stars) - Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️  – Pull Requests welcome!
-- [MISP](https://github.com/MISP/MISP) (6834 stars) - MISP (core software) - Open Source Threat Intelligence and Sharing Platform
+- [matomo](https://github.com/matomo-org/matomo) (22144 stars) - Empowering People Ethically 🚀 — Matomo is hiring! Join us → https://matomo.org/jobs Matomo is the leading open-source alternative to Google Analytics, giving you complete control and built-in privacy. Easily collect, visualise, and analyse data from websites & apps. Star us on GitHub ⭐️  – Pull Requests welcome!
+- [MISP](https://github.com/MISP/MISP) (6835 stars) - MISP (core software) - Open Source Threat Intelligence and Sharing Platform
 - [moode](https://github.com/moode-player/moode) (1480 stars) - moOde sources and configs
 - [nZEDb](https://github.com/nZEDb/nZEDb) (642 stars) - nZEDb - a fork of nnplus(2011) | NNTP / Usenet / Newsgroup indexer.
 - [observium-community-edition](https://github.com/DanielleHuisman/observium-community-edition) (58 stars) - Unofficial mirror of Observium Community Edition. Automatic updates through a GitHub Actions workflow.
 - [paseto](https://github.com/paragonie/paseto) (3403 stars) - Platform-Agnostic Security Tokens
 - [php-pm](https://github.com/php-pm/php-pm) (6529 stars) - PPM is a process manager, supercharger and load balancer for modern PHP applications.
-- [pixelfed](https://github.com/pixelfed/pixelfed) (7183 stars) - Photo Sharing. For Everyone.
+- [pixelfed](https://github.com/pixelfed/pixelfed) (7186 stars) - Photo Sharing. For Everyone.
 - [polr](https://github.com/cydrobolt/polr) (5073 stars) - :aerial_tramway: A modern, powerful, and robust URL shortener
 - [pydio-core](https://github.com/pydio/pydio-core) (867 stars) - Pydio 8 official repository
 - [QuickDash](https://github.com/bemosior/QuickDash) (14 stars) - An easily installed PHP web dashboard that displays a simple status message about web services based on HTTP response code and HTML content.
 - [racktables](https://github.com/RackTables/racktables) (815 stars) - RackTables current development repository
 - [rainloop-webmail](https://github.com/RainLoop/rainloop-webmail) (4105 stars) - Simple, modern & fast web-based email client
-- [roundcubemail](https://github.com/roundcube/roundcubemail) (7355 stars) - The Roundcube Webmail suite
-- [SecLists](https://github.com/danielmiessler/SecLists) (75615 stars) - SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
+- [roundcubemail](https://github.com/roundcube/roundcubemail) (7356 stars) - The Roundcube Webmail suite
+- [SecLists](https://github.com/danielmiessler/SecLists) (75633 stars) - SecLists is the security tester's companion. It's a collection of multiple types of lists used during security assessments, collected in one place. List types include usernames, passwords, URLs, sensitive data patterns, fuzzing payloads, web shells, and many more.
 - [server](https://github.com/hashtopolis/server) (1854 stars) - Hashtopolis - distributed password cracking with Hashcat
 - [sonerezh](https://github.com/Sonerezh/sonerezh) (772 stars) - A self-hosted, web-based application to stream your music, everywhere.
 - [spotweb](https://github.com/spotweb/spotweb) (695 stars) - Decentralized community
@@ -37,6 +37,6 @@
 - [TeamPass](https://github.com/nilsteampassnet/TeamPass) (1929 stars) - Self-hosted collaborative password manager for teams: folder-level access control, AES-256-GCM encryption, LDAP/AD, OAuth2 SSO, audit trail, REST API, browser extension. PHP/MySQL, Docker.
 - [thelia](https://github.com/thelia/thelia) (885 stars) - Thelia is an open-source e-commerce CMS and framework built on Symfony 7 and API Platform.
 - [UNIT3D](https://github.com/HDInnovations/UNIT3D) (2456 stars) - UNIT3D is a private torrent tracker built using Laravel, Livewire and AlpineJS.
-- [wallabag](https://github.com/wallabag/wallabag) (13126 stars) - wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
+- [wallabag](https://github.com/wallabag/wallabag) (13124 stars) - wallabag is a self hostable application for saving web pages: Save and classify articles. Read them later. Freely.
 - [WebPageTest](https://github.com/catchpoint/WebPageTest) (3306 stars) - Official repository for WebPageTest
-- [wp-sentry](https://github.com/stayallive/wp-sentry) (396 stars) - A (unofficial) WordPress plugin reporting PHP and JavaScript errors to Sentry.
+- [wp-sentry](https://github.com/stayallive/wp-sentry) (397 stars) - A (unofficial) WordPress plugin reporting PHP and JavaScript errors to Sentry.
