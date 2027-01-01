@@ -1,15 +1,15 @@
 ## Swift (14 repositories)
-- [agent-sessions](https://github.com/jazzyalex/agent-sessions) (982 stars) - Local-first macOS app to browse, search, analyze, and resume supported AI coding-agent session history across Codex, Claude Code, OpenCode, Cursor Agent, Antigravity, Hermes, OpenClaw, Copilot CLI, and more.
-- [Amethyst](https://github.com/ianyh/Amethyst) (16376 stars) - Automatic tiling window manager for macOS à la xmonad.
-- [bitchat](https://github.com/permissionlesstech/bitchat) (37434 stars) - bluetooth mesh chat, IRC vibes
+- [agent-sessions](https://github.com/jazzyalex/agent-sessions) (983 stars) - Local-first macOS app to browse, search, analyze, and resume supported AI coding-agent session history across Codex, Claude Code, OpenCode, Cursor Agent, Antigravity, Hermes, OpenClaw, Copilot CLI, and more.
+- [Amethyst](https://github.com/ianyh/Amethyst) (16375 stars) - Automatic tiling window manager for macOS à la xmonad.
+- [bitchat](https://github.com/permissionlesstech/bitchat) (37440 stars) - bluetooth mesh chat, IRC vibes
 - [Cilicon](https://github.com/traderepublic/Cilicon) (1213 stars) - 🛠️ Self-Hosted ephemeral macOS CI on Apple Silicon
-- [container](https://github.com/apple/container) (52856 stars) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
-- [FluidAudio](https://github.com/FluidInference/FluidAudio) (3494 stars) - Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
-- [FluidVoice](https://github.com/altic-dev/FluidVoice) (13924 stars) - Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more
+- [container](https://github.com/apple/container) (52866 stars) - A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon.
+- [FluidAudio](https://github.com/FluidInference/FluidAudio) (3503 stars) - Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.
+- [FluidVoice](https://github.com/altic-dev/FluidVoice) (13946 stars) - Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more
 - [iGlance](https://github.com/iglance/iGlance) (2487 stars) - Free system monitor for OSX and macOS. See all system information at a glance in the menu bar.
 - [PairPods](https://github.com/wozniakpawel/PairPods) (884 stars) - Free and open source app to share audio on macOS
-- [stats](https://github.com/exelban/stats) (44363 stars) - macOS system monitor in your menu bar
-- [tart](https://github.com/openai/tart) (8529 stars) - macOS and Linux VMs on Apple Silicon to use in CI and other automations
+- [stats](https://github.com/exelban/stats) (44382 stars) - macOS system monitor in your menu bar
+- [tart](https://github.com/openai/tart) (8544 stars) - macOS and Linux VMs on Apple Silicon to use in CI and other automations
 - [till-dusk](https://github.com/mattBonfanti/till-dusk) (1 stars) - Menu-bar battery forecast for macOS, powered by Mistral's Timestral
-- [UnnaturalScrollWheels](https://github.com/ther0n/UnnaturalScrollWheels) (4254 stars) - Invert scroll direction for physical scroll wheels while maintaining "Natural" scrolling for trackpads on MacOS
-- [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) (40609 stars) - Free and open-source macOS menu bar toolkit.
+- [UnnaturalScrollWheels](https://github.com/ther0n/UnnaturalScrollWheels) (4255 stars) - Invert scroll direction for physical scroll wheels while maintaining "Natural" scrolling for trackpads on MacOS
+- [vorssaint-utils](https://github.com/vorssaint/vorssaint-utils) (40654 stars) - Free and open-source macOS menu bar toolkit.
